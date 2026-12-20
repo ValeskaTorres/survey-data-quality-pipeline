@@ -68,4 +68,4 @@ pip install -r requirements.txt
 
 ## O que aprendi
 
-<!-- Escreva 2 ou 3 frases com as suas palavras. -->
+Aprendi que limpar dados é, antes de tudo, tomar decisões explícitas: cada coluna precisa de uma regra que outra pessoa consiga ler e repetir. Também aprendi a separar o que pode ser corrigido automaticamente do que precisa de revisão humana, registrando cada problema em vez de apagá-lo. A Biblioteconomia me ajudou aqui: padronizar categorias é muito parecido com construir um vocabulário controlado.

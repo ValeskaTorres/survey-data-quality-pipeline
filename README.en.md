@@ -68,4 +68,4 @@ pip install -r requirements.txt
 
 ## What I learned
 
-<!-- Write 2–3 sentences in your own words. -->
+I learned that cleaning data is, above all, making explicit decisions: every column needs a rule someone else can read and repeat. I also learned to separate what can be fixed automatically from what needs human review, logging each issue instead of deleting it. My Library Science background helped: standardizing categories is a lot like building a controlled vocabulary.
