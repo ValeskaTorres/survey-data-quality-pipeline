@@ -1,0 +1,401 @@
+response_id,submitted_at,visitor_id,grade_level,shift,scheduled_on,visit_date,visit_start,visit_end,teaching_system,monthly_fee,enrollment_fee,materials_fee,had_tour,tour_rating,observations,school_name,city,state,duration_min
+R0001,2026-06-07T00:00:00,V12,Anos Iniciais,Tarde,2026-05-20,2026-06-03,14:45,15:15,Não informado,2831.95,3306.02,7000.0,True,4.0,Esperou 20 min na portaria.,Escola Fictícia 150,Campinas,SP,30
+R0002,2026-08-21T00:00:00,V04,Ensino Médio,Tarde,2026-08-23,2026-08-19,08:00,09:52,Não informado,,6503.45,25220.45,True,2.0,Não mostraram o refeitório.,Escola Fictícia 120,Belo Horizonte,MG,112
+R0003,2026-06-12T00:00:00,V02,Anos Iniciais,Tarde,2026-06-01,2026-06-07,09:00,09:33,Não informado,,1120.0,,True,1.0,Recepção cordial.,Escola Fictícia 005,Curitiba,PR,33
+R0004,2026-07-16T00:00:00,V11,Educação Infantil,Integral,2026-06-30,2026-07-10,14:45,15:40,Método próprio,1448.22,1448.22,3513.99,True,2.0,,Escola Fictícia 149,Porto Alegre,RS,55
+R0005,2026-07-20T00:00:00,V07,Anos Finais,Tarde,2026-07-06,2026-07-17,15:15,16:40,Não informado,2302.0,2633.75,8529.64,True,3.0,,Escola Fictícia 126,Niterói,RJ,85
+R0006,2026-06-08T00:00:00,V01,Anos Iniciais,Manhã,2026-05-27,2026-06-04,10:45,11:42,Método próprio,,1933.7,4099.93,True,3.0,Não mostraram o refeitório.,Escola Fictícia 172,Porto Alegre,RS,57
+R0007,2026-07-01T00:00:00,V05,Anos Iniciais,Manhã,2026-06-22,2026-06-29,12:30,14:00,Método próprio,1469.78,,,True,5.0,Coordenadora apresentou o projeto pedagógico.,Escola Fictícia 005,Curitiba,PR,90
+R0008,2026-07-13T00:00:00,V14,Ensino Médio,Manhã,2026-07-04,2026-07-08,12:00,14:00,Sistema Beta,5652.59,5585.84,14703.35,True,1.0,,Escola Fictícia 026,Belo Horizonte,MG,120
+R0009,2026-07-26T00:00:00,V10,Anos Iniciais,Integral,2026-07-14,2026-07-22,08:15,09:04,Não informado,3086.83,1799.36,11268.0,True,1.0,,Escola Fictícia 030,Belo Horizonte,MG,49
+R0010,2026-09-06T00:00:00,V12,Ensino Médio,Tarde,2026-09-01,2026-09-03,11:15,12:18,Não informado,5007.44,,8402.23,True,2.0,,Escola Fictícia 016,Campinas,SP,63
+R0011,2026-06-29T00:00:00,V02,Ensino Médio,Integral,2026-06-19,2026-06-26,11:15,12:19,Método próprio,6895.0,7425.0,18969.6,False,4.0,,Escola Fictícia 170,Niterói,RJ,64
+R0012,2026-08-22T00:00:00,V14,Ensino Médio,Manhã,2026-08-19,2026-08-17,08:30,08:33,Não informado,3873.56,2428.88,12299.0,True,4.0,,Escola Fictícia 111,Belo Horizonte,MG,3
+R0013,2026-07-27T00:00:00,V14,Ensino Médio,Tarde,2026-07-08,2026-07-22,08:45,09:26,Sistema Alfa,2787.8,3003.71,9453.0,True,4.0,Esperou 20 min na portaria.,Escola Fictícia 074,Curitiba,PR,41
+R0014,2026-10-01T00:00:00,V07,Educação Infantil,Manhã,2026-09-22,2026-09-27,15:00,15:33,Sistema Alfa,1918.7,1376.72,6869.65,True,2.0,Coordenadora apresentou o projeto pedagógico.,Escola Fictícia 069,São Paulo,SP,33
+R0015,2026-08-02T00:00:00,V15,Anos Finais,Manhã,2026-07-27,2026-07-31,10:45,11:39,Não informado,,2589.0,9770.32,True,2.0,,Escola Fictícia 107,Belo Horizonte,MG,54
+R0016,2026-07-15T00:00:00,V11,Anos Iniciais,Tarde,2026-06-28,2026-07-12,11:45,12:44,Não informado,1783.92,1772.0,4156.52,True,3.0,Recepção cordial.,Escola Fictícia 097,Porto Alegre,RS,59
+R0017,2026-06-08T00:00:00,V11,Ensino Médio,Tarde,2026-05-21,2026-06-02,10:00,11:30,Método próprio,5843.0,5579.66,9764.0,True,5.0,Esperou 20 min na portaria.,Escola Fictícia 135,Porto Alegre,RS,90
+R0018,2026-06-15T00:00:00,V07,Anos Iniciais,Manhã,2026-05-31,2026-06-13,09:45,10:36,Método próprio,2754.23,148531.0,5301.78,True,1.0,Esperou 20 min na portaria.,Escola Fictícia 192,Campinas,SP,51
+R0019,2026-06-19T00:00:00,V08,Anos Finais,Integral,2026-06-15,2026-06-19,12:45,13:47,Sistema Beta,2056.0,2004.07,4371.0,True,4.0,,Escola Fictícia 128,São Paulo,SP,62
+R0020,2026-07-23T00:00:00,V12,Ensino Médio,Tarde,2026-07-09,2026-07-19,12:30,13:02,Sistema Alfa,1566.0,1566.26,4842.0,True,3.0,Esperou 20 min na portaria.,Escola Fictícia 124,Curitiba,PR,32
+R0021,2026-08-24T00:00:00,V09,Anos Finais,Manhã,2026-08-24,2026-08-20,08:30,09:16,Método próprio,3218.0,1906.0,12609.66,True,4.0,Recepção cordial.,Escola Fictícia 161,Belo Horizonte,MG,46
+R0022,2026-06-23T00:00:00,V07,Anos Finais,Manhã,2026-06-06,2026-06-19,14:30,15:11,Método próprio,6555.47,6365.0,25290.5,False,,Recepção cordial.,Escola Fictícia 120,Belo Horizonte,MG,41
+R0023,2026-09-29T00:00:00,V03,Ensino Médio,Tarde,2026-09-13,2026-09-25,14:00,14:03,Sistema Beta,4365.0,,,True,4.0,Não mostraram o refeitório.,Escola Fictícia 163,Rio de Janeiro,RJ,3
+R0024,2026-07-06T00:00:00,V07,Anos Finais,Manhã,2026-07-05,2026-07-06,11:45,13:11,Método próprio,5595.0,4236.0,9675.22,True,1.0,Recepção cordial.,Escola Fictícia 158,Curitiba,PR,86
+R0025,2026-07-04T00:00:00,V14,Anos Iniciais,Manhã,2026-06-29,2026-07-02,11:00,12:40,Sistema Alfa,2114.72,1275.78,6666.95,True,2.0,,Escola Fictícia 013,Belo Horizonte,MG,100
+R0026,2026-06-27T00:00:00,V01,Anos Finais,Tarde,2026-06-27,2026-06-23,16:00,16:38,Sistema Beta,1640.08,1338.97,4106.0,True,5.0,,Escola Fictícia 151,Porto Alegre,RS,38
+R0027,2026-07-15T00:00:00,V09,Ensino Médio,Manhã,2026-07-02,2026-07-12,10:30,12:19,Método próprio,5507.0,5056.0,,True,3.0,,Escola Fictícia 019,Porto Alegre,RS,109
+R0028,2026-08-04T00:00:00,V02,Educação Infantil,Tarde,2026-07-22,2026-07-29,09:30,10:54,Sistema Alfa,,185193.0,6434.94,True,2.0,Coordenadora apresentou o projeto pedagógico.,Escola Fictícia 106,Belo Horizonte,MG,84
+R0029,2026-07-17T00:00:00,V14,Educação Infantil,Tarde,2026-07-02,2026-07-16,14:00,15:06,Não informado,1848.89,1124.7,3818.7,True,5.0,Recepção cordial.,Escola Fictícia 172,Porto Alegre,RS,66
+R0030,2026-09-19T00:00:00,V11,Ensino Médio,Manhã,2026-09-03,2026-09-15,10:30,12:29,Sistema Beta,,1628.73,4603.11,True,3.0,,Escola Fictícia 156,Campinas,SP,119
+R0031,2026-07-16T00:00:00,V08,Ensino Médio,Tarde,2026-06-29,2026-07-12,09:00,09:49,Não informado,,1668.72,3078.0,True,1.0,Coordenadora apresentou o projeto pedagógico.,Escola Fictícia 095,Belo Horizonte,MG,49
+R0032,2026-08-20T00:00:00,V09,Anos Finais,Manhã,2026-08-19,2026-08-16,11:15,12:17,Sistema Beta,5947.0,3511.79,9200.0,False,,Não mostraram o refeitório.,Escola Fictícia 012,Rio de Janeiro,RJ,62
+R0033,2026-08-24T00:00:00,V14,Educação Infantil,Manhã,2026-08-14,2026-08-21,14:00,15:11,Sistema Alfa,3629.27,4151.3,9034.77,True,4.0,,Escola Fictícia 147,Campinas,SP,71
+R0034,2026-08-06T00:00:00,V10,Anos Iniciais,Integral,2026-07-25,2026-08-05,16:15,17:29,Sistema Beta,5975.21,,15893.36,True,2.0,Coordenadora apresentou o projeto pedagógico.,Escola Fictícia 200,Curitiba,PR,74
+R0035,2026-08-02T00:00:00,V05,Educação Infantil,Integral,2026-07-25,2026-07-27,12:30,14:15,Método próprio,3371.0,1774.4,8956.79,True,3.0,Recepção cordial.,Escola Fictícia 161,Belo Horizonte,MG,105
+R0036,2026-08-13T00:00:00,V04,Ensino Médio,Tarde,2026-08-02,2026-08-13,15:15,15:52,Sistema Beta,6166.32,3447.0,,True,3.0,Coordenadora apresentou o projeto pedagógico.,Escola Fictícia 116,Porto Alegre,RS,37
+R0037,2026-08-12T00:00:00,V10,Educação Infantil,Tarde,2026-07-31,2026-08-11,12:15,13:27,Não informado,1931.0,1853.13,,True,3.0,Não mostraram o refeitório.,Escola Fictícia 017,Campinas,SP,72
+R0038,2026-07-21T00:00:00,V13,Educação Infantil,Integral,2026-07-12,2026-07-17,11:30,13:02,Sistema Alfa,3306.0,3306.0,9895.37,True,2.0,,Escola Fictícia 131,Rio de Janeiro,RJ,92
+R0039,2026-06-12T00:00:00,V04,Anos Finais,Integral,2026-05-30,2026-06-06,11:45,13:33,Não informado,4072.52,2718.07,9996.74,True,4.0,Esperou 20 min na portaria.,Escola Fictícia 043,Campinas,SP,108
+R0040,2026-07-09T00:00:00,V07,Educação Infantil,Manhã,2026-07-02,2026-07-03,13:00,14:36,Sistema Beta,2875.0,3260.0,7296.62,True,2.0,,Escola Fictícia 155,Porto Alegre,RS,96
+R0041,2026-06-04T00:00:00,V01,Anos Finais,Manhã,2026-05-29,2026-06-04,13:15,13:20,Sistema Alfa,1949.97,,3466.97,True,2.0,,Escola Fictícia 021,Niterói,RJ,5
+R0042,2026-09-10T00:00:00,V10,Anos Finais,Manhã,2026-08-31,2026-09-10,09:45,11:31,Não informado,5903.79,3545.0,16582.04,True,5.0,Recepção cordial.,Escola Fictícia 062,Porto Alegre,RS,106
+R0043,2026-06-07T00:00:00,V01,Anos Finais,Integral,2026-05-26,2026-06-06,13:30,14:02,Método próprio,429867.0,4470.83,14821.18,False,5.0,Esperou 20 min na portaria.,Escola Fictícia 100,São Paulo,SP,32
+R0044,2026-09-08T00:00:00,V13,Anos Iniciais,Tarde,2026-09-10,2026-09-08,08:15,08:50,Método próprio,2829.0,2489.97,8881.54,True,4.0,Não mostraram o refeitório.,Escola Fictícia 035,Curitiba,PR,35
+R0045,2026-09-23T00:00:00,V07,Anos Iniciais,Integral,2026-09-16,2026-09-23,10:45,12:43,Não informado,5977.37,3334.35,18842.45,True,5.0,Não mostraram o refeitório.,Escola Fictícia 103,Campinas,SP,118
+R0046,2026-07-15T00:00:00,V03,Ensino Médio,Manhã,2026-07-18,2026-07-15,14:30,16:21,Sistema Beta,4048.02,,9737.0,True,1.0,,Escola Fictícia 043,Campinas,SP,111
+R0047,2026-07-21T00:00:00,V09,Ensino Médio,Integral,2026-07-12,2026-07-18,09:15,10:52,Sistema Beta,1583.98,917.78,4143.0,True,3.0,,Escola Fictícia 174,Rio de Janeiro,RJ,97
+R0048,2026-09-20T00:00:00,V14,Anos Iniciais,Integral,2026-09-16,2026-09-18,15:00,16:57,Método próprio,453018.0,4009.2,8169.76,True,3.0,,Escola Fictícia 052,Belo Horizonte,MG,117
+R0049,2026-08-19T00:00:00,V07,Educação Infantil,Manhã,2026-08-07,2026-08-13,16:15,18:03,Não informado,4860.0,4059.17,15556.19,False,,Esperou 20 min na portaria.,Escola Fictícia 007,Porto Alegre,RS,108
+R0050,2026-08-01T00:00:00,V02,Anos Finais,Manhã,2026-07-17,2026-07-26,08:00,09:36,Método próprio,3935.71,2589.03,11152.6,True,3.0,,Escola Fictícia 197,Curitiba,PR,96
+R0051,2026-08-23T00:00:00,V11,Educação Infantil,Tarde,2026-08-07,2026-08-19,13:00,13:33,Não informado,1868.0,1209.96,394659.0,True,5.0,,Escola Fictícia 040,Niterói,RJ,33
+R0052,2026-06-22T00:00:00,V13,Anos Finais,Integral,2026-06-13,2026-06-21,15:15,16:28,Não informado,5292.39,5835.09,11477.49,True,3.0,,Escola Fictícia 019,Porto Alegre,RS,73
+R0053,2026-07-26T00:00:00,V08,Educação Infantil,Manhã,2026-07-20,2026-07-24,10:30,12:13,Não informado,5686.01,4891.0,11587.31,True,2.0,,Escola Fictícia 099,Rio de Janeiro,RJ,103
+R0054,2026-08-23T00:00:00,V10,Anos Iniciais,Tarde,2026-08-12,2026-08-23,16:00,16:43,Não informado,5705.28,4314.08,19460.77,True,3.0,Recepção cordial.,Escola Fictícia 153,Belo Horizonte,MG,43
+R0055,2026-07-22T00:00:00,V12,Anos Finais,Tarde,2026-07-15,2026-07-21,13:30,14:18,Sistema Alfa,3066.05,3066.0,8550.48,True,5.0,Esperou 20 min na portaria.,Escola Fictícia 033,Porto Alegre,RS,48
+R0056,2026-09-07T00:00:00,V05,Educação Infantil,Integral,2026-08-20,2026-09-03,13:45,15:45,Não informado,5710.24,5548.0,22442.06,True,1.0,,Escola Fictícia 101,São Paulo,SP,120
+R0057,2026-08-08T00:00:00,V07,Anos Iniciais,Tarde,2026-07-27,2026-08-07,14:15,16:12,Não informado,2589.0,,8454.35,True,1.0,Não mostraram o refeitório.,Escola Fictícia 150,Campinas,SP,117
+R0058,2026-06-25T00:00:00,V09,Anos Finais,Manhã,2026-06-15,2026-06-23,13:30,15:26,Sistema Beta,,3342.0,14339.37,True,3.0,Coordenadora apresentou o projeto pedagógico.,Escola Fictícia 135,Porto Alegre,RS,116
+R0059,2026-08-31T00:00:00,V08,Anos Iniciais,Manhã,2026-08-17,2026-08-26,14:30,15:18,Método próprio,2495.0,2020.0,4600.0,True,1.0,Esperou 20 min na portaria.,Escola Fictícia 074,Curitiba,PR,48
+R0060,2026-08-10T00:00:00,V11,Ensino Médio,Tarde,2026-08-03,2026-08-07,08:00,09:22,Sistema Beta,,2067.93,6441.0,True,2.0,,Escola Fictícia 013,Belo Horizonte,MG,82
+R0061,2026-09-01T00:00:00,V01,Anos Finais,Integral,2026-08-18,2026-09-01,10:45,11:37,Método próprio,3121.0,1968.04,8228.0,False,,Esperou 20 min na portaria.,Escola Fictícia 060,Curitiba,PR,52
+R0062,2026-06-26T00:00:00,V10,Ensino Médio,Tarde,2026-06-12,2026-06-25,10:45,12:37,Sistema Beta,4173.14,3745.0,8187.5,True,3.0,,Escola Fictícia 130,Belo Horizonte,MG,112
+R0063,2026-07-04T00:00:00,V05,Anos Iniciais,Tarde,2026-06-23,2026-07-01,13:30,15:14,Sistema Alfa,2761.0,1500.0,9456.0,False,,Coordenadora apresentou o projeto pedagógico.,Escola Fictícia 002,Belo Horizonte,MG,104
+R0064,2026-07-04T00:00:00,V13,Educação Infantil,Integral,2026-06-26,2026-06-29,15:30,16:53,Sistema Beta,1841.27,1984.74,6984.12,True,5.0,Esperou 20 min na portaria.,Escola Fictícia 095,Belo Horizonte,MG,83
+R0065,2026-06-25T00:00:00,V03,Ensino Médio,Tarde,2026-06-16,2026-06-22,15:00,16:57,Sistema Alfa,3727.13,3025.82,,True,1.0,,Escola Fictícia 147,Campinas,SP,117
+R0066,2026-06-12T00:00:00,V15,Ensino Médio,Tarde,2026-06-09,2026-06-10,09:00,09:38,Não informado,4057.4,4212.0,12798.98,True,3.0,Coordenadora apresentou o projeto pedagógico.,Escola Fictícia 191,Niterói,RJ,38
+R0067,2026-08-09T00:00:00,V08,Anos Finais,Manhã,2026-08-01,2026-08-08,11:00,11:32,Sistema Beta,3742.78,2865.0,12776.82,True,5.0,Recepção cordial.,Escola Fictícia 031,Campinas,SP,32
+R0068,2026-06-17T00:00:00,V05,Anos Iniciais,Integral,2026-06-18,2026-06-13,08:15,08:50,Sistema Beta,5647.3,,11815.0,True,2.0,Esperou 20 min na portaria.,Escola Fictícia 062,Porto Alegre,RS,35
+R0069,2026-06-11T00:00:00,V03,Anos Finais,Tarde,2026-05-30,2026-06-08,10:45,12:26,Não informado,,1596.8,4556.0,True,4.0,,Escola Fictícia 106,Belo Horizonte,MG,101
+R0070,2026-07-24T00:00:00,V05,Ensino Médio,Integral,2026-07-15,2026-07-24,14:15,15:17,Sistema Beta,6682.0,3773.69,,True,4.0,,Escola Fictícia 015,Belo Horizonte,MG,62
+R0071,2026-06-05T00:00:00,V08,Anos Finais,Tarde,2026-05-29,2026-06-02,09:45,10:46,Método próprio,1964.53,1741.0,523548.0,True,4.0,Coordenadora apresentou o projeto pedagógico.,Escola Fictícia 078,São Paulo,SP,61
+R0072,2026-07-25T00:00:00,V04,Ensino Médio,Integral,2026-07-22,2026-07-23,11:15,11:47,Sistema Beta,5162.95,3648.0,16583.99,True,5.0,Não mostraram o refeitório.,Escola Fictícia 053,Porto Alegre,RS,32
+R0073,2026-09-16T00:00:00,V11,Educação Infantil,Manhã,2026-09-04,2026-09-10,16:45,17:38,Sistema Alfa,5788.61,6294.0,9666.51,True,1.0,,Escola Fictícia 118,São Paulo,SP,53
+R0074,2026-08-21T00:00:00,V09,Ensino Médio,Manhã,2026-08-10,2026-08-21,15:45,22:25,Método próprio,4286.0,2967.85,9012.0,True,1.0,,Escola Fictícia 096,Porto Alegre,RS,400
+R0075,2026-06-11T00:00:00,V07,Ensino Médio,Tarde,2026-06-05,2026-06-11,15:15,17:14,Sistema Alfa,2012.08,2214.0,6553.56,True,1.0,Coordenadora apresentou o projeto pedagógico.,Escola Fictícia 069,São Paulo,SP,119
+R0076,2026-06-18T00:00:00,V15,Anos Finais,Integral,2026-05-29,2026-06-13,08:15,09:12,Sistema Alfa,4381.0,2333.75,15888.94,True,5.0,,Escola Fictícia 145,São Paulo,SP,57
+R0077,2026-09-20T00:00:00,V12,Anos Iniciais,Integral,2026-09-07,2026-09-14,12:15,13:57,Não informado,3724.48,3271.0,6086.7,True,4.0,Coordenadora apresentou o projeto pedagógico.,Escola Fictícia 193,Belo Horizonte,MG,102
+R0078,2026-08-19T00:00:00,V03,Ensino Médio,Manhã,2026-08-09,2026-08-16,13:00,14:51,Não informado,326678.0,,7088.69,True,4.0,Esperou 20 min na portaria.,Escola Fictícia 155,Porto Alegre,RS,111
+R0079,2026-07-17T00:00:00,V01,Educação Infantil,Tarde,2026-07-15,2026-07-17,12:45,14:01,Não informado,5378.58,477789.0,19681.83,False,4.0,,Escola Fictícia 190,Porto Alegre,RS,76
+R0080,2026-09-27T00:00:00,V05,Ensino Médio,Tarde,2026-09-20,2026-09-24,10:45,11:36,Sistema Beta,734555.0,7345.55,,True,4.0,Esperou 20 min na portaria.,Escola Fictícia 186,Curitiba,PR,51
+R0081,2026-07-13T00:00:00,V12,Anos Iniciais,Tarde,2026-07-08,2026-07-09,13:45,14:57,Método próprio,5712.65,5712.65,,True,5.0,Esperou 20 min na portaria.,Escola Fictícia 118,São Paulo,SP,72
+R0082,2026-09-18T00:00:00,V04,Ensino Médio,Tarde,2026-08-31,2026-09-13,09:15,11:00,Não informado,643639.0,643639.0,16238.08,True,5.0,Esperou 20 min na portaria.,Escola Fictícia 084,Campinas,SP,105
+R0083,2026-09-04T00:00:00,V01,Anos Finais,Integral,2026-08-24,2026-08-31,09:45,11:31,Não informado,3095.2,3431.78,9786.19,True,5.0,Não mostraram o refeitório.,Escola Fictícia 065,Curitiba,PR,106
+R0084,2026-09-13T00:00:00,V08,Anos Iniciais,Tarde,2026-09-03,2026-09-10,09:30,10:28,Método próprio,3382.12,2214.35,12856.68,True,5.0,Esperou 20 min na portaria.,Escola Fictícia 193,Belo Horizonte,MG,58
+R0085,2026-07-29T00:00:00,V14,Anos Finais,Integral,2026-07-16,2026-07-29,15:30,17:00,Sistema Alfa,3753.0,2665.52,14862.03,True,4.0,,Escola Fictícia 090,Curitiba,PR,90
+R0086,2026-08-02T00:00:00,V01,Anos Iniciais,Manhã,2026-07-26,2026-07-30,10:15,12:06,Não informado,,1484.02,6373.14,True,5.0,,Escola Fictícia 085,Porto Alegre,RS,111
+R0087,2026-08-29T00:00:00,V10,Educação Infantil,Integral,2026-08-11,2026-08-25,13:45,15:33,Método próprio,5721.3,3551.61,10254.71,False,,,Escola Fictícia 118,São Paulo,SP,108
+R0088,2026-08-19T00:00:00,V06,Educação Infantil,Tarde,2026-08-06,2026-08-13,15:15,16:56,Sistema Alfa,4484.85,3658.3,13023.0,True,2.0,,Escola Fictícia 108,São Paulo,SP,101
+R0089,2026-07-31T00:00:00,V09,Educação Infantil,Integral,2026-07-19,2026-07-27,08:15,08:18,Não informado,3647.1,3267.64,14505.37,True,2.0,Não mostraram o refeitório.,Escola Fictícia 107,Belo Horizonte,MG,3
+R0090,2026-07-26T00:00:00,V13,Anos Finais,Integral,2026-07-23,2026-07-25,11:30,12:04,Sistema Beta,2359.27,2821.15,4757.59,True,1.0,,Escola Fictícia 140,Niterói,RJ,34
+R0091,2026-08-08T00:00:00,V05,Anos Iniciais,Integral,2026-08-05,2026-08-08,12:30,14:13,Não informado,3920.49,,13344.0,True,1.0,,Escola Fictícia 137,Rio de Janeiro,RJ,103
+R0092,2026-07-30T00:00:00,V13,Educação Infantil,Integral,2026-07-17,2026-07-24,09:45,11:20,Sistema Alfa,4768.0,4013.0,1728787.0,True,3.0,,Escola Fictícia 162,Curitiba,PR,95
+R0093,2026-07-12T00:00:00,V02,Anos Iniciais,Tarde,2026-06-28,2026-07-12,16:15,17:57,Não informado,6792.81,6792.0,13624.0,True,1.0,,Escola Fictícia 055,Campinas,SP,102
+R0094,2026-09-26T00:00:00,V12,Anos Iniciais,Tarde,2026-09-16,2026-09-21,13:30,14:10,Método próprio,,2579.72,4372.24,True,2.0,Não mostraram o refeitório.,Escola Fictícia 041,São Paulo,SP,40
+R0095,2026-07-16T00:00:00,V03,Ensino Médio,Manhã,2026-06-30,2026-07-14,14:15,15:46,Método próprio,5229.35,5229.35,15822.97,True,1.0,,Escola Fictícia 003,Rio de Janeiro,RJ,91
+R0096,2026-10-02T00:00:00,V03,Anos Iniciais,Tarde,2026-09-19,2026-09-26,15:15,15:56,Método próprio,3673.79,4314.0,12134.34,False,5.0,Recepção cordial.,Escola Fictícia 161,Belo Horizonte,MG,41
+R0097,2026-07-02T00:00:00,V10,Educação Infantil,Integral,2026-06-18,2026-06-27,11:45,12:52,Não informado,6235.0,3610.0,11411.0,True,2.0,Coordenadora apresentou o projeto pedagógico.,Escola Fictícia 169,Curitiba,PR,67
+R0098,2026-09-10T00:00:00,V05,Ensino Médio,Tarde,2026-08-29,2026-09-06,09:00,10:45,Não informado,2591.47,3016.67,7878.38,True,1.0,,Escola Fictícia 140,Niterói,RJ,105
+R0099,2026-06-23T00:00:00,V02,Ensino Médio,Integral,2026-06-11,2026-06-20,09:30,11:29,Sistema Alfa,5802.77,5802.0,18250.48,True,2.0,,Escola Fictícia 053,Porto Alegre,RS,119
+R0100,2026-08-05T00:00:00,V13,Ensino Médio,Tarde,2026-07-28,2026-08-03,12:15,13:32,Sistema Alfa,5774.53,,15824.34,True,3.0,,Escola Fictícia 180,São Paulo,SP,77
+R0101,2026-07-09T00:00:00,V01,Ensino Médio,Manhã,2026-06-20,2026-07-03,09:15,09:18,Sistema Beta,3796.8,4344.0,8732.0,True,4.0,Recepção cordial.,Escola Fictícia 043,Campinas,SP,3
+R0102,2026-06-11T00:00:00,V08,Educação Infantil,Tarde,2026-06-04,2026-06-07,16:00,17:21,Sistema Alfa,7035.72,504805.0,23562.21,True,3.0,,Escola Fictícia 129,Rio de Janeiro,RJ,81
+R0103,2026-09-04T00:00:00,V01,Ensino Médio,Integral,2026-08-18,2026-09-02,11:15,11:45,Sistema Alfa,4326.23,4263.16,9065.26,False,,,Escola Fictícia 198,Porto Alegre,RS,30
+R0104,2026-06-06T00:00:00,V10,Educação Infantil,Tarde,2026-05-22,2026-06-06,16:45,18:44,Não informado,6596.16,5631.8,1508886.0,True,1.0,Coordenadora apresentou o projeto pedagógico.,Escola Fictícia 183,Porto Alegre,RS,119
+R0105,2026-07-03T00:00:00,V05,Ensino Médio,Tarde,2026-06-28,2026-06-30,10:00,10:49,Sistema Beta,3169.77,277401.0,,True,3.0,,Escola Fictícia 082,Curitiba,PR,49
+R0106,2026-07-02T00:00:00,V08,Educação Infantil,Manhã,2026-06-26,2026-07-02,08:30,09:33,Sistema Beta,4774.86,4245.0,18891.35,True,4.0,Coordenadora apresentou o projeto pedagógico.,Escola Fictícia 038,Porto Alegre,RS,63
+R0107,2026-08-22T00:00:00,V01,Ensino Médio,Manhã,2026-08-20,2026-08-22,12:00,12:32,Método próprio,4514.0,2548.01,14948.39,True,4.0,,Escola Fictícia 176,Porto Alegre,RS,32
+R0108,2026-09-25T00:00:00,V02,Anos Finais,Tarde,2026-09-22,2026-09-25,15:15,15:49,Não informado,5630.57,6294.0,19667.57,True,3.0,Recepção cordial.,Escola Fictícia 045,Belo Horizonte,MG,34
+R0109,2026-07-16T00:00:00,V15,Anos Finais,Manhã,2026-07-08,2026-07-16,15:30,17:12,Sistema Beta,7289.04,,28682.02,True,2.0,Coordenadora apresentou o projeto pedagógico.,Escola Fictícia 098,Porto Alegre,RS,102
+R0110,2026-09-30T00:00:00,V10,Anos Iniciais,Integral,2026-09-28,2026-09-26,14:30,15:22,Método próprio,4359.0,226575.0,17114.69,True,3.0,,Escola Fictícia 137,Rio de Janeiro,RJ,52
+R0111,2026-08-17T00:00:00,V01,Anos Iniciais,Integral,2026-08-21,2026-08-17,08:30,10:18,Método próprio,,3777.0,8428.0,False,,,Escola Fictícia 024,Belo Horizonte,MG,108
+R0112,2026-06-19T00:00:00,V11,Anos Iniciais,Tarde,2026-06-15,2026-06-18,14:45,16:38,Método próprio,,4528.82,13080.0,True,5.0,Não mostraram o refeitório.,Escola Fictícia 087,Rio de Janeiro,RJ,113
+R0113,2026-06-11T00:00:00,V12,Anos Finais,Tarde,2026-06-02,2026-06-05,11:00,12:33,Sistema Alfa,4481.45,3243.06,7481.72,True,2.0,,Escola Fictícia 198,Porto Alegre,RS,93
+R0114,2026-09-03T00:00:00,V08,Educação Infantil,Manhã,2026-08-26,2026-09-02,14:45,16:03,Sistema Beta,1954.37,1768.0,3443.24,True,4.0,Esperou 20 min na portaria.,Escola Fictícia 013,Belo Horizonte,MG,78
+R0115,2026-09-30T00:00:00,V07,Anos Finais,Integral,2026-09-14,2026-09-29,13:45,20:25,Sistema Beta,2836.5,1619.3,7040.92,True,4.0,,Escola Fictícia 188,Curitiba,PR,400
+R0116,2026-06-15T00:00:00,V08,Anos Finais,Manhã,2026-06-07,2026-06-12,15:15,15:18,Não informado,2522.14,1464.0,6112.41,True,1.0,,Escola Fictícia 093,Niterói,RJ,3
+R0117,2026-07-11T00:00:00,V09,Ensino Médio,Integral,2026-06-25,2026-07-05,09:00,10:55,Não informado,1795.97,974.65,4035.78,True,5.0,Recepção cordial.,Escola Fictícia 068,Rio de Janeiro,RJ,115
+R0118,2026-08-06T00:00:00,V11,Ensino Médio,Manhã,2026-07-24,2026-08-06,10:00,11:27,Não informado,6896.0,4057.63,26049.0,True,2.0,,Escola Fictícia 129,Rio de Janeiro,RJ,87
+R0119,2026-07-13T00:00:00,V10,Educação Infantil,Manhã,2026-06-28,2026-07-12,15:00,16:59,Sistema Beta,362404.0,3624.0,13410.0,True,4.0,,Escola Fictícia 143,Niterói,RJ,119
+R0120,2026-06-07T00:00:00,V15,Anos Finais,Manhã,2026-06-02,2026-06-05,10:45,11:19,Não informado,378063.0,3780.63,8320.67,True,2.0,Recepção cordial.,Escola Fictícia 147,Campinas,SP,34
+R0121,2026-09-10T00:00:00,V09,Anos Finais,Manhã,2026-08-27,2026-09-04,13:30,14:53,Não informado,2131.82,,3920.0,False,,Recepção cordial.,Escola Fictícia 059,Porto Alegre,RS,83
+R0122,2026-09-20T00:00:00,V15,Educação Infantil,Integral,2026-09-11,2026-09-15,11:00,12:28,Não informado,5443.61,5859.79,14236.0,True,2.0,,Escola Fictícia 045,Belo Horizonte,MG,88
+R0123,2026-09-21T00:00:00,V04,Anos Iniciais,Tarde,2026-09-01,2026-09-16,09:30,10:03,Sistema Beta,3778.51,2456.0,14803.0,True,5.0,,Escola Fictícia 090,Curitiba,PR,33
+R0124,2026-09-15T00:00:00,V02,Educação Infantil,Integral,2026-09-10,2026-09-11,12:30,13:54,Não informado,3177.78,2627.03,7012.0,True,4.0,,Escola Fictícia 166,Porto Alegre,RS,84
+R0125,2026-09-24T00:00:00,V06,Anos Iniciais,Integral,2026-09-14,2026-09-19,12:15,13:04,Não informado,3289.0,3492.0,7068.74,True,1.0,,Escola Fictícia 071,Porto Alegre,RS,49
+R0126,2026-08-15T00:00:00,V02,Ensino Médio,Manhã,2026-07-30,2026-08-13,11:45,13:40,Sistema Beta,,3015.0,10152.0,True,2.0,,Escola Fictícia 150,Campinas,SP,115
+R0127,2026-07-27T00:00:00,V15,Anos Iniciais,Integral,2026-07-11,2026-07-24,13:30,15:14,Sistema Alfa,4619.0,4619.43,10374.73,True,4.0,Esperou 20 min na portaria.,Escola Fictícia 191,Niterói,RJ,104
+R0128,2026-08-14T00:00:00,V11,Educação Infantil,Manhã,2026-07-28,2026-08-12,15:15,16:25,Sistema Beta,4745.82,,13956.01,True,1.0,Recepção cordial.,Escola Fictícia 052,Belo Horizonte,MG,70
+R0129,2026-08-21T00:00:00,V11,Educação Infantil,Integral,2026-08-14,2026-08-21,15:45,15:48,Sistema Beta,5728.22,5898.0,13061.66,True,1.0,Coordenadora apresentou o projeto pedagógico.,Escola Fictícia 034,Curitiba,PR,3
+R0130,2026-06-07T00:00:00,V15,Ensino Médio,Manhã,2026-06-01,2026-06-06,15:30,16:55,Sistema Beta,3560.92,3002.0,7221.47,True,3.0,Recepção cordial.,Escola Fictícia 043,Campinas,SP,85
+R0131,2026-09-13T00:00:00,V08,Ensino Médio,Manhã,2026-09-09,2026-09-10,12:00,13:46,Sistema Alfa,6461.78,,20923.0,True,1.0,,Escola Fictícia 094,São Paulo,SP,106
+R0132,2026-08-25T00:00:00,V09,Anos Iniciais,Tarde,2026-08-09,2026-08-19,14:00,15:35,Método próprio,6526.4,6045.41,17888.13,False,3.0,Coordenadora apresentou o projeto pedagógico.,Escola Fictícia 170,Niterói,RJ,95
+R0133,2026-08-27T00:00:00,V05,Ensino Médio,Manhã,2026-08-23,2026-08-25,15:15,15:56,Não informado,252153.0,2398.0,9154.73,False,,Não mostraram o refeitório.,Escola Fictícia 061,Porto Alegre,RS,41
+R0134,2026-09-19T00:00:00,V14,Anos Finais,Manhã,2026-09-04,2026-09-17,08:15,10:09,Sistema Alfa,5077.49,3492.0,11066.81,True,4.0,Não mostraram o refeitório.,Escola Fictícia 190,Porto Alegre,RS,114
+R0135,2026-06-28T00:00:00,V06,Educação Infantil,Integral,2026-06-20,2026-06-22,08:15,08:58,Não informado,4524.34,2836.23,16825.97,True,5.0,,Escola Fictícia 167,Belo Horizonte,MG,43
+R0136,2026-08-28T00:00:00,V11,Ensino Médio,Manhã,2026-08-17,2026-08-26,11:30,13:06,Não informado,5412.75,5459.0,14960.4,True,1.0,,Escola Fictícia 004,Porto Alegre,RS,96
+R0137,2026-07-18T00:00:00,V10,Ensino Médio,Manhã,2026-07-08,2026-07-12,12:00,13:34,Não informado,1785.49,991.27,4898.0,True,4.0,,Escola Fictícia 020,Rio de Janeiro,RJ,94
+R0138,2026-06-03T00:00:00,V09,Ensino Médio,Integral,2026-05-18,2026-06-01,12:15,14:08,Não informado,,6394.75,18781.1,True,3.0,,Escola Fictícia 010,São Paulo,SP,113
+R0139,2026-08-30T00:00:00,V08,Anos Iniciais,Integral,2026-08-31,2026-08-29,15:15,16:37,Não informado,7030.78,7030.78,26833.0,True,2.0,Não mostraram o refeitório.,Escola Fictícia 141,Campinas,SP,82
+R0140,2026-08-09T00:00:00,V10,Anos Iniciais,Integral,2026-08-01,2026-08-04,08:00,09:40,Sistema Beta,6396.49,6695.0,19287.98,True,4.0,Não mostraram o refeitório.,Escola Fictícia 118,São Paulo,SP,100
+R0141,2026-09-11T00:00:00,V12,Anos Iniciais,Manhã,2026-09-02,2026-09-06,13:30,14:57,Método próprio,1624.0,1395.04,3839.0,False,,Esperou 20 min na portaria.,Escola Fictícia 156,Campinas,SP,87
+R0142,2026-08-27T00:00:00,V07,Educação Infantil,Integral,2026-08-15,2026-08-21,13:45,15:29,Método próprio,6857.79,7719.85,21777.84,True,4.0,Esperou 20 min na portaria.,Escola Fictícia 129,Rio de Janeiro,RJ,104
+R0143,2026-06-20T00:00:00,V09,Anos Finais,Integral,2026-06-05,2026-06-19,12:15,12:20,Não informado,2799.0,3094.02,10893.0,False,,,Escola Fictícia 074,Curitiba,PR,5
+R0144,2026-07-05T00:00:00,V08,Anos Iniciais,Integral,2026-06-29,2026-07-03,15:15,17:06,Sistema Beta,3339.59,3080.34,9299.49,True,5.0,,Escola Fictícia 014,Curitiba,PR,111
+R0145,2026-08-17T00:00:00,V13,Anos Finais,Manhã,2026-07-31,2026-08-14,13:45,15:45,Método próprio,1759.43,1832.0,492906.0,False,,,Escola Fictícia 068,Rio de Janeiro,RJ,120
+R0146,2026-07-15T00:00:00,V11,Anos Finais,Tarde,2026-07-11,2026-07-15,13:30,14:46,Sistema Alfa,6080.0,7281.0,18561.0,True,5.0,Coordenadora apresentou o projeto pedagógico.,Escola Fictícia 138,São Paulo,SP,76
+R0147,2026-09-29T00:00:00,V05,Anos Iniciais,Tarde,2026-09-27,2026-09-29,16:30,17:03,Não informado,7473.0,6398.59,29078.97,True,3.0,,Escola Fictícia 098,Porto Alegre,RS,33
+R0148,2026-09-08T00:00:00,V08,Anos Finais,Manhã,2026-09-04,2026-09-08,14:00,14:56,Sistema Beta,1654.51,1915.63,3523.72,True,4.0,Coordenadora apresentou o projeto pedagógico.,Escola Fictícia 054,Belo Horizonte,MG,56
+R0149,2026-08-25T00:00:00,V14,Educação Infantil,Tarde,2026-08-13,2026-08-20,08:45,10:41,Sistema Alfa,2932.82,293282.0,6608.75,False,,Não mostraram o refeitório.,Escola Fictícia 105,Niterói,RJ,116
+R0150,2026-08-29T00:00:00,V15,Anos Finais,Manhã,2026-08-23,2026-08-24,16:15,17:02,Método próprio,6755.26,6375.83,20209.28,True,5.0,Coordenadora apresentou o projeto pedagógico.,Escola Fictícia 098,Porto Alegre,RS,47
+R0151,2026-09-30T00:00:00,V13,Ensino Médio,Integral,2026-09-12,2026-09-24,14:15,15:05,Sistema Alfa,1679.45,1052.0,3571.73,True,3.0,Coordenadora apresentou o projeto pedagógico.,Escola Fictícia 054,Belo Horizonte,MG,50
+R0152,2026-08-29T00:00:00,V06,Ensino Médio,Manhã,2026-08-19,2026-08-23,09:15,10:25,Método próprio,2221.54,134776.0,7287.0,True,3.0,,Escola Fictícia 092,Curitiba,PR,70
+R0153,2026-07-19T00:00:00,V14,Anos Iniciais,Integral,2026-06-28,2026-07-13,15:30,16:39,Método próprio,3211.34,3211.0,5430.88,False,,,Escola Fictícia 035,Curitiba,PR,69
+R0154,2026-08-17T00:00:00,V04,Anos Finais,Manhã,2026-08-04,2026-08-14,11:00,12:40,Método próprio,4531.19,4724.4,10918.66,True,5.0,,Escola Fictícia 162,Curitiba,PR,100
+R0155,2026-08-05T00:00:00,V11,Anos Iniciais,Integral,2026-08-02,2026-08-05,10:15,11:46,Sistema Beta,4105.94,2812.0,15207.92,False,,Recepção cordial.,Escola Fictícia 176,Porto Alegre,RS,91
+R0156,2026-08-25T00:00:00,V07,Anos Finais,Tarde,2026-08-07,2026-08-21,12:15,13:33,Sistema Beta,284359.0,2170.0,4312.0,True,1.0,,Escola Fictícia 181,Curitiba,PR,78
+R0157,2026-07-09T00:00:00,V04,Anos Iniciais,Integral,2026-07-02,2026-07-06,10:30,12:17,Não informado,1704.94,1427.14,5001.82,False,4.0,Recepção cordial.,Escola Fictícia 020,Rio de Janeiro,RJ,107
+R0158,2026-06-28T00:00:00,V08,Anos Iniciais,Manhã,2026-06-17,2026-06-22,16:45,18:31,Não informado,3438.0,224070.0,12211.21,True,3.0,Coordenadora apresentou o projeto pedagógico.,Escola Fictícia 147,Campinas,SP,106
+R0159,2026-07-15T00:00:00,V08,Educação Infantil,Integral,2026-06-29,2026-07-14,09:15,10:33,Sistema Alfa,,4394.99,7439.0,False,5.0,Não mostraram o refeitório.,Escola Fictícia 043,Campinas,SP,78
+R0160,2026-09-23T00:00:00,V03,Anos Finais,Tarde,2026-09-19,2026-09-20,14:15,15:46,Sistema Alfa,6298.0,7151.93,18868.54,True,5.0,,Escola Fictícia 134,Campinas,SP,91
+R0161,2026-06-06T00:00:00,V10,Anos Finais,Tarde,2026-05-22,2026-06-01,16:00,17:18,Não informado,1887.71,1084.0,7512.15,True,3.0,,Escola Fictícia 182,Porto Alegre,RS,78
+R0162,2026-07-21T00:00:00,V13,Anos Iniciais,Manhã,2026-07-09,2026-07-18,12:30,14:13,Sistema Beta,3687.03,354507.0,12912.0,True,2.0,Recepção cordial.,Escola Fictícia 143,Niterói,RJ,103
+R0163,2026-08-25T00:00:00,V11,Anos Finais,Integral,2026-08-20,2026-08-21,10:45,12:31,Não informado,5182.0,5219.0,16069.37,False,3.0,,Escola Fictícia 042,Niterói,RJ,106
+R0164,2026-09-15T00:00:00,V07,Anos Finais,Integral,2026-08-30,2026-09-09,11:15,11:18,Método próprio,2535.16,2535.16,,True,2.0,Coordenadora apresentou o projeto pedagógico.,Escola Fictícia 074,Curitiba,PR,3
+R0165,2026-07-08T00:00:00,V02,Anos Finais,Integral,2026-07-02,2026-07-06,11:45,13:06,Método próprio,2731.0,2434.0,,True,4.0,Não mostraram o refeitório.,Escola Fictícia 089,Curitiba,PR,81
+R0166,2026-08-19T00:00:00,V09,Educação Infantil,Integral,2026-08-16,2026-08-15,12:00,13:18,Método próprio,4464.65,3521.26,14216.0,True,2.0,,Escola Fictícia 175,São Paulo,SP,78
+R0167,2026-07-04T00:00:00,V04,Anos Finais,Manhã,2026-06-13,2026-06-28,10:15,11:48,Sistema Beta,2984.6,1924.31,11608.45,True,2.0,,Escola Fictícia 122,Belo Horizonte,MG,93
+R0168,2026-07-18T00:00:00,V09,Ensino Médio,Tarde,2026-07-08,2026-07-18,12:45,13:38,Sistema Beta,3422.73,3508.7,11006.96,True,3.0,Não mostraram o refeitório.,Escola Fictícia 011,Curitiba,PR,53
+R0169,2026-06-04T00:00:00,V03,Ensino Médio,Tarde,2026-05-22,2026-06-02,09:30,10:46,Método próprio,2387.04,,8678.82,True,5.0,,Escola Fictícia 081,Niterói,RJ,76
+R0170,2026-09-16T00:00:00,V03,Anos Finais,Tarde,2026-09-11,2026-09-13,11:45,13:03,Não informado,6015.77,3048.0,9741.18,True,2.0,,Escola Fictícia 148,Porto Alegre,RS,78
+R0171,2026-08-26T00:00:00,V11,Anos Iniciais,Integral,2026-08-18,2026-08-20,13:30,14:46,Método próprio,3583.0,2824.32,8286.75,True,3.0,Não mostraram o refeitório.,Escola Fictícia 066,Rio de Janeiro,RJ,76
+R0172,2026-07-07T00:00:00,V03,Anos Finais,Manhã,2026-06-29,2026-07-07,10:15,12:06,Sistema Alfa,1952.43,2136.41,4234.0,True,5.0,,Escola Fictícia 021,Niterói,RJ,111
+R0173,2026-07-18T00:00:00,V03,Ensino Médio,Manhã,2026-07-05,2026-07-17,15:45,16:36,Sistema Alfa,6864.39,7951.0,19708.25,False,,,Escola Fictícia 200,Curitiba,PR,51
+R0174,2026-06-20T00:00:00,V01,Anos Finais,Tarde,2026-06-18,2026-06-20,14:30,15:29,Sistema Beta,2381.23,2381.0,9137.11,True,2.0,,Escola Fictícia 027,Rio de Janeiro,RJ,59
+R0175,2026-07-30T00:00:00,V05,Educação Infantil,Manhã,2026-07-18,2026-07-29,14:30,15:44,Método próprio,6516.26,4926.61,9909.0,True,1.0,Não mostraram o refeitório.,Escola Fictícia 046,Campinas,SP,74
+R0176,2026-08-01T00:00:00,V07,Anos Iniciais,Tarde,2026-07-13,2026-07-26,11:00,12:40,Não informado,6312.79,4260.67,21535.0,True,5.0,Coordenadora apresentou o projeto pedagógico.,Escola Fictícia 077,Curitiba,PR,100
+R0177,2026-08-09T00:00:00,V06,Educação Infantil,Manhã,2026-07-26,2026-08-08,11:00,11:53,Não informado,3089.0,3059.21,12142.63,False,,,Escola Fictícia 073,Niterói,RJ,53
+R0178,2026-06-12T00:00:00,V14,Anos Iniciais,Manhã,2026-06-14,2026-06-12,13:45,14:54,Método próprio,,2375.82,4404.0,True,3.0,,Escola Fictícia 187,Porto Alegre,RS,69
+R0179,2026-09-10T00:00:00,V11,Anos Finais,Tarde,2026-08-26,2026-09-07,15:15,15:49,Não informado,4806.0,5708.03,18475.34,True,1.0,,Escola Fictícia 004,Porto Alegre,RS,34
+R0180,2026-06-07T00:00:00,V01,Ensino Médio,Integral,2026-05-24,2026-06-07,09:15,11:06,Sistema Beta,2333.0,1812.9,4419.29,False,,Recepção cordial.,Escola Fictícia 051,Belo Horizonte,MG,111
+R0181,2026-06-20T00:00:00,V12,Ensino Médio,Tarde,2026-06-08,2026-06-20,09:15,10:47,Sistema Beta,4758.41,3840.53,15543.65,True,3.0,Não mostraram o refeitório.,Escola Fictícia 016,Campinas,SP,92
+R0182,2026-08-13T00:00:00,V06,Ensino Médio,Manhã,2026-08-03,2026-08-09,15:30,17:16,Método próprio,,3879.0,11479.0,True,1.0,,Escola Fictícia 049,Campinas,SP,106
+R0183,2026-09-13T00:00:00,V14,Anos Iniciais,Manhã,2026-09-06,2026-09-13,15:15,17:03,Sistema Alfa,6341.91,6341.91,11078.58,True,3.0,Não mostraram o refeitório.,Escola Fictícia 169,Curitiba,PR,108
+R0184,2026-08-19T00:00:00,V12,Ensino Médio,Tarde,2026-08-17,2026-08-15,09:00,09:56,Método próprio,5533.0,5241.93,8863.26,True,1.0,,Escola Fictícia 135,Porto Alegre,RS,56
+R0185,2026-09-07T00:00:00,V11,Anos Finais,Integral,2026-08-28,2026-09-01,11:15,12:52,Sistema Alfa,,4667.0,10046.57,True,2.0,,Escola Fictícia 133,Rio de Janeiro,RJ,97
+R0186,2026-08-19T00:00:00,V13,Anos Finais,Tarde,2026-08-08,2026-08-16,13:30,14:47,Sistema Beta,5403.48,4831.8,17916.0,True,3.0,Esperou 20 min na portaria.,Escola Fictícia 169,Curitiba,PR,77
+R0187,2026-06-30T00:00:00,V03,Anos Finais,Tarde,2026-06-25,2026-06-29,08:30,10:10,Método próprio,1622.36,85404.0,2806.31,True,5.0,Recepção cordial.,Escola Fictícia 078,São Paulo,SP,100
+R0188,2026-08-03T00:00:00,V15,Ensino Médio,Tarde,2026-07-29,2026-08-01,09:30,10:04,Método próprio,6561.0,7515.04,20550.0,True,1.0,,Escola Fictícia 186,Curitiba,PR,34
+R0189,2026-06-07T00:00:00,V07,Anos Finais,Tarde,2026-05-31,2026-06-06,10:30,12:04,Sistema Alfa,3555.54,3651.5,10412.76,True,4.0,,Escola Fictícia 014,Curitiba,PR,94
+R0190,2026-09-09T00:00:00,V02,Anos Finais,Tarde,2026-08-27,2026-09-08,10:45,12:26,Sistema Beta,5702.0,5309.76,10157.25,True,5.0,,Escola Fictícia 103,Campinas,SP,101
+R0191,2026-08-29T00:00:00,V04,Anos Iniciais,Integral,2026-08-22,2026-08-23,10:30,12:18,Sistema Alfa,6782.33,,12078.86,True,5.0,Esperou 20 min na portaria.,Escola Fictícia 083,Curitiba,PR,108
+R0192,2026-09-01T00:00:00,V08,Anos Iniciais,Integral,2026-08-15,2026-08-28,15:45,16:17,Método próprio,2437.42,2111.0,6866.2,True,2.0,,Escola Fictícia 074,Curitiba,PR,32
+R0193,2026-06-08T00:00:00,V07,Educação Infantil,Tarde,2026-05-30,2026-06-07,08:00,09:19,Não informado,5732.0,2942.61,11269.6,True,3.0,,Escola Fictícia 179,Rio de Janeiro,RJ,79
+R0194,2026-08-13T00:00:00,V01,Anos Finais,Tarde,2026-08-02,2026-08-07,14:15,14:47,Método próprio,3038.0,3599.0,6270.98,True,3.0,,Escola Fictícia 011,Curitiba,PR,32
+R0195,2026-08-07T00:00:00,V11,Anos Iniciais,Integral,2026-07-26,2026-08-06,11:45,12:45,Sistema Beta,5752.0,4202.47,18770.73,True,3.0,,Escola Fictícia 023,Belo Horizonte,MG,60
+R0196,2026-09-29T00:00:00,V05,Ensino Médio,Integral,2026-09-23,2026-09-26,16:00,16:53,Não informado,4781.07,5336.11,8743.92,True,1.0,Coordenadora apresentou o projeto pedagógico.,Escola Fictícia 168,Porto Alegre,RS,53
+R0197,2026-07-01T00:00:00,V14,Ensino Médio,Tarde,2026-06-20,2026-06-30,08:30,09:10,Método próprio,1520.11,1258.86,,True,5.0,Não mostraram o refeitório.,Escola Fictícia 156,Campinas,SP,40
+R0198,2026-06-30T00:00:00,V12,Ensino Médio,Integral,2026-06-13,2026-06-26,10:45,12:33,Sistema Alfa,2096.95,1676.0,6143.71,True,4.0,Recepção cordial.,Escola Fictícia 057,Rio de Janeiro,RJ,108
+R0199,2026-08-04T00:00:00,V14,Anos Finais,Tarde,2026-07-15,2026-07-29,11:45,12:20,Método próprio,5899.92,4765.0,9654.44,True,1.0,,Escola Fictícia 134,Campinas,SP,35
+R0200,2026-06-18T00:00:00,V02,Anos Finais,Tarde,2026-06-12,2026-06-15,16:15,17:35,Sistema Beta,,4475.81,12961.0,True,2.0,,Escola Fictícia 024,Belo Horizonte,MG,80
+R0201,2026-08-11T00:00:00,V03,Anos Iniciais,Integral,2026-07-26,2026-08-05,14:45,15:20,Sistema Beta,2645.53,2920.33,9051.89,True,5.0,Recepção cordial.,Escola Fictícia 187,Porto Alegre,RS,35
+R0202,2026-06-05T00:00:00,V11,Ensino Médio,Tarde,2026-05-22,2026-06-01,08:45,10:18,Sistema Beta,6115.69,5170.0,9274.0,True,1.0,,Escola Fictícia 034,Curitiba,PR,93
+R0203,2026-06-22T00:00:00,V03,Anos Iniciais,Integral,2026-06-18,2026-06-19,08:15,08:49,Sistema Alfa,1455.0,817.0,434865.0,True,3.0,,Escola Fictícia 054,Belo Horizonte,MG,34
+R0204,2026-09-29T00:00:00,V02,Anos Finais,Tarde,2026-09-27,2026-09-28,12:30,13:47,Não informado,3047.38,1662.0,9233.97,True,4.0,Recepção cordial.,Escola Fictícia 192,Campinas,SP,77
+R0205,2026-08-21T00:00:00,V10,Ensino Médio,Integral,2026-08-02,2026-08-17,12:45,14:32,Sistema Beta,1776.19,1328.05,,True,5.0,,Escola Fictícia 124,Curitiba,PR,107
+R0206,2026-06-21T00:00:00,V05,Anos Finais,Manhã,2026-06-04,2026-06-16,14:45,15:20,Sistema Beta,6150.55,6150.55,21020.02,True,2.0,,Escola Fictícia 120,Belo Horizonte,MG,35
+R0207,2026-06-10T00:00:00,V09,Anos Finais,Tarde,2026-05-21,2026-06-04,13:30,15:26,Não informado,6893.0,5770.38,19320.95,True,1.0,Recepção cordial.,Escola Fictícia 186,Curitiba,PR,116
+R0208,2026-07-14T00:00:00,V10,Educação Infantil,Tarde,2026-06-30,2026-07-13,13:00,13:49,Não informado,,1770.48,4456.15,False,,,Escola Fictícia 054,Belo Horizonte,MG,49
+R0209,2026-06-28T00:00:00,V14,Anos Finais,Tarde,2026-06-21,2026-06-23,08:15,08:56,Não informado,,1145.0,6955.0,False,,,Escola Fictícia 056,Belo Horizonte,MG,41
+R0210,2026-09-19T00:00:00,V10,Anos Finais,Integral,2026-09-10,2026-09-19,12:00,13:57,Método próprio,6060.61,3226.05,13282.58,True,3.0,,Escola Fictícia 118,São Paulo,SP,117
+R0211,2026-07-10T00:00:00,V04,Anos Iniciais,Manhã,2026-07-11,2026-07-06,16:00,16:56,Método próprio,1766.0,1766.74,4609.64,True,3.0,,Escola Fictícia 070,Campinas,SP,56
+R0212,2026-06-16T00:00:00,V03,Educação Infantil,Integral,2026-06-05,2026-06-12,15:30,16:39,Não informado,3125.5,3125.5,,True,5.0,,Escola Fictícia 028,Curitiba,PR,69
+R0213,2026-08-18T00:00:00,V06,Ensino Médio,Tarde,2026-08-13,2026-08-18,14:15,16:14,Não informado,6647.76,3464.71,19522.45,True,3.0,,Escola Fictícia 037,Porto Alegre,RS,119
+R0214,2026-06-12T00:00:00,V04,Ensino Médio,Tarde,2026-05-28,2026-06-10,15:45,17:30,Sistema Alfa,667412.0,5590.66,13951.0,True,5.0,,Escola Fictícia 084,Campinas,SP,105
+R0215,2026-08-18T00:00:00,V08,Educação Infantil,Manhã,2026-08-08,2026-08-16,09:45,10:37,Não informado,590633.0,5906.0,22196.0,True,5.0,,Escola Fictícia 125,Campinas,SP,52
+R0216,2026-08-13T00:00:00,V15,Anos Finais,Manhã,2026-08-03,2026-08-08,15:15,16:11,Não informado,6043.0,5897.06,21873.0,True,5.0,,Escola Fictícia 170,Niterói,RJ,56
+R0217,2026-08-14T00:00:00,V07,Anos Iniciais,Integral,2026-07-28,2026-08-11,09:30,10:03,Não informado,3330.62,3324.77,8198.0,True,4.0,Esperou 20 min na portaria.,Escola Fictícia 014,Curitiba,PR,33
+R0218,2026-08-30T00:00:00,V13,Ensino Médio,Tarde,2026-08-22,2026-08-25,09:00,09:48,Sistema Beta,2968.0,1766.46,7600.0,True,4.0,,Escola Fictícia 074,Curitiba,PR,48
+R0219,2026-06-01T00:00:00,V10,Ensino Médio,Integral,2026-05-22,2026-06-01,11:30,12:52,Método próprio,4333.8,,11538.05,True,1.0,Recepção cordial.,Escola Fictícia 048,Curitiba,PR,82
+R0220,2026-09-07T00:00:00,V12,Anos Finais,Tarde,2026-08-23,2026-09-03,09:30,11:18,Não informado,5668.0,486855.0,12601.41,True,1.0,Coordenadora apresentou o projeto pedagógico.,Escola Fictícia 063,Belo Horizonte,MG,108
+R0221,2026-07-04T00:00:00,V03,Educação Infantil,Tarde,2026-07-03,2026-07-04,10:00,11:54,Não informado,2642.51,2642.51,9631.02,True,5.0,,Escola Fictícia 187,Porto Alegre,RS,114
+R0222,2026-08-25T00:00:00,V10,Anos Iniciais,Tarde,2026-08-16,2026-08-24,10:30,12:29,Sistema Alfa,,2868.0,12851.7,True,5.0,Coordenadora apresentou o projeto pedagógico.,Escola Fictícia 152,Campinas,SP,119
+R0223,2026-09-08T00:00:00,V05,Anos Iniciais,Integral,2026-08-22,2026-09-05,10:45,12:06,Não informado,3805.27,3723.0,9977.0,True,5.0,Recepção cordial.,Escola Fictícia 014,Curitiba,PR,81
+R0224,2026-08-26T00:00:00,V11,Anos Iniciais,Integral,2026-08-15,2026-08-21,14:30,15:42,Sistema Beta,6176.0,4779.0,14101.32,True,3.0,,Escola Fictícia 025,Belo Horizonte,MG,72
+R0225,2026-08-11T00:00:00,V11,Educação Infantil,Integral,2026-08-05,2026-08-07,13:15,14:21,Sistema Beta,5107.7,5107.0,,False,,Esperou 20 min na portaria.,Escola Fictícia 004,Porto Alegre,RS,66
+R0226,2026-08-30T00:00:00,V01,Ensino Médio,Tarde,2026-08-09,2026-08-24,15:30,16:54,Método próprio,2876.0,3010.54,10160.66,True,3.0,,Escola Fictícia 065,Curitiba,PR,84
+R0227,2026-08-26T00:00:00,V12,Anos Finais,Tarde,2026-08-14,2026-08-22,16:45,17:42,Sistema Alfa,3718.0,1949.94,11530.0,False,,Coordenadora apresentou o projeto pedagógico.,Escola Fictícia 157,Porto Alegre,RS,57
+R0228,2026-09-24T00:00:00,V10,Anos Finais,Tarde,2026-09-17,2026-09-24,16:45,18:16,Não informado,3016.03,1514.0,11753.66,True,1.0,Coordenadora apresentou o projeto pedagógico.,Escola Fictícia 039,Curitiba,PR,91
+R0229,2026-09-09T00:00:00,V02,Ensino Médio,Integral,2026-08-24,2026-09-06,11:15,11:20,Método próprio,2136.47,2408.92,7048.97,True,3.0,,Escola Fictícia 021,Niterói,RJ,5
+R0230,2026-08-08T00:00:00,V14,Anos Iniciais,Integral,2026-07-25,2026-08-03,15:00,15:34,Não informado,6789.0,4400.65,12587.0,True,1.0,,Escola Fictícia 139,Belo Horizonte,MG,34
+R0231,2026-08-27T00:00:00,V13,Anos Iniciais,Manhã,2026-08-24,2026-08-23,12:00,13:28,Não informado,5975.78,343268.0,23637.0,True,1.0,,Escola Fictícia 012,Rio de Janeiro,RJ,88
+R0232,2026-09-19T00:00:00,V04,Educação Infantil,Manhã,2026-09-03,2026-09-16,08:15,09:27,Sistema Beta,231866.0,1759.0,5658.3,True,4.0,Recepção cordial.,Escola Fictícia 140,Niterói,RJ,72
+R0233,2026-09-30T00:00:00,V04,Anos Iniciais,Integral,2026-09-25,2026-09-27,12:45,14:43,Não informado,2614.19,,802028.0,True,2.0,,Escola Fictícia 002,Belo Horizonte,MG,118
+R0234,2026-06-22T00:00:00,V03,Ensino Médio,Tarde,2026-06-07,2026-06-16,13:15,14:44,Sistema Alfa,3504.37,3504.0,5729.89,True,3.0,,Escola Fictícia 143,Niterói,RJ,89
+R0235,2026-09-27T00:00:00,V08,Anos Finais,Tarde,2026-09-09,2026-09-22,09:00,10:38,Sistema Beta,,1124.88,3633.62,True,4.0,,Escola Fictícia 086,Porto Alegre,RS,98
+R0236,2026-07-04T00:00:00,V04,Anos Finais,Tarde,2026-06-27,2026-06-29,15:00,16:25,Não informado,4778.02,3638.17,13959.78,True,4.0,,Escola Fictícia 052,Belo Horizonte,MG,85
+R0237,2026-09-09T00:00:00,V14,Ensino Médio,Manhã,2026-08-31,2026-09-06,12:15,14:06,Sistema Alfa,6098.6,6699.33,9369.03,True,5.0,Esperou 20 min na portaria.,Escola Fictícia 118,São Paulo,SP,111
+R0238,2026-07-02T00:00:00,V13,Educação Infantil,Tarde,2026-06-14,2026-06-29,10:00,11:23,Não informado,6513.21,3409.89,,False,,,Escola Fictícia 084,Campinas,SP,83
+R0239,2026-06-15T00:00:00,V13,Anos Iniciais,Integral,2026-06-11,2026-06-12,12:15,14:15,Não informado,6177.17,6177.0,,True,5.0,Recepção cordial.,Escola Fictícia 062,Porto Alegre,RS,120
+R0240,2026-07-13T00:00:00,V02,Ensino Médio,Tarde,2026-07-17,2026-07-13,12:15,14:12,Método próprio,5717.0,6500.29,11080.59,True,1.0,,Escola Fictícia 099,Rio de Janeiro,RJ,117
+R0241,2026-07-03T00:00:00,V06,Ensino Médio,Tarde,2026-06-22,2026-07-01,15:15,16:13,Sistema Alfa,6796.75,4716.96,22256.0,True,5.0,Coordenadora apresentou o projeto pedagógico.,Escola Fictícia 036,Rio de Janeiro,RJ,58
+R0242,2026-09-12T00:00:00,V05,Educação Infantil,Integral,2026-08-31,2026-09-11,09:15,10:43,Sistema Alfa,5837.88,6828.0,16356.0,True,2.0,,Escola Fictícia 116,Porto Alegre,RS,88
+R0243,2026-07-27T00:00:00,V10,Anos Finais,Integral,2026-07-16,2026-07-24,08:30,09:24,Método próprio,5570.77,4811.0,15739.75,True,2.0,,Escola Fictícia 034,Curitiba,PR,54
+R0244,2026-07-13T00:00:00,V03,Anos Iniciais,Integral,2026-07-07,2026-07-10,11:45,13:02,Método próprio,6046.08,6046.08,19772.0,True,1.0,Esperou 20 min na portaria.,Escola Fictícia 034,Curitiba,PR,77
+R0245,2026-07-15T00:00:00,V03,Anos Finais,Manhã,2026-07-01,2026-07-11,12:30,13:23,Não informado,2585.47,1560.49,4817.93,True,3.0,,Escola Fictícia 061,Porto Alegre,RS,53
+R0246,2026-08-06T00:00:00,V12,Educação Infantil,Integral,2026-07-29,2026-08-04,12:45,13:52,Não informado,5550.0,5882.16,15971.76,True,5.0,,Escola Fictícia 190,Porto Alegre,RS,67
+R0247,2026-07-13T00:00:00,V08,Anos Finais,Integral,2026-07-11,2026-07-12,11:15,12:20,Não informado,5537.0,6480.66,10354.0,False,,,Escola Fictícia 115,Porto Alegre,RS,65
+R0248,2026-07-20T00:00:00,V15,Ensino Médio,Manhã,2026-07-10,2026-07-15,16:00,16:57,Não informado,4976.04,3493.4,19759.62,True,4.0,,Escola Fictícia 004,Porto Alegre,RS,57
+R0249,2026-06-05T00:00:00,V08,Educação Infantil,Tarde,2026-05-25,2026-06-01,12:45,13:37,Método próprio,2242.86,,3514.78,True,2.0,,Escola Fictícia 194,Porto Alegre,RS,52
+R0250,2026-09-27T00:00:00,V07,Anos Finais,Integral,2026-09-18,2026-09-23,15:15,15:48,Não informado,2886.0,217393.0,,True,1.0,Esperou 20 min na portaria.,Escola Fictícia 032,Belo Horizonte,MG,33
+R0251,2026-07-15T00:00:00,V11,Educação Infantil,Integral,2026-07-03,2026-07-11,10:30,11:20,Método próprio,,,4170.0,True,3.0,Coordenadora apresentou o projeto pedagógico.,Escola Fictícia 149,Porto Alegre,RS,50
+R0252,2026-08-28T00:00:00,V04,Anos Iniciais,Integral,2026-08-22,2026-08-28,13:15,13:46,Sistema Beta,1970.0,225547.0,5707.0,True,4.0,Recepção cordial.,Escola Fictícia 070,Campinas,SP,31
+R0253,2026-06-11T00:00:00,V12,Anos Finais,Manhã,2026-06-08,2026-06-10,08:45,09:59,Método próprio,3472.34,3188.0,6444.32,True,4.0,,Escola Fictícia 107,Belo Horizonte,MG,74
+R0254,2026-09-06T00:00:00,V02,Anos Finais,Integral,2026-08-24,2026-09-06,08:45,08:48,Método próprio,,1631.0,3966.0,False,,,Escola Fictícia 021,Niterói,RJ,3
+R0255,2026-09-23T00:00:00,V10,Educação Infantil,Integral,2026-09-05,2026-09-17,13:30,14:20,Sistema Alfa,,2394.16,9013.2,True,5.0,Esperou 20 min na portaria.,Escola Fictícia 008,Niterói,RJ,50
+R0256,2026-08-03T00:00:00,V02,Anos Finais,Manhã,2026-07-25,2026-07-31,10:45,12:41,Sistema Beta,4495.09,3581.98,,True,3.0,,Escola Fictícia 130,Belo Horizonte,MG,116
+R0257,2026-08-03T00:00:00,V06,Anos Iniciais,Manhã,2026-07-19,2026-07-29,15:15,16:55,Não informado,2833.0,1554.64,7951.0,True,4.0,,Escola Fictícia 030,Belo Horizonte,MG,100
+R0258,2026-06-20T00:00:00,V07,Ensino Médio,Tarde,2026-06-02,2026-06-14,10:00,11:16,Sistema Beta,,4637.21,18754.0,True,5.0,Coordenadora apresentou o projeto pedagógico.,Escola Fictícia 103,Campinas,SP,76
+R0259,2026-06-15T00:00:00,V07,Anos Finais,Manhã,2026-06-12,2026-06-14,15:15,17:05,Sistema Alfa,5478.0,4649.76,,False,,Esperou 20 min na portaria.,Escola Fictícia 038,Porto Alegre,RS,110
+R0260,2026-08-05T00:00:00,V08,Educação Infantil,Manhã,2026-07-24,2026-08-02,13:00,13:34,Não informado,4336.16,3122.0,,True,1.0,,Escola Fictícia 076,Curitiba,PR,34
+R0261,2026-09-10T00:00:00,V11,Anos Finais,Tarde,2026-09-04,2026-09-06,15:45,17:15,Não informado,2248.98,1903.27,4094.25,True,1.0,Recepção cordial.,Escola Fictícia 184,Campinas,SP,90
+R0262,2026-07-19T00:00:00,V02,Anos Finais,Manhã,2026-07-07,2026-07-14,13:30,14:52,Sistema Alfa,2048.71,1471.94,3264.0,True,2.0,,Escola Fictícia 196,Rio de Janeiro,RJ,82
+R0263,2026-08-31T00:00:00,V08,Anos Finais,Manhã,2026-08-21,2026-08-29,13:45,15:28,Sistema Beta,4194.62,4194.62,11503.0,True,4.0,Esperou 20 min na portaria.,Escola Fictícia 108,São Paulo,SP,103
+R0264,2026-07-10T00:00:00,V06,Educação Infantil,Integral,2026-06-29,2026-07-09,11:00,12:44,Não informado,2573.18,2243.16,8127.77,True,1.0,,Escola Fictícia 074,Curitiba,PR,104
+R0265,2026-08-29T00:00:00,V12,Educação Infantil,Integral,2026-08-12,2026-08-25,08:15,09:58,Não informado,4714.45,4462.45,8845.0,True,4.0,,Escola Fictícia 160,Campinas,SP,103
+R0266,2026-09-15T00:00:00,V03,Anos Iniciais,Manhã,2026-08-31,2026-09-15,11:45,12:49,Sistema Beta,221658.0,1474.67,6014.0,True,3.0,,Escola Fictícia 106,Belo Horizonte,MG,64
+R0267,2026-06-20T00:00:00,V10,Anos Finais,Manhã,2026-06-17,2026-06-18,12:15,14:07,Sistema Alfa,4566.0,2459.0,16960.12,True,4.0,Esperou 20 min na portaria.,Escola Fictícia 052,Belo Horizonte,MG,112
+R0268,2026-09-09T00:00:00,V12,Anos Iniciais,Tarde,2026-08-25,2026-09-03,16:30,18:03,Não informado,2582.68,1857.95,10136.53,True,1.0,,Escola Fictícia 061,Porto Alegre,RS,93
+R0269,2026-07-18T00:00:00,V11,Educação Infantil,Integral,2026-07-06,2026-07-18,13:45,15:15,Método próprio,6587.0,659366.0,13827.94,True,2.0,,Escola Fictícia 015,Belo Horizonte,MG,90
+R0270,2026-09-21T00:00:00,V04,Anos Iniciais,Tarde,2026-09-15,2026-09-19,14:00,15:20,Sistema Beta,4067.0,,14127.3,True,3.0,,Escola Fictícia 176,Porto Alegre,RS,80
+R0271,2026-09-30T00:00:00,V12,Educação Infantil,Manhã,2026-09-13,2026-09-27,14:00,14:50,Método próprio,6074.0,613841.0,11179.13,True,3.0,Coordenadora apresentou o projeto pedagógico.,Escola Fictícia 121,Belo Horizonte,MG,50
+R0272,2026-06-27T00:00:00,V05,Anos Iniciais,Manhã,2026-06-17,2026-06-21,10:45,11:55,Método próprio,5315.39,5215.6,12987.0,True,2.0,Recepção cordial.,Escola Fictícia 148,Porto Alegre,RS,70
+R0273,2026-08-23T00:00:00,V02,Anos Finais,Manhã,2026-08-12,2026-08-22,09:45,10:40,Método próprio,3145.41,2517.05,10799.0,True,1.0,Não mostraram o refeitório.,Escola Fictícia 006,São Paulo,SP,55
+R0274,2026-07-02T00:00:00,V11,Anos Iniciais,Tarde,2026-06-23,2026-06-27,12:30,14:03,Método próprio,3779.59,4522.82,8411.4,True,2.0,Esperou 20 min na portaria.,Escola Fictícia 031,Campinas,SP,93
+R0275,2026-08-22T00:00:00,V02,Educação Infantil,Manhã,2026-08-14,2026-08-22,15:15,16:26,Método próprio,1829.0,1822.37,4365.0,True,2.0,Recepção cordial.,Escola Fictícia 095,Belo Horizonte,MG,71
+R0276,2026-08-21T00:00:00,V15,Ensino Médio,Manhã,2026-08-12,2026-08-19,14:30,15:16,Não informado,2757.12,1706.4,5113.05,True,5.0,,Escola Fictícia 002,Belo Horizonte,MG,46
+R0277,2026-09-17T00:00:00,V12,Ensino Médio,Manhã,2026-09-10,2026-09-15,14:30,15:33,Sistema Beta,2041.24,1643.28,4234.86,True,3.0,,Escola Fictícia 128,São Paulo,SP,63
+R0278,2026-09-25T00:00:00,V02,Anos Iniciais,Tarde,2026-09-08,2026-09-23,15:30,17:30,Sistema Alfa,3508.0,,10202.0,True,1.0,,Escola Fictícia 112,São Paulo,SP,120
+R0279,2026-06-26T00:00:00,V10,Educação Infantil,Tarde,2026-06-17,2026-06-24,11:45,13:41,Não informado,5688.2,5554.22,18596.23,True,3.0,Coordenadora apresentou o projeto pedagógico.,Escola Fictícia 135,Porto Alegre,RS,116
+R0280,2026-07-17T00:00:00,V10,Ensino Médio,Manhã,2026-07-12,2026-07-13,15:30,17:12,Sistema Alfa,5467.49,2946.29,18738.14,True,3.0,,Escola Fictícia 153,Belo Horizonte,MG,102
+R0281,2026-07-27T00:00:00,V02,Anos Finais,Integral,2026-07-17,2026-07-22,10:00,11:08,Método próprio,5181.81,4780.0,13944.77,True,3.0,,Escola Fictícia 042,Niterói,RJ,68
+R0282,2026-07-28T00:00:00,V08,Ensino Médio,Manhã,2026-07-15,2026-07-26,08:30,09:59,Sistema Alfa,1840.99,1599.0,5911.03,True,2.0,,Escola Fictícia 095,Belo Horizonte,MG,89
+R0283,2026-08-14T00:00:00,V02,Educação Infantil,Manhã,2026-08-08,2026-08-10,16:00,17:35,Método próprio,4257.57,2883.93,10568.96,False,,Coordenadora apresentou o projeto pedagógico.,Escola Fictícia 076,Curitiba,PR,95
+R0284,2026-08-02T00:00:00,V01,Educação Infantil,Tarde,2026-07-16,2026-07-29,12:30,13:23,Não informado,2340.12,2273.0,6202.26,False,,Não mostraram o refeitório.,Escola Fictícia 081,Niterói,RJ,53
+R0285,2026-08-19T00:00:00,V08,Anos Iniciais,Integral,2026-08-12,2026-08-18,14:30,15:11,Sistema Alfa,1842.66,1164.0,6403.3,False,3.0,,Escola Fictícia 078,São Paulo,SP,41
+R0286,2026-06-03T00:00:00,V06,Educação Infantil,Manhã,2026-06-01,2026-06-03,10:45,12:17,Não informado,5172.0,3654.0,17291.59,True,5.0,Coordenadora apresentou o projeto pedagógico.,Escola Fictícia 038,Porto Alegre,RS,92
+R0287,2026-08-05T00:00:00,V02,Ensino Médio,Integral,2026-07-24,2026-08-02,15:15,15:52,Não informado,5885.25,4046.07,,True,3.0,,Escola Fictícia 010,São Paulo,SP,37
+R0288,2026-10-01T00:00:00,V08,Anos Iniciais,Integral,2026-09-14,2026-09-25,15:15,16:22,Método próprio,3964.55,,7226.35,True,4.0,Recepção cordial.,Escola Fictícia 130,Belo Horizonte,MG,67
+R0289,2026-08-09T00:00:00,V02,Anos Finais,Tarde,2026-07-29,2026-08-03,16:00,16:32,Sistema Alfa,3810.0,4197.34,7849.8,True,2.0,,Escola Fictícia 107,Belo Horizonte,MG,32
+R0290,2026-09-27T00:00:00,V10,Educação Infantil,Integral,2026-09-12,2026-09-21,10:00,12:00,Sistema Alfa,3273.61,3368.66,5876.61,True,4.0,,Escola Fictícia 197,Curitiba,PR,120
+R0291,2026-08-10T00:00:00,V13,Educação Infantil,Manhã,2026-07-27,2026-08-04,09:15,11:07,Não informado,1778.95,1436.28,3047.49,True,1.0,Coordenadora apresentou o projeto pedagógico.,Escola Fictícia 182,Porto Alegre,RS,112
+R0292,2026-06-20T00:00:00,V08,Anos Iniciais,Manhã,2026-06-07,2026-06-20,14:15,15:02,Método próprio,5165.0,6023.87,20426.85,True,4.0,,Escola Fictícia 162,Curitiba,PR,47
+R0293,2026-06-22T00:00:00,V01,Anos Finais,Integral,2026-06-05,2026-06-20,16:30,17:53,Método próprio,,7085.0,26215.0,True,5.0,Não mostraram o refeitório.,Escola Fictícia 170,Niterói,RJ,83
+R0294,2026-09-12T00:00:00,V09,Anos Finais,Integral,2026-08-30,2026-09-12,11:30,11:35,Sistema Beta,,4767.63,20218.72,True,2.0,,Escola Fictícia 179,Rio de Janeiro,RJ,5
+R0295,2026-08-07T00:00:00,V06,Anos Iniciais,Integral,2026-08-02,2026-08-04,13:30,15:20,Sistema Alfa,6694.93,5450.0,20549.17,False,,Coordenadora apresentou o projeto pedagógico.,Escola Fictícia 186,Curitiba,PR,110
+R0296,2026-09-09T00:00:00,V03,Ensino Médio,Tarde,2026-08-26,2026-09-09,10:45,12:21,Não informado,6698.35,6999.67,12225.55,False,,,Escola Fictícia 077,Curitiba,PR,96
+R0297,2026-08-07T00:00:00,V09,Anos Iniciais,Tarde,2026-07-24,2026-08-06,12:45,14:36,Sistema Beta,3154.71,,10209.19,True,4.0,,Escola Fictícia 104,Porto Alegre,RS,111
+R0298,2026-06-19T00:00:00,V01,Anos Iniciais,Manhã,2026-06-06,2026-06-16,09:00,10:17,Método próprio,2824.21,2152.0,10513.54,False,4.0,Não mostraram o refeitório.,Escola Fictícia 144,Belo Horizonte,MG,77
+R0299,2026-07-21T00:00:00,V03,Ensino Médio,Tarde,2026-07-13,2026-07-15,14:45,16:28,Sistema Beta,5731.69,,20058.0,True,3.0,,Escola Fictícia 001,São Paulo,SP,103
+R0300,2026-06-07T00:00:00,V10,Educação Infantil,Integral,2026-05-26,2026-06-06,12:00,12:51,Sistema Alfa,5226.12,3065.89,19556.97,True,3.0,Esperou 20 min na portaria.,Escola Fictícia 102,Porto Alegre,RS,51
+R0301,2026-06-30T00:00:00,V03,Ensino Médio,Manhã,2026-06-23,2026-06-27,15:00,16:38,Método próprio,1527.99,1762.83,6034.74,True,1.0,,Escola Fictícia 005,Curitiba,PR,98
+R0302,2026-06-23T00:00:00,V15,Anos Finais,Tarde,2026-06-15,2026-06-20,10:00,11:48,Sistema Beta,3793.0,2158.0,6181.73,True,1.0,Esperou 20 min na portaria.,Escola Fictícia 066,Rio de Janeiro,RJ,108
+R0303,2026-08-04T00:00:00,V05,Educação Infantil,Manhã,2026-07-28,2026-08-04,12:00,13:10,Sistema Beta,5008.62,5008.62,8563.0,True,4.0,,Escola Fictícia 127,Curitiba,PR,70
+R0304,2026-06-22T00:00:00,V15,Ensino Médio,Tarde,2026-06-09,2026-06-22,14:45,14:50,Sistema Alfa,4738.01,5593.0,18943.0,True,5.0,,Escola Fictícia 096,Porto Alegre,RS,5
+R0305,2026-09-07T00:00:00,V09,Anos Finais,Integral,2026-08-25,2026-09-03,12:00,13:20,Sistema Beta,2727.0,3040.0,8916.56,True,5.0,Coordenadora apresentou o projeto pedagógico.,Escola Fictícia 073,Niterói,RJ,80
+R0306,2026-08-22T00:00:00,V07,Educação Infantil,Integral,2026-08-18,2026-08-16,08:45,09:15,Não informado,2637.95,2605.0,9338.71,True,4.0,,Escola Fictícia 088,Curitiba,PR,30
+R0307,2026-06-28T00:00:00,V15,Anos Finais,Manhã,2026-06-09,2026-06-23,08:00,09:29,Método próprio,378921.0,1947.0,13341.96,True,1.0,Coordenadora apresentou o projeto pedagógico.,Escola Fictícia 154,Porto Alegre,RS,89
+R0308,2026-09-25T00:00:00,V09,Anos Iniciais,Integral,2026-09-12,2026-09-24,11:00,11:55,Não informado,5641.29,5067.98,9379.34,True,1.0,Esperou 20 min na portaria.,Escola Fictícia 010,São Paulo,SP,55
+R0309,2026-07-12T00:00:00,V06,Ensino Médio,Tarde,2026-07-02,2026-07-06,08:30,10:27,Sistema Alfa,6692.99,7764.89,18331.68,True,4.0,,Escola Fictícia 134,Campinas,SP,117
+R0310,2026-07-24T00:00:00,V15,Anos Iniciais,Manhã,2026-07-15,2026-07-24,08:45,09:39,Não informado,1911.17,1257.44,5854.38,True,1.0,,Escola Fictícia 013,Belo Horizonte,MG,54
+R0311,2026-09-28T00:00:00,V13,Ensino Médio,Manhã,2026-09-22,2026-09-28,11:00,12:30,Sistema Beta,3919.94,3385.94,6474.64,True,1.0,,Escola Fictícia 152,Campinas,SP,90
+R0312,2026-09-12T00:00:00,V14,Educação Infantil,Tarde,2026-09-16,2026-09-11,14:00,14:43,Não informado,2554.72,1995.69,7793.25,True,3.0,Recepção cordial.,Escola Fictícia 033,Porto Alegre,RS,43
+R0313,2026-08-17T00:00:00,V07,Ensino Médio,Integral,2026-08-11,2026-08-15,08:00,09:45,Método próprio,3110.67,3110.67,5008.73,True,5.0,Coordenadora apresentou o projeto pedagógico.,Escola Fictícia 117,São Paulo,SP,105
+R0314,2026-08-09T00:00:00,V04,Educação Infantil,Tarde,2026-07-27,2026-08-09,15:30,17:17,Sistema Beta,2745.18,2636.4,1035276.0,True,1.0,,Escola Fictícia 080,São Paulo,SP,107
+R0315,2026-08-04T00:00:00,V04,Anos Iniciais,Tarde,2026-07-20,2026-07-30,13:30,14:53,Sistema Alfa,4153.47,3518.62,1420849.0,False,,Não mostraram o refeitório.,Escola Fictícia 178,Curitiba,PR,83
+R0316,2026-09-14T00:00:00,V01,Anos Iniciais,Manhã,2026-09-13,2026-09-14,09:30,10:03,Método próprio,5194.33,5915.0,17126.19,False,,Esperou 20 min na portaria.,Escola Fictícia 053,Porto Alegre,RS,33
+R0317,2026-09-18T00:00:00,V13,Anos Finais,Integral,2026-09-11,2026-09-16,08:15,09:33,Sistema Beta,2170.0,1548.0,8668.0,True,3.0,Recepção cordial.,Escola Fictícia 051,Belo Horizonte,MG,78
+R0318,2026-10-03T00:00:00,V09,Anos Finais,Manhã,2026-09-24,2026-09-27,11:45,13:43,Sistema Beta,3715.55,3842.0,8174.88,True,2.0,Não mostraram o refeitório.,Escola Fictícia 031,Campinas,SP,118
+R0319,2026-09-11T00:00:00,V12,Anos Finais,Integral,2026-09-01,2026-09-09,09:15,10:50,Sistema Beta,,1443.95,4939.0,True,5.0,Recepção cordial.,Escola Fictícia 054,Belo Horizonte,MG,95
+R0320,2026-06-27T00:00:00,V13,Educação Infantil,Tarde,2026-06-18,2026-06-26,14:15,15:24,Sistema Alfa,1510.25,1150.62,2420.71,True,2.0,,Escola Fictícia 054,Belo Horizonte,MG,69
+R0321,2026-07-24T00:00:00,V05,Anos Iniciais,Manhã,2026-07-05,2026-07-18,12:45,13:18,Sistema Alfa,5919.01,3300.99,11842.55,True,1.0,,Escola Fictícia 120,Belo Horizonte,MG,33
+R0322,2026-09-02T00:00:00,V10,Educação Infantil,Tarde,2026-08-13,2026-08-27,10:30,11:01,Não informado,4571.0,3577.88,15123.7,True,3.0,,Escola Fictícia 191,Niterói,RJ,31
+R0323,2026-09-03T00:00:00,V03,Anos Iniciais,Tarde,2026-08-18,2026-09-01,09:30,10:24,Sistema Alfa,3049.42,2485.0,7277.92,True,4.0,,Escola Fictícia 142,Campinas,SP,54
+R0324,2026-08-11T00:00:00,V04,Ensino Médio,Manhã,2026-08-03,2026-08-08,08:00,08:47,Não informado,2005.88,2125.04,5864.78,True,3.0,Recepção cordial.,Escola Fictícia 196,Rio de Janeiro,RJ,47
+R0325,2026-08-13T00:00:00,V01,Anos Finais,Integral,2026-08-15,2026-08-10,15:00,15:53,Sistema Alfa,4420.14,2931.0,11170.37,True,4.0,,Escola Fictícia 044,Porto Alegre,RS,53
+R0326,2026-06-13T00:00:00,V04,Ensino Médio,Tarde,2026-06-02,2026-06-09,11:15,12:11,Método próprio,4380.86,3954.01,7271.9,True,4.0,Coordenadora apresentou o projeto pedagógico.,Escola Fictícia 108,São Paulo,SP,56
+R0327,2026-08-01T00:00:00,V04,Anos Iniciais,Integral,2026-07-21,2026-07-29,09:30,11:22,Sistema Beta,7530.94,8106.0,14750.17,True,3.0,,Escola Fictícia 146,Belo Horizonte,MG,112
+R0328,2026-06-23T00:00:00,V02,Educação Infantil,Integral,2026-06-16,2026-06-21,16:30,18:25,Sistema Alfa,6462.65,5091.89,13044.41,True,2.0,,Escola Fictícia 062,Porto Alegre,RS,115
+R0329,2026-07-22T00:00:00,V02,Anos Iniciais,Integral,2026-07-08,2026-07-22,08:00,09:02,Não informado,6684.25,5514.0,24089.4,True,3.0,,Escola Fictícia 098,Porto Alegre,RS,62
+R0330,2026-08-11T00:00:00,V12,Educação Infantil,Integral,2026-07-27,2026-08-08,09:00,10:56,Sistema Beta,6136.51,3216.21,10008.87,True,2.0,Esperou 20 min na portaria.,Escola Fictícia 046,Campinas,SP,116
+R0331,2026-07-06T00:00:00,V03,Educação Infantil,Tarde,2026-06-27,2026-07-01,14:00,14:31,Sistema Beta,467966.0,5229.99,14352.0,True,1.0,Não mostraram o refeitório.,Escola Fictícia 064,Belo Horizonte,MG,31
+R0332,2026-07-03T00:00:00,V10,Anos Finais,Manhã,2026-06-26,2026-06-28,10:00,11:21,Método próprio,4343.0,4343.56,14850.02,False,3.0,Esperou 20 min na portaria.,Escola Fictícia 110,Porto Alegre,RS,81
+R0333,2026-08-18T00:00:00,V01,Ensino Médio,Tarde,2026-08-10,2026-08-16,14:15,15:27,Sistema Alfa,3275.0,3165.56,9723.0,True,3.0,,Escola Fictícia 065,Curitiba,PR,72
+R0334,2026-07-11T00:00:00,V15,Ensino Médio,Integral,2026-07-06,2026-07-10,11:00,11:37,Sistema Alfa,4209.49,2706.99,14596.09,True,2.0,Não mostraram o refeitório.,Escola Fictícia 195,Rio de Janeiro,RJ,37
+R0335,2026-09-09T00:00:00,V14,Ensino Médio,Integral,2026-09-04,2026-09-05,13:30,14:31,Sistema Beta,3612.64,3833.0,6002.56,False,,Recepção cordial.,Escola Fictícia 166,Porto Alegre,RS,61
+R0336,2026-10-02T00:00:00,V03,Anos Iniciais,Tarde,2026-09-25,2026-09-29,10:15,11:15,Sistema Beta,4503.45,4526.0,9022.0,True,4.0,,Escola Fictícia 163,Rio de Janeiro,RJ,60
+R0337,2026-08-04T00:00:00,V12,Anos Iniciais,Tarde,2026-07-23,2026-07-31,14:15,14:20,Sistema Beta,5267.93,6032.17,12842.0,True,1.0,,Escola Fictícia 102,Porto Alegre,RS,5
+R0338,2026-06-22T00:00:00,V11,Educação Infantil,Tarde,2026-06-05,2026-06-20,08:30,10:02,Não informado,2285.0,1740.0,8755.58,True,4.0,Coordenadora apresentou o projeto pedagógico.,Escola Fictícia 184,Campinas,SP,92
+R0339,2026-09-07T00:00:00,V06,Educação Infantil,Integral,2026-08-26,2026-09-01,15:30,17:29,Sistema Alfa,4438.73,2972.38,14215.77,True,4.0,Esperou 20 min na portaria.,Escola Fictícia 198,Porto Alegre,RS,119
+R0340,2026-06-18T00:00:00,V07,Anos Finais,Integral,2026-06-01,2026-06-12,14:45,16:45,Sistema Beta,4801.4,5344.94,17845.01,True,5.0,Recepção cordial.,Escola Fictícia 004,Porto Alegre,RS,120
+R0341,2026-09-14T00:00:00,V08,Educação Infantil,Manhã,2026-08-26,2026-09-08,10:30,11:26,Sistema Beta,,3287.16,,True,3.0,,Escola Fictícia 028,Curitiba,PR,56
+R0342,2026-08-04T00:00:00,V15,Ensino Médio,Tarde,2026-07-30,2026-08-02,09:45,11:27,Sistema Beta,2409.0,2569.93,5380.75,True,1.0,,Escola Fictícia 181,Curitiba,PR,102
+R0343,2026-08-05T00:00:00,V13,Educação Infantil,Tarde,2026-07-24,2026-08-01,09:00,09:37,Sistema Beta,2949.0,1561.27,6909.83,True,5.0,,Escola Fictícia 008,Niterói,RJ,37
+R0344,2026-09-29T00:00:00,V10,Educação Infantil,Integral,2026-09-23,2026-09-29,14:00,15:15,Sistema Beta,2445.0,,5921.0,True,1.0,Não mostraram o refeitório.,Escola Fictícia 081,Niterói,RJ,75
+R0345,2026-06-28T00:00:00,V12,Educação Infantil,Tarde,2026-06-24,2026-06-25,13:00,14:51,Não informado,3635.0,2948.0,9781.0,False,,Recepção cordial.,Escola Fictícia 132,Belo Horizonte,MG,111
+R0346,2026-08-18T00:00:00,V15,Ensino Médio,Manhã,2026-08-13,2026-08-17,16:00,16:46,Não informado,3028.0,3607.24,,False,,,Escola Fictícia 188,Curitiba,PR,46
+R0347,2026-07-12T00:00:00,V13,Anos Finais,Manhã,2026-06-27,2026-07-12,12:15,13:17,Não informado,5754.0,6594.45,,True,1.0,Não mostraram o refeitório.,Escola Fictícia 042,Niterói,RJ,62
+R0348,2026-06-18T00:00:00,V10,Educação Infantil,Tarde,2026-06-10,2026-06-15,09:30,11:15,Método próprio,2928.6,1725.51,7234.71,True,1.0,Esperou 20 min na portaria.,Escola Fictícia 060,Curitiba,PR,105
+R0349,2026-08-16T00:00:00,V12,Educação Infantil,Integral,2026-08-11,2026-08-15,08:45,09:55,Método próprio,6609.59,5413.0,11954.0,True,2.0,Não mostraram o refeitório.,Escola Fictícia 134,Campinas,SP,70
+R0350,2026-08-09T00:00:00,V08,Ensino Médio,Tarde,2026-07-29,2026-08-03,14:00,15:12,Sistema Beta,5328.0,2860.42,12487.0,True,2.0,Não mostraram o refeitório.,Escola Fictícia 162,Curitiba,PR,72
+R0351,2026-09-05T00:00:00,V11,Anos Iniciais,Integral,2026-08-28,2026-09-02,11:45,12:27,Método próprio,4754.7,2557.49,17797.04,True,5.0,Esperou 20 min na portaria.,Escola Fictícia 101,São Paulo,SP,42
+R0352,2026-07-18T00:00:00,V01,Educação Infantil,Integral,2026-07-05,2026-07-17,09:15,10:33,Não informado,6593.58,3740.0,20225.37,True,2.0,,Escola Fictícia 189,Niterói,RJ,78
+R0353,2026-08-28T00:00:00,V02,Educação Infantil,Manhã,2026-08-18,2026-08-28,14:00,15:29,Sistema Alfa,5387.0,4372.0,11111.29,True,3.0,Não mostraram o refeitório.,Escola Fictícia 102,Porto Alegre,RS,89
+R0354,2026-06-18T00:00:00,V15,Anos Iniciais,Tarde,2026-05-31,2026-06-13,14:45,16:37,Sistema Alfa,3323.98,332398.0,11496.62,True,2.0,,Escola Fictícia 071,Porto Alegre,RS,112
+R0355,2026-09-10T00:00:00,V03,Anos Iniciais,Integral,2026-08-30,2026-09-10,11:00,11:53,Sistema Alfa,6465.05,6855.27,21869.14,True,1.0,,Escola Fictícia 138,São Paulo,SP,53
+R0356,2026-06-27T00:00:00,V06,Anos Finais,Integral,2026-06-15,2026-06-22,08:15,14:55,Não informado,6778.0,5500.0,10925.34,True,3.0,,Escola Fictícia 094,São Paulo,SP,400
+R0357,2026-07-03T00:00:00,V07,Anos Iniciais,Integral,2026-06-18,2026-06-28,10:45,11:24,Método próprio,3163.33,,10395.06,True,2.0,Esperou 20 min na portaria.,Escola Fictícia 035,Curitiba,PR,39
+R0358,2026-07-13T00:00:00,V15,Anos Finais,Tarde,2026-06-28,2026-07-11,08:15,08:54,Sistema Alfa,4682.0,3421.15,7139.94,True,5.0,Não mostraram o refeitório.,Escola Fictícia 108,São Paulo,SP,39
+R0359,2026-06-17T00:00:00,V06,Ensino Médio,Manhã,2026-06-13,2026-06-16,12:45,13:27,Sistema Alfa,264137.0,2443.0,9170.48,True,3.0,Não mostraram o refeitório.,Escola Fictícia 027,Rio de Janeiro,RJ,42
+R0360,2026-07-09T00:00:00,V13,Anos Iniciais,Integral,2026-07-03,2026-07-04,10:15,11:03,Método próprio,,5307.1,13359.7,True,1.0,,Escola Fictícia 123,São Paulo,SP,48
+R0361,2026-09-21T00:00:00,V03,Educação Infantil,Manhã,2026-09-06,2026-09-21,12:00,13:09,Sistema Beta,6965.35,3856.61,25673.0,True,1.0,,Escola Fictícia 134,Campinas,SP,69
+R0362,2026-08-04T00:00:00,V12,Educação Infantil,Integral,2026-07-25,2026-08-03,16:00,16:03,Método próprio,2874.0,2851.0,10649.84,True,1.0,,Escola Fictícia 188,Curitiba,PR,3
+R0363,2026-08-07T00:00:00,V05,Ensino Médio,Tarde,2026-07-30,2026-08-05,14:45,16:03,Sistema Alfa,6620.87,,13530.79,True,3.0,Recepção cordial.,Escola Fictícia 094,São Paulo,SP,78
+R0364,2026-09-20T00:00:00,V08,Anos Iniciais,Manhã,2026-09-18,2026-09-17,15:30,16:38,Sistema Alfa,3451.2,2582.09,6245.31,False,,,Escola Fictícia 119,Porto Alegre,RS,68
+R0365,2026-07-18T00:00:00,V06,Anos Iniciais,Manhã,2026-07-13,2026-07-18,10:30,11:13,Não informado,6263.08,4682.38,15987.39,True,4.0,,Escola Fictícia 058,Curitiba,PR,43
+R0366,2026-07-06T00:00:00,V02,Educação Infantil,Manhã,2026-07-03,2026-07-05,16:45,18:42,Não informado,6005.67,6885.46,20530.15,True,4.0,Coordenadora apresentou o projeto pedagógico.,Escola Fictícia 123,São Paulo,SP,117
+R0367,2026-09-05T00:00:00,V13,Educação Infantil,Tarde,2026-09-02,2026-09-03,12:30,14:02,Sistema Beta,5147.0,4416.18,1382060.0,True,5.0,,Escola Fictícia 110,Porto Alegre,RS,92
+R0368,2026-09-18T00:00:00,V14,Educação Infantil,Tarde,2026-09-08,2026-09-18,10:15,11:00,Sistema Beta,3557.7,,7309.08,False,,,Escola Fictícia 157,Porto Alegre,RS,45
+R0369,2026-06-18T00:00:00,V05,Educação Infantil,Tarde,2026-06-10,2026-06-15,13:45,14:46,Método próprio,3641.32,2640.5,8505.06,False,3.0,Esperou 20 min na portaria.,Escola Fictícia 165,Porto Alegre,RS,61
+R0370,2026-09-13T00:00:00,V11,Educação Infantil,Manhã,2026-09-06,2026-09-12,16:30,17:30,Sistema Alfa,1749.0,1749.0,6200.47,True,4.0,,Escola Fictícia 085,Porto Alegre,RS,60
+R0371,2026-08-21T00:00:00,V08,Educação Infantil,Tarde,2026-08-13,2026-08-19,15:15,16:53,Método próprio,1850.22,2079.85,718090.0,False,5.0,,Escola Fictícia 020,Rio de Janeiro,RJ,98
+R0372,2026-07-12T00:00:00,V13,Ensino Médio,Tarde,2026-07-07,2026-07-08,08:15,09:35,Não informado,6123.59,3771.29,17940.54,True,5.0,,Escola Fictícia 179,Rio de Janeiro,RJ,80
+R0373,2026-09-03T00:00:00,V15,Anos Iniciais,Tarde,2026-08-23,2026-09-01,11:30,13:30,Sistema Beta,3102.0,1636.08,11039.85,False,5.0,,Escola Fictícia 117,São Paulo,SP,120
+R0374,2026-07-24T00:00:00,V06,Anos Iniciais,Integral,2026-07-12,2026-07-18,16:30,17:17,Sistema Alfa,5105.16,4789.0,14516.0,True,3.0,Recepção cordial.,Escola Fictícia 162,Curitiba,PR,47
+R0375,2026-07-20T00:00:00,V08,Anos Iniciais,Integral,2026-07-08,2026-07-19,16:15,17:41,Não informado,6609.67,7275.0,11462.67,True,5.0,,Escola Fictícia 185,Curitiba,PR,86
+R0376,2026-09-29T00:00:00,V07,Anos Iniciais,Tarde,2026-09-17,2026-09-29,12:00,13:09,Sistema Beta,4765.48,3009.37,1580667.0,True,4.0,Não mostraram o refeitório.,Escola Fictícia 049,Campinas,SP,69
+R0377,2026-09-20T00:00:00,V02,Anos Finais,Integral,2026-09-13,2026-09-14,08:15,09:16,Sistema Alfa,4791.96,4791.96,13930.84,True,5.0,,Escola Fictícia 099,Rio de Janeiro,RJ,61
+R0378,2026-06-09T00:00:00,V01,Anos Iniciais,Tarde,2026-05-30,2026-06-08,16:00,16:32,Sistema Alfa,5119.96,4048.0,10571.0,False,5.0,,Escola Fictícia 123,São Paulo,SP,32
+R0379,2026-06-16T00:00:00,V07,Anos Finais,Integral,2026-06-11,2026-06-15,12:30,13:09,Sistema Beta,2334.0,2631.09,7397.01,False,,Coordenadora apresentou o projeto pedagógico.,Escola Fictícia 126,Niterói,RJ,39
+R0380,2026-08-09T00:00:00,V02,Educação Infantil,Integral,2026-07-23,2026-08-03,12:00,12:30,Não informado,2385.0,1845.03,4117.0,True,2.0,,Escola Fictícia 027,Rio de Janeiro,RJ,30
+R0381,2026-07-29T00:00:00,V09,Anos Iniciais,Tarde,2026-07-17,2026-07-25,14:30,15:17,Não informado,3180.75,2813.49,9366.0,True,2.0,Recepção cordial.,Escola Fictícia 091,Belo Horizonte,MG,47
+R0382,2026-06-28T00:00:00,V04,Anos Iniciais,Manhã,2026-07-02,2026-06-27,15:15,15:59,Não informado,2722.56,1635.0,,True,2.0,,Escola Fictícia 061,Porto Alegre,RS,44
+R0383,2026-08-04T00:00:00,V12,Anos Iniciais,Integral,2026-07-18,2026-08-01,10:00,10:48,Sistema Beta,6606.09,,22814.0,False,5.0,,Escola Fictícia 170,Niterói,RJ,48
+R0384,2026-06-10T00:00:00,V04,Ensino Médio,Manhã,2026-05-26,2026-06-05,16:15,16:46,Método próprio,5273.0,5698.91,20803.12,True,4.0,,Escola Fictícia 016,Campinas,SP,31
+R0385,2026-06-29T00:00:00,V07,Anos Iniciais,Tarde,2026-06-10,2026-06-24,16:00,17:58,Método próprio,6228.96,3833.16,21471.17,True,4.0,,Escola Fictícia 015,Belo Horizonte,MG,118
+R0386,2026-06-28T00:00:00,V01,Anos Finais,Manhã,2026-07-01,2026-06-28,11:15,13:06,Não informado,6080.53,5444.25,13413.69,True,1.0,,Escola Fictícia 139,Belo Horizonte,MG,111
+R0387,2026-06-20T00:00:00,V10,Educação Infantil,Tarde,2026-06-05,2026-06-17,13:45,15:19,Não informado,6603.94,6603.94,24520.49,True,2.0,Esperou 20 min na portaria.,Escola Fictícia 186,Curitiba,PR,94
+R0388,2026-09-12T00:00:00,V13,Ensino Médio,Manhã,2026-08-26,2026-09-07,16:30,17:57,Sistema Alfa,4638.0,5372.0,18068.3,True,3.0,Recepção cordial.,Escola Fictícia 175,São Paulo,SP,87
+R0389,2026-09-22T00:00:00,V02,Educação Infantil,Manhã,2026-09-15,2026-09-20,09:45,10:27,Método próprio,4828.33,3360.91,10332.0,True,3.0,Esperou 20 min na portaria.,Escola Fictícia 004,Porto Alegre,RS,42
+R0390,2026-08-04T00:00:00,V02,Ensino Médio,Integral,2026-08-01,2026-08-02,12:45,14:07,Método próprio,3064.14,2631.0,9824.0,True,2.0,Esperou 20 min na portaria.,Escola Fictícia 032,Belo Horizonte,MG,82
+R0391,2026-06-04T00:00:00,V08,Ensino Médio,Integral,2026-05-30,2026-06-02,12:45,13:35,Sistema Alfa,6811.0,5609.65,,True,2.0,Esperou 20 min na portaria.,Escola Fictícia 180,São Paulo,SP,50
+R0392,2026-07-16T00:00:00,V04,Anos Finais,Integral,2026-07-05,2026-07-11,15:15,17:14,Sistema Beta,5504.0,,21144.53,False,,,Escola Fictícia 103,Campinas,SP,119
+R0393,2026-09-26T00:00:00,V07,Anos Iniciais,Integral,2026-09-19,2026-09-20,14:30,15:32,Não informado,6193.55,6193.55,23147.7,False,4.0,Coordenadora apresentou o projeto pedagógico.,Escola Fictícia 055,Campinas,SP,62
+R0394,2026-09-29T00:00:00,V12,Anos Iniciais,Tarde,2026-09-22,2026-09-29,16:15,18:14,Sistema Beta,3664.91,1857.0,14053.28,True,5.0,,Escola Fictícia 043,Campinas,SP,119
+R0395,2026-06-05T00:00:00,V07,Anos Iniciais,Tarde,2026-05-24,2026-06-01,10:45,12:36,Sistema Beta,1907.0,1683.0,5613.11,False,3.0,Recepção cordial.,Escola Fictícia 068,Rio de Janeiro,RJ,111
+R0396,2026-08-04T00:00:00,V15,Anos Iniciais,Tarde,2026-07-21,2026-08-04,15:45,17:07,Método próprio,1942.8,2296.09,3704.22,True,5.0,,Escola Fictícia 078,São Paulo,SP,82
+R0397,2026-08-24T00:00:00,V08,Educação Infantil,Integral,2026-08-04,2026-08-19,09:00,09:43,Sistema Alfa,3922.0,3922.26,13501.22,False,,,Escola Fictícia 163,Rio de Janeiro,RJ,43
+R0398,2026-09-15T00:00:00,V04,Educação Infantil,Tarde,2026-08-26,2026-09-10,14:00,15:17,Não informado,2716.34,1861.1,661705.0,True,3.0,Coordenadora apresentou o projeto pedagógico.,Escola Fictícia 032,Belo Horizonte,MG,77
+R0399,2026-08-18T00:00:00,V03,Ensino Médio,Tarde,2026-08-06,2026-08-13,14:15,16:03,Não informado,1868.16,2162.54,6544.05,True,5.0,Não mostraram o refeitório.,Escola Fictícia 086,Porto Alegre,RS,108
+R0400,2026-07-08T00:00:00,V07,Educação Infantil,Integral,2026-06-20,2026-07-04,13:15,13:56,Sistema Alfa,1948.0,1817.0,6710.17,True,5.0,Esperou 20 min na portaria.,Escola Fictícia 196,Rio de Janeiro,RJ,41

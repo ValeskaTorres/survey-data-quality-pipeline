@@ -1,0 +1,401 @@
+response_id,submitted_at,visitor_id,school,grade_level,shift,scheduled_on,visit_date,visit_start,visit_end,teaching_system,monthly_fee,enrollment_fee,materials_fee,had_tour,tour_rating,observations
+R0001,2026-06-07T00:00:00,V12,Escola Fictícia 150 - Campinas/SP,Anos Iniciais,Tarde,2026-05-20,2026-06-03,14:45,15:15,não sei,2831.95,"R$ 3.306,02",7000 reais,Sim,4,Esperou 20 min na portaria.
+R0002,2026-08-21T00:00:00,V04,Escola Fictícia 120 - Belo Horizonte/MG,Ensino Médio,Tarde,2026-08-23,2026-08-19,08:00,09:52,N/A,?,6503.45,"R$ 25.220,45",Sim,2,Não mostraram o refeitório.
+R0003,2026-06-12T00:00:00,V02,Escola Fictícia 005 - Curitiba/PR,Anos Iniciais,Tarde,2026-06-01,2026-06-07,09:00,09:33,N/A,não informaram,1120 reais,não informaram,Sim,1,Recepção cordial.
+R0004,2026-07-16T00:00:00,V11,Escola Fictícia 149 - Porto Alegre/RS,Educação Infantil,Integral,2026-06-30,2026-07-10,14:45,15:40,Método próprio,1448.22,"R$ 1.448,22","R$ 3.513,99",Sim,2,nada
+R0005,2026-07-20T00:00:00,V07,Escola Fictícia 126 - Niterói/RJ,Anos Finais,Tarde,2026-07-06,2026-07-17,15:15,16:40,não sei,2302,2633.75,8529.64,Sim,3,
+R0006,2026-06-08T00:00:00,V01,Escola Fictícia 172 - Porto Alegre/RS,Anos Iniciais,Manhã,2026-05-27,2026-06-04,10:45,11:42,metodo proprio,?,"R$ 1.933,70","R$ 4.099,93",Sim,3,Não mostraram o refeitório.
+R0007,2026-07-01T00:00:00,V05,Escola Fictícia 005 - Curitiba/PR,Anos Iniciais,Manhã,2026-06-22,2026-06-29,12:30,14:00,metodo proprio,1469.78,não informaram,0,Sim,5,Coordenadora apresentou o projeto pedagógico.
+R0008,2026-07-13T00:00:00,V14,Escola Fictícia 026 - Belo Horizonte/MG,Ensino Médio,Manhã,2026-07-04,2026-07-08,12:00,14:00,Sistema Beta,"R$ 5.652,59","R$ 5.585,84",14703.35,Sim,1,nada
+R0009,2026-07-26T00:00:00,V10,Escola Fictícia 030 - Belo Horizonte/MG,Anos Iniciais,Integral,2026-07-14,2026-07-22,08:15,09:04,,"R$ 3.086,83","R$ 1.799,36",11268,Sim,1,
+R0010,2026-09-06T00:00:00,V12,Escola Fictícia 016 - Campinas/SP,Ensino Médio,Tarde,2026-09-01,2026-09-03,11:15,12:18,-,5007.44,?,8402.23,Sim,2,
+R0011,2026-06-29T00:00:00,V02,Escola Fictícia 170 - Niterói/RJ,Ensino Médio,Integral,2026-06-19,2026-06-26,11:15,12:19,Próprio,6895 reais,7425,"R$ 18.969,60",Não,4,-
+R0012,2026-08-22T00:00:00,V14,Escola Fictícia 111 - Belo Horizonte/MG,Ensino Médio,Manhã,2026-08-19,2026-08-17,08:30,08:33,,3873.56,2428.88,12299,Sim,4,nada
+R0013,2026-07-27T00:00:00,V14,Escola Fictícia 074 - Curitiba/PR,Ensino Médio,Tarde,2026-07-08,2026-07-22,08:45,09:26,Sistema Alfa,2787.80,3003.71,9453 reais,Sim,4,Esperou 20 min na portaria.
+R0014,2026-10-01T00:00:00,V07,Escola Fictícia 069 - São Paulo/SP,Educação Infantil,Manhã,2026-09-22,2026-09-27,15:00,15:33,Sistema Alfa,"R$ 1.918,70",1376.72,"R$ 6.869,65",Sim,2,Coordenadora apresentou o projeto pedagógico.
+R0015,2026-08-02T00:00:00,V15,Escola Fictícia 107 - Belo Horizonte/MG,Anos Finais,Manhã,2026-07-27,2026-07-31,10:45,11:39,N/A,?,2589,"R$ 9.770,32",Sim,2,
+R0016,2026-07-15T00:00:00,V11,Escola Fictícia 097 - Porto Alegre/RS,Anos Iniciais,Tarde,2026-06-28,2026-07-12,11:45,12:44,-,1783.92,1772,4156.52,Sim,3,Recepção cordial.
+R0017,2026-06-08T00:00:00,V11,Escola Fictícia 135 - Porto Alegre/RS,Ensino Médio,Tarde,2026-05-21,2026-06-02,10:00,11:30,própria,5843,5579.66,9764 reais,Sim,5,Esperou 20 min na portaria.
+R0018,2026-06-15T00:00:00,V07,Escola Fictícia 192 - Campinas/SP,Anos Iniciais,Manhã,2026-05-31,2026-06-13,09:45,10:36,própria,"R$ 2.754,23",148531,5301.78,Sim,1,Esperou 20 min na portaria.
+R0019,2026-06-19T00:00:00,V08,Escola Fictícia 128 - São Paulo/SP,Anos Finais,Integral,2026-06-15,2026-06-19,12:45,13:47,sist beta,2056 reais,"R$ 2.004,07",4371,Sim,4,nada
+R0020,2026-07-23T00:00:00,V12,Escola Fictícia 124 - Curitiba/PR,Ensino Médio,Tarde,2026-07-09,2026-07-19,12:30,13:02,sistema alfa,1566 reais,1566.26,4842 reais,Sim,3,Esperou 20 min na portaria.
+R0021,2026-08-24T00:00:00,V09,Escola Fictícia 161 - Belo Horizonte/MG,Anos Finais,Manhã,2026-08-24,2026-08-20,08:30,09:16,Próprio,3218,1906,12609.66,Sim,4,Recepção cordial.
+R0022,2026-06-23T00:00:00,V07,Escola Fictícia 120 - Belo Horizonte/MG,Anos Finais,Manhã,2026-06-06,2026-06-19,14:30,15:11,metodo proprio,"R$ 6.555,47",6365 reais,25290.50,Não,,Recepção cordial.
+R0023,2026-09-29T00:00:00,V03,Escola Fictícia 163 - Rio de Janeiro/RJ,Ensino Médio,Tarde,2026-09-13,2026-09-25,14:00,14:03,sist beta,4365 reais,?,?,Sim,4,Não mostraram o refeitório.
+R0024,2026-07-06T00:00:00,V07,Escola Fictícia 158 - Curitiba/PR,Anos Finais,Manhã,2026-07-05,2026-07-06,11:45,13:11,Método próprio,5595,4236,9675.22,Sim,1,Recepção cordial.
+R0025,2026-07-04T00:00:00,V14,Escola Fictícia 013 - Belo Horizonte/MG,Anos Iniciais,Manhã,2026-06-29,2026-07-02,11:00,12:40,alfa ,2114.72,1275.78,6666.95,Sim,2,não
+R0026,2026-06-27T00:00:00,V01,Escola Fictícia 151 - Porto Alegre/RS,Anos Finais,Tarde,2026-06-27,2026-06-23,16:00,16:38,Sistema Beta,1640.08,"R$ 1.338,97",4106 reais,Sim,5,nada
+R0027,2026-07-15T00:00:00,V09,Escola Fictícia 019 - Porto Alegre/RS,Ensino Médio,Manhã,2026-07-02,2026-07-12,10:30,12:19,Método próprio,5507,5056 reais,não informaram,Sim,3,não
+R0028,2026-08-04T00:00:00,V02,Escola Fictícia 106 - Belo Horizonte/MG,Educação Infantil,Tarde,2026-07-22,2026-07-29,09:30,10:54,Sistema Alfa,0,185193,"R$ 6.434,94",Sim,2,Coordenadora apresentou o projeto pedagógico.
+R0029,2026-07-17T00:00:00,V14,Escola Fictícia 172 - Porto Alegre/RS,Educação Infantil,Tarde,2026-07-02,2026-07-16,14:00,15:06,N/A,1848.89,1124.70,"R$ 3.818,70",Sim,5,Recepção cordial.
+R0030,2026-09-19T00:00:00,V11,Escola Fictícia 156 - Campinas/SP,Ensino Médio,Manhã,2026-09-03,2026-09-15,10:30,12:29,Beta,-,1628.73,4603.11,Sim,3,não
+R0031,2026-07-16T00:00:00,V08,Escola Fictícia 095 - Belo Horizonte/MG,Ensino Médio,Tarde,2026-06-29,2026-07-12,09:00,09:49,não sei,-,1668.72,3078 reais,Sim,1,Coordenadora apresentou o projeto pedagógico.
+R0032,2026-08-20T00:00:00,V09,Escola Fictícia 012 - Rio de Janeiro/RJ,Anos Finais,Manhã,2026-08-19,2026-08-16,11:15,12:17,BETA,5947,3511.79,9200,Não,,Não mostraram o refeitório.
+R0033,2026-08-24T00:00:00,V14,Escola Fictícia 147 - Campinas/SP,Educação Infantil,Manhã,2026-08-14,2026-08-21,14:00,15:11,Alfa,"R$ 3.629,27","R$ 4.151,30",9034.77,Sim,4,0
+R0034,2026-08-06T00:00:00,V10,Escola Fictícia 200 - Curitiba/PR,Anos Iniciais,Integral,2026-07-25,2026-08-05,16:15,17:29,Sistema Beta,5975.21,?,"R$ 15.893,36",Sim,2,Coordenadora apresentou o projeto pedagógico.
+R0035,2026-08-02T00:00:00,V05,Escola Fictícia 161 - Belo Horizonte/MG,Educação Infantil,Integral,2026-07-25,2026-07-27,12:30,14:15,Método próprio,3371 reais,"R$ 1.774,40","R$ 8.956,79",Sim,3,Recepção cordial.
+R0036,2026-08-13T00:00:00,V04,Escola Fictícia 116 - Porto Alegre/RS,Ensino Médio,Tarde,2026-08-02,2026-08-13,15:15,15:52,Beta,6166.32,3447,-,Sim,3,Coordenadora apresentou o projeto pedagógico.
+R0037,2026-08-12T00:00:00,V10,Escola Fictícia 017 - Campinas/SP,Educação Infantil,Tarde,2026-07-31,2026-08-11,12:15,13:27,,1931 reais,1853.13,-,Sim,3,Não mostraram o refeitório.
+R0038,2026-07-21T00:00:00,V13,Escola Fictícia 131 - Rio de Janeiro/RJ,Educação Infantil,Integral,2026-07-12,2026-07-17,11:30,13:02,SIST. ALFA,3306,3306 reais,9895.37,Sim,2,
+R0039,2026-06-12T00:00:00,V04,Escola Fictícia 043 - Campinas/SP,Anos Finais,Integral,2026-05-30,2026-06-06,11:45,13:33,,"R$ 4.072,52",2718.07,"R$ 9.996,74",Sim,4,Esperou 20 min na portaria.
+R0040,2026-07-09T00:00:00,V07,Escola Fictícia 155 - Porto Alegre/RS,Educação Infantil,Manhã,2026-07-02,2026-07-03,13:00,14:36,BETA,2875,3260,7296.62,Sim,2,nada
+R0041,2026-06-04T00:00:00,V01,Escola Fictícia 021 - Niterói/RJ,Anos Finais,Manhã,2026-05-29,2026-06-04,13:15,13:20,sistema alfa,"R$ 1.949,97",?,3466.97,Sim,2,-
+R0042,2026-09-10T00:00:00,V10,Escola Fictícia 062 - Porto Alegre/RS,Anos Finais,Manhã,2026-08-31,2026-09-10,09:45,11:31,,5903.79,3545 reais,16582.04,Sim,5,Recepção cordial.
+R0043,2026-06-07T00:00:00,V01,Escola Fictícia 100 - São Paulo/SP,Anos Finais,Integral,2026-05-26,2026-06-06,13:30,14:02,Próprio,429867,4470.83,"R$ 14.821,18",Não,5,Esperou 20 min na portaria.
+R0044,2026-09-08T00:00:00,V13,Escola Fictícia 035 - Curitiba/PR,Anos Iniciais,Tarde,2026-09-10,2026-09-08,08:15,08:50,Próprio,2829,2489.97,8881.54,Sim,4,Não mostraram o refeitório.
+R0045,2026-09-23T00:00:00,V07,Escola Fictícia 103 - Campinas/SP,Anos Iniciais,Integral,2026-09-16,2026-09-23,10:45,12:43,N/A,5977.37,3334.35,18842.45,Sim,5,Não mostraram o refeitório.
+R0046,2026-07-15T00:00:00,V03,Escola Fictícia 043 - Campinas/SP,Ensino Médio,Manhã,2026-07-18,2026-07-15,14:30,16:21,Beta,4048.02,0,9737,Sim,1,não
+R0047,2026-07-21T00:00:00,V09,Escola Fictícia 174 - Rio de Janeiro/RJ,Ensino Médio,Integral,2026-07-12,2026-07-18,09:15,10:52,Sistema Beta,1583.98,917.78,4143,Sim,3,nada
+R0048,2026-09-20T00:00:00,V14,Escola Fictícia 052 - Belo Horizonte/MG,Anos Iniciais,Integral,2026-09-16,2026-09-18,15:00,16:57,metodo proprio,453018,"R$ 4.009,20",8169.76,Sim,3,nada
+R0049,2026-08-19T00:00:00,V07,Escola Fictícia 007 - Porto Alegre/RS,Educação Infantil,Manhã,2026-08-07,2026-08-13,16:15,18:03,N/A,4860 reais,"R$ 4.059,17",15556.19,Não,,Esperou 20 min na portaria.
+R0050,2026-08-01T00:00:00,V02,Escola Fictícia 197 - Curitiba/PR,Anos Finais,Manhã,2026-07-17,2026-07-26,08:00,09:36,Próprio,3935.71,2589.03,"R$ 11.152,60",Sim,3,
+R0051,2026-08-23T00:00:00,V11,Escola Fictícia 040 - Niterói/RJ,Educação Infantil,Tarde,2026-08-07,2026-08-19,13:00,13:33,N/A,1868 reais,1209.96,394659,Sim,5,nada
+R0052,2026-06-22T00:00:00,V13,Escola Fictícia 019 - Porto Alegre/RS,Anos Finais,Integral,2026-06-13,2026-06-21,15:15,16:28,-,5292.39,"R$ 5.835,09",11477.49,Sim,3,0
+R0053,2026-07-26T00:00:00,V08,Escola Fictícia 099 - Rio de Janeiro/RJ,Educação Infantil,Manhã,2026-07-20,2026-07-24,10:30,12:13,,"R$ 5.686,01",4891,11587.31,Sim,2,nada
+R0054,2026-08-23T00:00:00,V10,Escola Fictícia 153 - Belo Horizonte/MG,Anos Iniciais,Tarde,2026-08-12,2026-08-23,16:00,16:43,N/A,5705.28,"R$ 4.314,08",19460.77,Sim,3,Recepção cordial.
+R0055,2026-07-22T00:00:00,V12,Escola Fictícia 033 - Porto Alegre/RS,Anos Finais,Tarde,2026-07-15,2026-07-21,13:30,14:18,alfa ,"R$ 3.066,05",3066 reais,8550.48,Sim,5,Esperou 20 min na portaria.
+R0056,2026-09-07T00:00:00,V05,Escola Fictícia 101 - São Paulo/SP,Educação Infantil,Integral,2026-08-20,2026-09-03,13:45,15:45,,5710.24,5548 reais,"R$ 22.442,06",Sim,1,-
+R0057,2026-08-08T00:00:00,V07,Escola Fictícia 150 - Campinas/SP,Anos Iniciais,Tarde,2026-07-27,2026-08-07,14:15,16:12,,2589,-,"R$ 8.454,35",Sim,1,Não mostraram o refeitório.
+R0058,2026-06-25T00:00:00,V09,Escola Fictícia 135 - Porto Alegre/RS,Anos Finais,Manhã,2026-06-15,2026-06-23,13:30,15:26,sist beta,não informaram,3342 reais,"R$ 14.339,37",Sim,3,Coordenadora apresentou o projeto pedagógico.
+R0059,2026-08-31T00:00:00,V08,Escola Fictícia 074 - Curitiba/PR,Anos Iniciais,Manhã,2026-08-17,2026-08-26,14:30,15:18,Próprio,2495,2020 reais,4600 reais,Sim,1,Esperou 20 min na portaria.
+R0060,2026-08-10T00:00:00,V11,Escola Fictícia 013 - Belo Horizonte/MG,Ensino Médio,Tarde,2026-08-03,2026-08-07,08:00,09:22,Beta,0,2067.93,6441,Sim,2,
+R0061,2026-09-01T00:00:00,V01,Escola Fictícia 060 - Curitiba/PR,Anos Finais,Integral,2026-08-18,2026-09-01,10:45,11:37,Método próprio,3121,1968.04,8228 reais,Não,,Esperou 20 min na portaria.
+R0062,2026-06-26T00:00:00,V10,Escola Fictícia 130 - Belo Horizonte/MG,Ensino Médio,Tarde,2026-06-12,2026-06-25,10:45,12:37,sist beta,4173.14,3745 reais,8187.50,Sim,3,não
+R0063,2026-07-04T00:00:00,V05,Escola Fictícia 002 - Belo Horizonte/MG,Anos Iniciais,Tarde,2026-06-23,2026-07-01,13:30,15:14,alfa ,2761,1500,9456 reais,Não,,Coordenadora apresentou o projeto pedagógico.
+R0064,2026-07-04T00:00:00,V13,Escola Fictícia 095 - Belo Horizonte/MG,Educação Infantil,Integral,2026-06-26,2026-06-29,15:30,16:53,BETA,"R$ 1.841,27",1984.74,6984.12,Sim,5,Esperou 20 min na portaria.
+R0065,2026-06-25T00:00:00,V03,Escola Fictícia 147 - Campinas/SP,Ensino Médio,Tarde,2026-06-16,2026-06-22,15:00,16:57,alfa ,3727.13,"R$ 3.025,82",?,Sim,1,-
+R0066,2026-06-12T00:00:00,V15,Escola Fictícia 191 - Niterói/RJ,Ensino Médio,Tarde,2026-06-09,2026-06-10,09:00,09:38,,4057.40,4212 reais,"R$ 12.798,98",Sim,3,Coordenadora apresentou o projeto pedagógico.
+R0067,2026-08-09T00:00:00,V08,Escola Fictícia 031 - Campinas/SP,Anos Finais,Manhã,2026-08-01,2026-08-08,11:00,11:32,sist beta,3742.78,2865,12776.82,Sim,5,Recepção cordial.
+R0068,2026-06-17T00:00:00,V05,Escola Fictícia 062 - Porto Alegre/RS,Anos Iniciais,Integral,2026-06-18,2026-06-13,08:15,08:50,sist beta,"R$ 5.647,30",0,11815,Sim,2,Esperou 20 min na portaria.
+R0069,2026-06-11T00:00:00,V03,Escola Fictícia 106 - Belo Horizonte/MG,Anos Finais,Tarde,2026-05-30,2026-06-08,10:45,12:26,não sei,?,1596.80,4556,Sim,4,nada
+R0070,2026-07-24T00:00:00,V05,Escola Fictícia 015 - Belo Horizonte/MG,Ensino Médio,Integral,2026-07-15,2026-07-24,14:15,15:17,Sistema Beta,6682,3773.69,não informaram,Sim,4,0
+R0071,2026-06-05T00:00:00,V08,Escola Fictícia 078 - São Paulo/SP,Anos Finais,Tarde,2026-05-29,2026-06-02,09:45,10:46,Próprio,1964.53,1741,523548,Sim,4,Coordenadora apresentou o projeto pedagógico.
+R0072,2026-07-25T00:00:00,V04,Escola Fictícia 053 - Porto Alegre/RS,Ensino Médio,Integral,2026-07-22,2026-07-23,11:15,11:47,Beta,"R$ 5.162,95",3648 reais,16583.99,Sim,5,Não mostraram o refeitório.
+R0073,2026-09-16T00:00:00,V11,Escola Fictícia 118 - São Paulo/SP,Educação Infantil,Manhã,2026-09-04,2026-09-10,16:45,17:38,Alfa,5788.61,6294 reais,9666.51,Sim,1,nada
+R0074,2026-08-21T00:00:00,V09,Escola Fictícia 096 - Porto Alegre/RS,Ensino Médio,Manhã,2026-08-10,2026-08-21,15:45,22:25,Método próprio,4286,"R$ 2.967,85",9012 reais,Sim,1,0
+R0075,2026-06-11T00:00:00,V07,Escola Fictícia 069 - São Paulo/SP,Ensino Médio,Tarde,2026-06-05,2026-06-11,15:15,17:14,alfa ,"R$ 2.012,08",2214 reais,6553.56,Sim,1,Coordenadora apresentou o projeto pedagógico.
+R0076,2026-06-18T00:00:00,V15,Escola Fictícia 145 - São Paulo/SP,Anos Finais,Integral,2026-05-29,2026-06-13,08:15,09:12,alfa ,4381 reais,2333.75,15888.94,Sim,5,não
+R0077,2026-09-20T00:00:00,V12,Escola Fictícia 193 - Belo Horizonte/MG,Anos Iniciais,Integral,2026-09-07,2026-09-14,12:15,13:57,-,"R$ 3.724,48",3271,"R$ 6.086,70",Sim,4,Coordenadora apresentou o projeto pedagógico.
+R0078,2026-08-19T00:00:00,V03,Escola Fictícia 155 - Porto Alegre/RS,Ensino Médio,Manhã,2026-08-09,2026-08-16,13:00,14:51,N/A,326678,-,7088.69,Sim,4,Esperou 20 min na portaria.
+R0079,2026-07-17T00:00:00,V01,Escola Fictícia 190 - Porto Alegre/RS,Educação Infantil,Tarde,2026-07-15,2026-07-17,12:45,14:01,-,"R$ 5.378,58",477789,19681.83,Não,4,-
+R0080,2026-09-27T00:00:00,V05,Escola Fictícia 186 - Curitiba/PR,Ensino Médio,Tarde,2026-09-20,2026-09-24,10:45,11:36,BETA,734555,7345.55,?,Sim,4,Esperou 20 min na portaria.
+R0081,2026-07-13T00:00:00,V12,Escola Fictícia 118 - São Paulo/SP,Anos Iniciais,Tarde,2026-07-08,2026-07-09,13:45,14:57,Próprio,5712.65,5712.65,?,Sim,5,Esperou 20 min na portaria.
+R0082,2026-09-18T00:00:00,V04,Escola Fictícia 084 - Campinas/SP,Ensino Médio,Tarde,2026-08-31,2026-09-13,09:15,11:00,-,643639,643639,"R$ 16.238,08",Sim,5,Esperou 20 min na portaria.
+R0083,2026-09-04T00:00:00,V01,Escola Fictícia 065 - Curitiba/PR,Anos Finais,Integral,2026-08-24,2026-08-31,09:45,11:31,-,3095.20,3431.78,9786.19,Sim,5,Não mostraram o refeitório.
+R0084,2026-09-13T00:00:00,V08,Escola Fictícia 193 - Belo Horizonte/MG,Anos Iniciais,Tarde,2026-09-03,2026-09-10,09:30,10:28,Método próprio,"R$ 3.382,12",2214.35,12856.68,Sim,5,Esperou 20 min na portaria.
+R0085,2026-07-29T00:00:00,V14,Escola Fictícia 090 - Curitiba/PR,Anos Finais,Integral,2026-07-16,2026-07-29,15:30,17:00,Sistema Alfa,3753 reais,2665.52,14862.03,Sim,4,não
+R0086,2026-08-02T00:00:00,V01,Escola Fictícia 085 - Porto Alegre/RS,Anos Iniciais,Manhã,2026-07-26,2026-07-30,10:15,12:06,N/A,-,"R$ 1.484,02","R$ 6.373,14",Sim,5,não
+R0087,2026-08-29T00:00:00,V10,Escola Fictícia 118 - São Paulo/SP,Educação Infantil,Integral,2026-08-11,2026-08-25,13:45,15:33,metodo proprio,5721.30,3551.61,10254.71,Não,,nada
+R0088,2026-08-19T00:00:00,V06,Escola Fictícia 108 - São Paulo/SP,Educação Infantil,Tarde,2026-08-06,2026-08-13,15:15,16:56,sistema alfa,4484.85,3658.30,13023 reais,Sim,2,nada
+R0089,2026-07-31T00:00:00,V09,Escola Fictícia 107 - Belo Horizonte/MG,Educação Infantil,Integral,2026-07-19,2026-07-27,08:15,08:18,-,3647.10,"R$ 3.267,64","R$ 14.505,37",Sim,2,Não mostraram o refeitório.
+R0090,2026-07-26T00:00:00,V13,Escola Fictícia 140 - Niterói/RJ,Anos Finais,Integral,2026-07-23,2026-07-25,11:30,12:04,BETA,2359.27,2821.15,4757.59,Sim,1,0
+R0091,2026-08-08T00:00:00,V05,Escola Fictícia 137 - Rio de Janeiro/RJ,Anos Iniciais,Integral,2026-08-05,2026-08-08,12:30,14:13,não sei,3920.49,não informaram,13344 reais,Sim,1,
+R0092,2026-07-30T00:00:00,V13,Escola Fictícia 162 - Curitiba/PR,Educação Infantil,Integral,2026-07-17,2026-07-24,09:45,11:20,Alfa,4768 reais,4013 reais,1728787,Sim,3,nada
+R0093,2026-07-12T00:00:00,V02,Escola Fictícia 055 - Campinas/SP,Anos Iniciais,Tarde,2026-06-28,2026-07-12,16:15,17:57,,6792.81,6792,13624 reais,Sim,1,0
+R0094,2026-09-26T00:00:00,V12,Escola Fictícia 041 - São Paulo/SP,Anos Iniciais,Tarde,2026-09-16,2026-09-21,13:30,14:10,Método próprio,-,2579.72,"R$ 4.372,24",Sim,2,Não mostraram o refeitório.
+R0095,2026-07-16T00:00:00,V03,Escola Fictícia 003 - Rio de Janeiro/RJ,Ensino Médio,Manhã,2026-06-30,2026-07-14,14:15,15:46,metodo proprio,5229.35,"R$ 5.229,35",15822.97,Sim,1,não
+R0096,2026-10-02T00:00:00,V03,Escola Fictícia 161 - Belo Horizonte/MG,Anos Iniciais,Tarde,2026-09-19,2026-09-26,15:15,15:56,Método próprio,3673.79,4314 reais,12134.34,Não,5,Recepção cordial.
+R0097,2026-07-02T00:00:00,V10,Escola Fictícia 169 - Curitiba/PR,Educação Infantil,Integral,2026-06-18,2026-06-27,11:45,12:52,-,6235,3610,11411,Sim,2,Coordenadora apresentou o projeto pedagógico.
+R0098,2026-09-10T00:00:00,V05,Escola Fictícia 140 - Niterói/RJ,Ensino Médio,Tarde,2026-08-29,2026-09-06,09:00,10:45,,2591.47,"R$ 3.016,67",7878.38,Sim,1,
+R0099,2026-06-23T00:00:00,V02,Escola Fictícia 053 - Porto Alegre/RS,Ensino Médio,Integral,2026-06-11,2026-06-20,09:30,11:29,alfa ,5802.77,5802 reais,18250.48,Sim,2,não
+R0100,2026-08-05T00:00:00,V13,Escola Fictícia 180 - São Paulo/SP,Ensino Médio,Tarde,2026-07-28,2026-08-03,12:15,13:32,alfa ,5774.53,-,"R$ 15.824,34",Sim,3,
+R0101,2026-07-09T00:00:00,V01,Escola Fictícia 043 - Campinas/SP,Ensino Médio,Manhã,2026-06-20,2026-07-03,09:15,09:18,sist beta,3796.80,4344,8732,Sim,4,Recepção cordial.
+R0102,2026-06-11T00:00:00,V08,Escola Fictícia 129 - Rio de Janeiro/RJ,Educação Infantil,Tarde,2026-06-04,2026-06-07,16:00,17:21,sistema alfa,7035.72,504805,23562.21,Sim,3,nada
+R0103,2026-09-04T00:00:00,V01,Escola Fictícia 198 - Porto Alegre/RS,Ensino Médio,Integral,2026-08-18,2026-09-02,11:15,11:45,SIST. ALFA,4326.23,"R$ 4.263,16","R$ 9.065,26",Não,,não
+R0104,2026-06-06T00:00:00,V10,Escola Fictícia 183 - Porto Alegre/RS,Educação Infantil,Tarde,2026-05-22,2026-06-06,16:45,18:44,não sei,6596.16,5631.80,1508886,Sim,1,Coordenadora apresentou o projeto pedagógico.
+R0105,2026-07-03T00:00:00,V05,Escola Fictícia 082 - Curitiba/PR,Ensino Médio,Tarde,2026-06-28,2026-06-30,10:00,10:49,Sistema Beta,3169.77,277401,-,Sim,3,0
+R0106,2026-07-02T00:00:00,V08,Escola Fictícia 038 - Porto Alegre/RS,Educação Infantil,Manhã,2026-06-26,2026-07-02,08:30,09:33,Sistema Beta,4774.86,4245,18891.35,Sim,4,Coordenadora apresentou o projeto pedagógico.
+R0107,2026-08-22T00:00:00,V01,Escola Fictícia 176 - Porto Alegre/RS,Ensino Médio,Manhã,2026-08-20,2026-08-22,12:00,12:32,metodo proprio,4514,"R$ 2.548,01","R$ 14.948,39",Sim,4,nada
+R0108,2026-09-25T00:00:00,V02,Escola Fictícia 045 - Belo Horizonte/MG,Anos Finais,Tarde,2026-09-22,2026-09-25,15:15,15:49,não sei,"R$ 5.630,57",6294 reais,19667.57,Sim,3,Recepção cordial.
+R0109,2026-07-16T00:00:00,V15,Escola Fictícia 098 - Porto Alegre/RS,Anos Finais,Manhã,2026-07-08,2026-07-16,15:30,17:12,BETA,"R$ 7.289,04",não informaram,28682.02,Sim,2,Coordenadora apresentou o projeto pedagógico.
+R0110,2026-09-30T00:00:00,V10,Escola Fictícia 137 - Rio de Janeiro/RJ,Anos Iniciais,Integral,2026-09-28,2026-09-26,14:30,15:22,metodo proprio,4359,226575,"R$ 17.114,69",Sim,3,-
+R0111,2026-08-17T00:00:00,V01,Escola Fictícia 024 - Belo Horizonte/MG,Anos Iniciais,Integral,2026-08-21,2026-08-17,08:30,10:18,metodo proprio,0,3777,8428,Não,,-
+R0112,2026-06-19T00:00:00,V11,Escola Fictícia 087 - Rio de Janeiro/RJ,Anos Iniciais,Tarde,2026-06-15,2026-06-18,14:45,16:38,Próprio,0,4528.82,13080,Sim,5,Não mostraram o refeitório.
+R0113,2026-06-11T00:00:00,V12,Escola Fictícia 198 - Porto Alegre/RS,Anos Finais,Tarde,2026-06-02,2026-06-05,11:00,12:33,Sistema Alfa,4481.45,3243.06,7481.72,Sim,2,-
+R0114,2026-09-03T00:00:00,V08,Escola Fictícia 013 - Belo Horizonte/MG,Educação Infantil,Manhã,2026-08-26,2026-09-02,14:45,16:03,sist beta,1954.37,1768.00,3443.24,Sim,4,Esperou 20 min na portaria.
+R0115,2026-09-30T00:00:00,V07,Escola Fictícia 188 - Curitiba/PR,Anos Finais,Integral,2026-09-14,2026-09-29,13:45,20:25,sist beta,2836.50,1619.30,"R$ 7.040,92",Sim,4,-
+R0116,2026-06-15T00:00:00,V08,Escola Fictícia 093 - Niterói/RJ,Anos Finais,Manhã,2026-06-07,2026-06-12,15:15,15:18,,2522.14,1464,"R$ 6.112,41",Sim,1,nada
+R0117,2026-07-11T00:00:00,V09,Escola Fictícia 068 - Rio de Janeiro/RJ,Ensino Médio,Integral,2026-06-25,2026-07-05,09:00,10:55,,"R$ 1.795,97",974.65,4035.78,Sim,5,Recepção cordial.
+R0118,2026-08-06T00:00:00,V11,Escola Fictícia 129 - Rio de Janeiro/RJ,Ensino Médio,Manhã,2026-07-24,2026-08-06,10:00,11:27,não sei,6896,4057.63,26049,Sim,2,nada
+R0119,2026-07-13T00:00:00,V10,Escola Fictícia 143 - Niterói/RJ,Educação Infantil,Manhã,2026-06-28,2026-07-12,15:00,16:59,Sistema Beta,362404,3624,13410,Sim,4,nada
+R0120,2026-06-07T00:00:00,V15,Escola Fictícia 147 - Campinas/SP,Anos Finais,Manhã,2026-06-02,2026-06-05,10:45,11:19,N/A,378063,3780.63,"R$ 8.320,67",Sim,2,Recepção cordial.
+R0121,2026-09-10T00:00:00,V09,Escola Fictícia 059 - Porto Alegre/RS,Anos Finais,Manhã,2026-08-27,2026-09-04,13:30,14:53,não sei,2131.82,?,3920,Não,,Recepção cordial.
+R0122,2026-09-20T00:00:00,V15,Escola Fictícia 045 - Belo Horizonte/MG,Educação Infantil,Integral,2026-09-11,2026-09-15,11:00,12:28,-,5443.61,"R$ 5.859,79",14236,Sim,2,
+R0123,2026-09-21T00:00:00,V04,Escola Fictícia 090 - Curitiba/PR,Anos Iniciais,Tarde,2026-09-01,2026-09-16,09:30,10:03,BETA,"R$ 3.778,51",2456,14803 reais,Sim,5,não
+R0124,2026-09-15T00:00:00,V02,Escola Fictícia 166 - Porto Alegre/RS,Educação Infantil,Integral,2026-09-10,2026-09-11,12:30,13:54,N/A,"R$ 3.177,78","R$ 2.627,03",7012 reais,Sim,4,0
+R0125,2026-09-24T00:00:00,V06,Escola Fictícia 071 - Porto Alegre/RS,Anos Iniciais,Integral,2026-09-14,2026-09-19,12:15,13:04,-,3289 reais,3492,"R$ 7.068,74",Sim,1,-
+R0126,2026-08-15T00:00:00,V02,Escola Fictícia 150 - Campinas/SP,Ensino Médio,Manhã,2026-07-30,2026-08-13,11:45,13:40,sist beta,não informaram,3015,10152 reais,Sim,2,não
+R0127,2026-07-27T00:00:00,V15,Escola Fictícia 191 - Niterói/RJ,Anos Iniciais,Integral,2026-07-11,2026-07-24,13:30,15:14,Sistema Alfa,4619,4619.43,10374.73,Sim,4,Esperou 20 min na portaria.
+R0128,2026-08-14T00:00:00,V11,Escola Fictícia 052 - Belo Horizonte/MG,Educação Infantil,Manhã,2026-07-28,2026-08-12,15:15,16:25,BETA,4745.82,não informaram,13956.01,Sim,1,Recepção cordial.
+R0129,2026-08-21T00:00:00,V11,Escola Fictícia 034 - Curitiba/PR,Educação Infantil,Integral,2026-08-14,2026-08-21,15:45,15:48,Beta,5728.22,5898,13061.66,Sim,1,Coordenadora apresentou o projeto pedagógico.
+R0130,2026-06-07T00:00:00,V15,Escola Fictícia 043 - Campinas/SP,Ensino Médio,Manhã,2026-06-01,2026-06-06,15:30,16:55,Beta,3560.92,3002,7221.47,Sim,3,Recepção cordial.
+R0131,2026-09-13T00:00:00,V08,Escola Fictícia 094 - São Paulo/SP,Ensino Médio,Manhã,2026-09-09,2026-09-10,12:00,13:46,alfa ,6461.78,não informaram,20923 reais,Sim,1,-
+R0132,2026-08-25T00:00:00,V09,Escola Fictícia 170 - Niterói/RJ,Anos Iniciais,Tarde,2026-08-09,2026-08-19,14:00,15:35,própria,6526.40,6045.41,17888.13,Não,3,Coordenadora apresentou o projeto pedagógico.
+R0133,2026-08-27T00:00:00,V05,Escola Fictícia 061 - Porto Alegre/RS,Ensino Médio,Manhã,2026-08-23,2026-08-25,15:15,15:56,-,252153,2398,9154.73,Não,,Não mostraram o refeitório.
+R0134,2026-09-19T00:00:00,V14,Escola Fictícia 190 - Porto Alegre/RS,Anos Finais,Manhã,2026-09-04,2026-09-17,08:15,10:09,Sistema Alfa,"R$ 5.077,49",3492,11066.81,Sim,4,Não mostraram o refeitório.
+R0135,2026-06-28T00:00:00,V06,Escola Fictícia 167 - Belo Horizonte/MG,Educação Infantil,Integral,2026-06-20,2026-06-22,08:15,08:58,não sei,"R$ 4.524,34","R$ 2.836,23","R$ 16.825,97",Sim,5,0
+R0136,2026-08-28T00:00:00,V11,Escola Fictícia 004 - Porto Alegre/RS,Ensino Médio,Manhã,2026-08-17,2026-08-26,11:30,13:06,-,5412.75,5459,"R$ 14.960,40",Sim,1,não
+R0137,2026-07-18T00:00:00,V10,Escola Fictícia 020 - Rio de Janeiro/RJ,Ensino Médio,Manhã,2026-07-08,2026-07-12,12:00,13:34,,"R$ 1.785,49",991.27,4898 reais,Sim,4,nada
+R0138,2026-06-03T00:00:00,V09,Escola Fictícia 010 - São Paulo/SP,Ensino Médio,Integral,2026-05-18,2026-06-01,12:15,14:08,N/A,-,6394.75,18781.10,Sim,3,0
+R0139,2026-08-30T00:00:00,V08,Escola Fictícia 141 - Campinas/SP,Anos Iniciais,Integral,2026-08-31,2026-08-29,15:15,16:37,N/A,7030.78,"R$ 7.030,78",26833,Sim,2,Não mostraram o refeitório.
+R0140,2026-08-09T00:00:00,V10,Escola Fictícia 118 - São Paulo/SP,Anos Iniciais,Integral,2026-08-01,2026-08-04,08:00,09:40,Beta,6396.49,6695 reais,19287.98,Sim,4,Não mostraram o refeitório.
+R0141,2026-09-11T00:00:00,V12,Escola Fictícia 156 - Campinas/SP,Anos Iniciais,Manhã,2026-09-02,2026-09-06,13:30,14:57,metodo proprio,1624 reais,1395.04,3839 reais,Não,,Esperou 20 min na portaria.
+R0142,2026-08-27T00:00:00,V07,Escola Fictícia 129 - Rio de Janeiro/RJ,Educação Infantil,Integral,2026-08-15,2026-08-21,13:45,15:29,Método próprio,6857.79,7719.85,21777.84,Sim,4,Esperou 20 min na portaria.
+R0143,2026-06-20T00:00:00,V09,Escola Fictícia 074 - Curitiba/PR,Anos Finais,Integral,2026-06-05,2026-06-19,12:15,12:20,-,2799,3094.02,10893,Não,,
+R0144,2026-07-05T00:00:00,V08,Escola Fictícia 014 - Curitiba/PR,Anos Iniciais,Integral,2026-06-29,2026-07-03,15:15,17:06,Sistema Beta,3339.59,3080.34,9299.49,Sim,5,
+R0145,2026-08-17T00:00:00,V13,Escola Fictícia 068 - Rio de Janeiro/RJ,Anos Finais,Manhã,2026-07-31,2026-08-14,13:45,15:45,Próprio,"R$ 1.759,43",1832,492906,Não,,
+R0146,2026-07-15T00:00:00,V11,Escola Fictícia 138 - São Paulo/SP,Anos Finais,Tarde,2026-07-11,2026-07-15,13:30,14:46,sistema alfa,6080,7281 reais,18561,Sim,5,Coordenadora apresentou o projeto pedagógico.
+R0147,2026-09-29T00:00:00,V05,Escola Fictícia 098 - Porto Alegre/RS,Anos Iniciais,Tarde,2026-09-27,2026-09-29,16:30,17:03,-,7473,6398.59,"R$ 29.078,97",Sim,3,-
+R0148,2026-09-08T00:00:00,V08,Escola Fictícia 054 - Belo Horizonte/MG,Anos Finais,Manhã,2026-09-04,2026-09-08,14:00,14:56,Sistema Beta,1654.51,1915.63,3523.72,Sim,4,Coordenadora apresentou o projeto pedagógico.
+R0149,2026-08-25T00:00:00,V14,Escola Fictícia 105 - Niterói/RJ,Educação Infantil,Tarde,2026-08-13,2026-08-20,08:45,10:41,alfa ,2932.82,293282,6608.75,Não,,Não mostraram o refeitório.
+R0150,2026-08-29T00:00:00,V15,Escola Fictícia 098 - Porto Alegre/RS,Anos Finais,Manhã,2026-08-23,2026-08-24,16:15,17:02,metodo proprio,6755.26,6375.83,"R$ 20.209,28",Sim,5,Coordenadora apresentou o projeto pedagógico.
+R0151,2026-09-30T00:00:00,V13,Escola Fictícia 054 - Belo Horizonte/MG,Ensino Médio,Integral,2026-09-12,2026-09-24,14:15,15:05,alfa ,1679.45,1052 reais,3571.73,Sim,3,Coordenadora apresentou o projeto pedagógico.
+R0152,2026-08-29T00:00:00,V06,Escola Fictícia 092 - Curitiba/PR,Ensino Médio,Manhã,2026-08-19,2026-08-23,09:15,10:25,Método próprio,2221.54,134776,7287 reais,Sim,3,0
+R0153,2026-07-19T00:00:00,V14,Escola Fictícia 035 - Curitiba/PR,Anos Iniciais,Integral,2026-06-28,2026-07-13,15:30,16:39,metodo proprio,3211.34,3211,5430.88,Não,,
+R0154,2026-08-17T00:00:00,V04,Escola Fictícia 162 - Curitiba/PR,Anos Finais,Manhã,2026-08-04,2026-08-14,11:00,12:40,própria,"R$ 4.531,19",4724.40,10918.66,Sim,5,
+R0155,2026-08-05T00:00:00,V11,Escola Fictícia 176 - Porto Alegre/RS,Anos Iniciais,Integral,2026-08-02,2026-08-05,10:15,11:46,sist beta,4105.94,2812,15207.92,Não,,Recepção cordial.
+R0156,2026-08-25T00:00:00,V07,Escola Fictícia 181 - Curitiba/PR,Anos Finais,Tarde,2026-08-07,2026-08-21,12:15,13:33,BETA,284359,2170,4312,Sim,1,não
+R0157,2026-07-09T00:00:00,V04,Escola Fictícia 020 - Rio de Janeiro/RJ,Anos Iniciais,Integral,2026-07-02,2026-07-06,10:30,12:17,,1704.94,1427.14,5001.82,Não,4,Recepção cordial.
+R0158,2026-06-28T00:00:00,V08,Escola Fictícia 147 - Campinas/SP,Anos Iniciais,Manhã,2026-06-17,2026-06-22,16:45,18:31,,3438 reais,224070,12211.21,Sim,3,Coordenadora apresentou o projeto pedagógico.
+R0159,2026-07-15T00:00:00,V08,Escola Fictícia 043 - Campinas/SP,Educação Infantil,Integral,2026-06-29,2026-07-14,09:15,10:33,alfa ,-,"R$ 4.394,99",7439 reais,Não,5,Não mostraram o refeitório.
+R0160,2026-09-23T00:00:00,V03,Escola Fictícia 134 - Campinas/SP,Anos Finais,Tarde,2026-09-19,2026-09-20,14:15,15:46,sistema alfa,6298,7151.93,"R$ 18.868,54",Sim,5,-
+R0161,2026-06-06T00:00:00,V10,Escola Fictícia 182 - Porto Alegre/RS,Anos Finais,Tarde,2026-05-22,2026-06-01,16:00,17:18,,"R$ 1.887,71",1084 reais,7512.15,Sim,3,
+R0162,2026-07-21T00:00:00,V13,Escola Fictícia 143 - Niterói/RJ,Anos Iniciais,Manhã,2026-07-09,2026-07-18,12:30,14:13,Beta,"R$ 3.687,03",354507,12912 reais,Sim,2,Recepção cordial.
+R0163,2026-08-25T00:00:00,V11,Escola Fictícia 042 - Niterói/RJ,Anos Finais,Integral,2026-08-20,2026-08-21,10:45,12:31,-,5182,5219,"R$ 16.069,37",Não,3,
+R0164,2026-09-15T00:00:00,V07,Escola Fictícia 074 - Curitiba/PR,Anos Finais,Integral,2026-08-30,2026-09-09,11:15,11:18,própria,"R$ 2.535,16",2535.16,-,Sim,2,Coordenadora apresentou o projeto pedagógico.
+R0165,2026-07-08T00:00:00,V02,Escola Fictícia 089 - Curitiba/PR,Anos Finais,Integral,2026-07-02,2026-07-06,11:45,13:06,Próprio,2731 reais,2434,0,Sim,4,Não mostraram o refeitório.
+R0166,2026-08-19T00:00:00,V09,Escola Fictícia 175 - São Paulo/SP,Educação Infantil,Integral,2026-08-16,2026-08-15,12:00,13:18,Próprio,4464.65,3521.26,14216,Sim,2,não
+R0167,2026-07-04T00:00:00,V04,Escola Fictícia 122 - Belo Horizonte/MG,Anos Finais,Manhã,2026-06-13,2026-06-28,10:15,11:48,Sistema Beta,2984.60,1924.31,"R$ 11.608,45",Sim,2,
+R0168,2026-07-18T00:00:00,V09,Escola Fictícia 011 - Curitiba/PR,Ensino Médio,Tarde,2026-07-08,2026-07-18,12:45,13:38,Sistema Beta,"R$ 3.422,73",3508.70,11006.96,Sim,3,Não mostraram o refeitório.
+R0169,2026-06-04T00:00:00,V03,Escola Fictícia 081 - Niterói/RJ,Ensino Médio,Tarde,2026-05-22,2026-06-02,09:30,10:46,metodo proprio,"R$ 2.387,04",0,8678.82,Sim,5,não
+R0170,2026-09-16T00:00:00,V03,Escola Fictícia 148 - Porto Alegre/RS,Anos Finais,Tarde,2026-09-11,2026-09-13,11:45,13:03,N/A,6015.77,3048,9741.18,Sim,2,não
+R0171,2026-08-26T00:00:00,V11,Escola Fictícia 066 - Rio de Janeiro/RJ,Anos Iniciais,Integral,2026-08-18,2026-08-20,13:30,14:46,metodo proprio,3583,2824.32,"R$ 8.286,75",Sim,3,Não mostraram o refeitório.
+R0172,2026-07-07T00:00:00,V03,Escola Fictícia 021 - Niterói/RJ,Anos Finais,Manhã,2026-06-29,2026-07-07,10:15,12:06,SIST. ALFA,1952.43,2136.41,4234 reais,Sim,5,nada
+R0173,2026-07-18T00:00:00,V03,Escola Fictícia 200 - Curitiba/PR,Ensino Médio,Manhã,2026-07-05,2026-07-17,15:45,16:36,Sistema Alfa,6864.39,7951,19708.25,Não,,-
+R0174,2026-06-20T00:00:00,V01,Escola Fictícia 027 - Rio de Janeiro/RJ,Anos Finais,Tarde,2026-06-18,2026-06-20,14:30,15:29,BETA,"R$ 2.381,23",2381,"R$ 9.137,11",Sim,2,
+R0175,2026-07-30T00:00:00,V05,Escola Fictícia 046 - Campinas/SP,Educação Infantil,Manhã,2026-07-18,2026-07-29,14:30,15:44,metodo proprio,6516.26,"R$ 4.926,61",9909,Sim,1,Não mostraram o refeitório.
+R0176,2026-08-01T00:00:00,V07,Escola Fictícia 077 - Curitiba/PR,Anos Iniciais,Tarde,2026-07-13,2026-07-26,11:00,12:40,-,"R$ 6.312,79",4260.67,21535,Sim,5,Coordenadora apresentou o projeto pedagógico.
+R0177,2026-08-09T00:00:00,V06,Escola Fictícia 073 - Niterói/RJ,Educação Infantil,Manhã,2026-07-26,2026-08-08,11:00,11:53,-,3089,3059.21,12142.63,Não,,nada
+R0178,2026-06-12T00:00:00,V14,Escola Fictícia 187 - Porto Alegre/RS,Anos Iniciais,Manhã,2026-06-14,2026-06-12,13:45,14:54,Próprio,-,"R$ 2.375,82",4404,Sim,3,nada
+R0179,2026-09-10T00:00:00,V11,Escola Fictícia 004 - Porto Alegre/RS,Anos Finais,Tarde,2026-08-26,2026-09-07,15:15,15:49,não sei,4806 reais,5708.03,"R$ 18.475,34",Sim,1,0
+R0180,2026-06-07T00:00:00,V01,Escola Fictícia 051 - Belo Horizonte/MG,Ensino Médio,Integral,2026-05-24,2026-06-07,09:15,11:06,Beta,2333.00,1812.90,4419.29,Não,,Recepção cordial.
+R0181,2026-06-20T00:00:00,V12,Escola Fictícia 016 - Campinas/SP,Ensino Médio,Tarde,2026-06-08,2026-06-20,09:15,10:47,Beta,4758.41,3840.53,"R$ 15.543,65",Sim,3,Não mostraram o refeitório.
+R0182,2026-08-13T00:00:00,V06,Escola Fictícia 049 - Campinas/SP,Ensino Médio,Manhã,2026-08-03,2026-08-09,15:30,17:16,própria,-,3879 reais,11479 reais,Sim,1,-
+R0183,2026-09-13T00:00:00,V14,Escola Fictícia 169 - Curitiba/PR,Anos Iniciais,Manhã,2026-09-06,2026-09-13,15:15,17:03,Sistema Alfa,6341.91,"R$ 6.341,91","R$ 11.078,58",Sim,3,Não mostraram o refeitório.
+R0184,2026-08-19T00:00:00,V12,Escola Fictícia 135 - Porto Alegre/RS,Ensino Médio,Tarde,2026-08-17,2026-08-15,09:00,09:56,Método próprio,5533,5241.93,8863.26,Sim,1,não
+R0185,2026-09-07T00:00:00,V11,Escola Fictícia 133 - Rio de Janeiro/RJ,Anos Finais,Integral,2026-08-28,2026-09-01,11:15,12:52,Alfa,?,4667,10046.57,Sim,2,0
+R0186,2026-08-19T00:00:00,V13,Escola Fictícia 169 - Curitiba/PR,Anos Finais,Tarde,2026-08-08,2026-08-16,13:30,14:47,BETA,"R$ 5.403,48",4831.80,17916,Sim,3,Esperou 20 min na portaria.
+R0187,2026-06-30T00:00:00,V03,Escola Fictícia 078 - São Paulo/SP,Anos Finais,Tarde,2026-06-25,2026-06-29,08:30,10:10,metodo proprio,1622.36,85404,2806.31,Sim,5,Recepção cordial.
+R0188,2026-08-03T00:00:00,V15,Escola Fictícia 186 - Curitiba/PR,Ensino Médio,Tarde,2026-07-29,2026-08-01,09:30,10:04,Método próprio,6561,7515.04,20550 reais,Sim,1,nada
+R0189,2026-06-07T00:00:00,V07,Escola Fictícia 014 - Curitiba/PR,Anos Finais,Tarde,2026-05-31,2026-06-06,10:30,12:04,sistema alfa,3555.54,3651.50,10412.76,Sim,4,-
+R0190,2026-09-09T00:00:00,V02,Escola Fictícia 103 - Campinas/SP,Anos Finais,Tarde,2026-08-27,2026-09-08,10:45,12:26,sist beta,5702 reais,"R$ 5.309,76","R$ 10.157,25",Sim,5,não
+R0191,2026-08-29T00:00:00,V04,Escola Fictícia 083 - Curitiba/PR,Anos Iniciais,Integral,2026-08-22,2026-08-23,10:30,12:18,SIST. ALFA,6782.33,-,12078.86,Sim,5,Esperou 20 min na portaria.
+R0192,2026-09-01T00:00:00,V08,Escola Fictícia 074 - Curitiba/PR,Anos Iniciais,Integral,2026-08-15,2026-08-28,15:45,16:17,Método próprio,2437.42,2111,6866.20,Sim,2,não
+R0193,2026-06-08T00:00:00,V07,Escola Fictícia 179 - Rio de Janeiro/RJ,Educação Infantil,Tarde,2026-05-30,2026-06-07,08:00,09:19,,5732,"R$ 2.942,61","R$ 11.269,60",Sim,3,-
+R0194,2026-08-13T00:00:00,V01,Escola Fictícia 011 - Curitiba/PR,Anos Finais,Tarde,2026-08-02,2026-08-07,14:15,14:47,Método próprio,3038,3599,6270.98,Sim,3,não
+R0195,2026-08-07T00:00:00,V11,Escola Fictícia 023 - Belo Horizonte/MG,Anos Iniciais,Integral,2026-07-26,2026-08-06,11:45,12:45,Beta,5752,4202.47,"R$ 18.770,73",Sim,3,não
+R0196,2026-09-29T00:00:00,V05,Escola Fictícia 168 - Porto Alegre/RS,Ensino Médio,Integral,2026-09-23,2026-09-26,16:00,16:53,N/A,4781.07,5336.11,8743.92,Sim,1,Coordenadora apresentou o projeto pedagógico.
+R0197,2026-07-01T00:00:00,V14,Escola Fictícia 156 - Campinas/SP,Ensino Médio,Tarde,2026-06-20,2026-06-30,08:30,09:10,própria,1520.11,1258.86,-,Sim,5,Não mostraram o refeitório.
+R0198,2026-06-30T00:00:00,V12,Escola Fictícia 057 - Rio de Janeiro/RJ,Ensino Médio,Integral,2026-06-13,2026-06-26,10:45,12:33,SIST. ALFA,2096.95,1676,"R$ 6.143,71",Sim,4,Recepção cordial.
+R0199,2026-08-04T00:00:00,V14,Escola Fictícia 134 - Campinas/SP,Anos Finais,Tarde,2026-07-15,2026-07-29,11:45,12:20,metodo proprio,"R$ 5.899,92",4765 reais,"R$ 9.654,44",Sim,1,nada
+R0200,2026-06-18T00:00:00,V02,Escola Fictícia 024 - Belo Horizonte/MG,Anos Finais,Tarde,2026-06-12,2026-06-15,16:15,17:35,Beta,-,4475.81,12961 reais,Sim,2,nada
+R0201,2026-08-11T00:00:00,V03,Escola Fictícia 187 - Porto Alegre/RS,Anos Iniciais,Integral,2026-07-26,2026-08-05,14:45,15:20,Sistema Beta,"R$ 2.645,53",2920.33,"R$ 9.051,89",Sim,5,Recepção cordial.
+R0202,2026-06-05T00:00:00,V11,Escola Fictícia 034 - Curitiba/PR,Ensino Médio,Tarde,2026-05-22,2026-06-01,08:45,10:18,BETA,"R$ 6.115,69",5170 reais,9274,Sim,1,
+R0203,2026-06-22T00:00:00,V03,Escola Fictícia 054 - Belo Horizonte/MG,Anos Iniciais,Integral,2026-06-18,2026-06-19,08:15,08:49,SIST. ALFA,1455 reais,817 reais,434865,Sim,3,nada
+R0204,2026-09-29T00:00:00,V02,Escola Fictícia 192 - Campinas/SP,Anos Finais,Tarde,2026-09-27,2026-09-28,12:30,13:47,,"R$ 3.047,38",1662 reais,9233.97,Sim,4,Recepção cordial.
+R0205,2026-08-21T00:00:00,V10,Escola Fictícia 124 - Curitiba/PR,Ensino Médio,Integral,2026-08-02,2026-08-17,12:45,14:32,BETA,"R$ 1.776,19",1328.05,não informaram,Sim,5,-
+R0206,2026-06-21T00:00:00,V05,Escola Fictícia 120 - Belo Horizonte/MG,Anos Finais,Manhã,2026-06-04,2026-06-16,14:45,15:20,sist beta,6150.55,"R$ 6.150,55",21020.02,Sim,2,nada
+R0207,2026-06-10T00:00:00,V09,Escola Fictícia 186 - Curitiba/PR,Anos Finais,Tarde,2026-05-21,2026-06-04,13:30,15:26,,6893,5770.38,"R$ 19.320,95",Sim,1,Recepção cordial.
+R0208,2026-07-14T00:00:00,V10,Escola Fictícia 054 - Belo Horizonte/MG,Educação Infantil,Tarde,2026-06-30,2026-07-13,13:00,13:49,N/A,0,"R$ 1.770,48",4456.15,Não,,0
+R0209,2026-06-28T00:00:00,V14,Escola Fictícia 056 - Belo Horizonte/MG,Anos Finais,Tarde,2026-06-21,2026-06-23,08:15,08:56,não sei,-,1145,6955 reais,Não,,-
+R0210,2026-09-19T00:00:00,V10,Escola Fictícia 118 - São Paulo/SP,Anos Finais,Integral,2026-09-10,2026-09-19,12:00,13:57,metodo proprio,6060.61,3226.05,13282.58,Sim,3,-
+R0211,2026-07-10T00:00:00,V04,Escola Fictícia 070 - Campinas/SP,Anos Iniciais,Manhã,2026-07-11,2026-07-06,16:00,16:56,Próprio,1766 reais,1766.74,4609.64,Sim,3,-
+R0212,2026-06-16T00:00:00,V03,Escola Fictícia 028 - Curitiba/PR,Educação Infantil,Integral,2026-06-05,2026-06-12,15:30,16:39,,3125.50,3125.50,?,Sim,5,não
+R0213,2026-08-18T00:00:00,V06,Escola Fictícia 037 - Porto Alegre/RS,Ensino Médio,Tarde,2026-08-13,2026-08-18,14:15,16:14,não sei,6647.76,3464.71,"R$ 19.522,45",Sim,3,-
+R0214,2026-06-12T00:00:00,V04,Escola Fictícia 084 - Campinas/SP,Ensino Médio,Tarde,2026-05-28,2026-06-10,15:45,17:30,alfa ,667412,"R$ 5.590,66",13951 reais,Sim,5,
+R0215,2026-08-18T00:00:00,V08,Escola Fictícia 125 - Campinas/SP,Educação Infantil,Manhã,2026-08-08,2026-08-16,09:45,10:37,não sei,590633,5906,22196 reais,Sim,5,não
+R0216,2026-08-13T00:00:00,V15,Escola Fictícia 170 - Niterói/RJ,Anos Finais,Manhã,2026-08-03,2026-08-08,15:15,16:11,-,6043 reais,"R$ 5.897,06",21873,Sim,5,
+R0217,2026-08-14T00:00:00,V07,Escola Fictícia 014 - Curitiba/PR,Anos Iniciais,Integral,2026-07-28,2026-08-11,09:30,10:03,não sei,"R$ 3.330,62",3324.77,8198,Sim,4,Esperou 20 min na portaria.
+R0218,2026-08-30T00:00:00,V13,Escola Fictícia 074 - Curitiba/PR,Ensino Médio,Tarde,2026-08-22,2026-08-25,09:00,09:48,BETA,2968 reais,"R$ 1.766,46",7600,Sim,4,não
+R0219,2026-06-01T00:00:00,V10,Escola Fictícia 048 - Curitiba/PR,Ensino Médio,Integral,2026-05-22,2026-06-01,11:30,12:52,Método próprio,4333.80,0,11538.05,Sim,1,Recepção cordial.
+R0220,2026-09-07T00:00:00,V12,Escola Fictícia 063 - Belo Horizonte/MG,Anos Finais,Tarde,2026-08-23,2026-09-03,09:30,11:18,N/A,5668,486855,12601.41,Sim,1,Coordenadora apresentou o projeto pedagógico.
+R0221,2026-07-04T00:00:00,V03,Escola Fictícia 187 - Porto Alegre/RS,Educação Infantil,Tarde,2026-07-03,2026-07-04,10:00,11:54,N/A,2642.51,2642.51,9631.02,Sim,5,não
+R0222,2026-08-25T00:00:00,V10,Escola Fictícia 152 - Campinas/SP,Anos Iniciais,Tarde,2026-08-16,2026-08-24,10:30,12:29,Alfa,não informaram,2868 reais,12851.70,Sim,5,Coordenadora apresentou o projeto pedagógico.
+R0223,2026-09-08T00:00:00,V05,Escola Fictícia 014 - Curitiba/PR,Anos Iniciais,Integral,2026-08-22,2026-09-05,10:45,12:06,,3805.27,3723,9977 reais,Sim,5,Recepção cordial.
+R0224,2026-08-26T00:00:00,V11,Escola Fictícia 025 - Belo Horizonte/MG,Anos Iniciais,Integral,2026-08-15,2026-08-21,14:30,15:42,sist beta,6176 reais,4779,14101.32,Sim,3,-
+R0225,2026-08-11T00:00:00,V11,Escola Fictícia 004 - Porto Alegre/RS,Educação Infantil,Integral,2026-08-05,2026-08-07,13:15,14:21,Sistema Beta,5107.70,5107 reais,não informaram,Não,,Esperou 20 min na portaria.
+R0226,2026-08-30T00:00:00,V01,Escola Fictícia 065 - Curitiba/PR,Ensino Médio,Tarde,2026-08-09,2026-08-24,15:30,16:54,Próprio,2876,3010.54,10160.66,Sim,3,não
+R0227,2026-08-26T00:00:00,V12,Escola Fictícia 157 - Porto Alegre/RS,Anos Finais,Tarde,2026-08-14,2026-08-22,16:45,17:42,Sistema Alfa,3718,1949.94,11530,Não,,Coordenadora apresentou o projeto pedagógico.
+R0228,2026-09-24T00:00:00,V10,Escola Fictícia 039 - Curitiba/PR,Anos Finais,Tarde,2026-09-17,2026-09-24,16:45,18:16,N/A,"R$ 3.016,03",1514 reais,11753.66,Sim,1,Coordenadora apresentou o projeto pedagógico.
+R0229,2026-09-09T00:00:00,V02,Escola Fictícia 021 - Niterói/RJ,Ensino Médio,Integral,2026-08-24,2026-09-06,11:15,11:20,metodo proprio,2136.47,2408.92,"R$ 7.048,97",Sim,3,-
+R0230,2026-08-08T00:00:00,V14,Escola Fictícia 139 - Belo Horizonte/MG,Anos Iniciais,Integral,2026-07-25,2026-08-03,15:00,15:34,não sei,6789,4400.65,12587 reais,Sim,1,
+R0231,2026-08-27T00:00:00,V13,Escola Fictícia 012 - Rio de Janeiro/RJ,Anos Iniciais,Manhã,2026-08-24,2026-08-23,12:00,13:28,não sei,"R$ 5.975,78",343268,23637 reais,Sim,1,
+R0232,2026-09-19T00:00:00,V04,Escola Fictícia 140 - Niterói/RJ,Educação Infantil,Manhã,2026-09-03,2026-09-16,08:15,09:27,Sistema Beta,231866,1759 reais,5658.30,Sim,4,Recepção cordial.
+R0233,2026-09-30T00:00:00,V04,Escola Fictícia 002 - Belo Horizonte/MG,Anos Iniciais,Integral,2026-09-25,2026-09-27,12:45,14:43,-,"R$ 2.614,19",-,802028,Sim,2,-
+R0234,2026-06-22T00:00:00,V03,Escola Fictícia 143 - Niterói/RJ,Ensino Médio,Tarde,2026-06-07,2026-06-16,13:15,14:44,sistema alfa,3504.37,3504,5729.89,Sim,3,0
+R0235,2026-09-27T00:00:00,V08,Escola Fictícia 086 - Porto Alegre/RS,Anos Finais,Tarde,2026-09-09,2026-09-22,09:00,10:38,Beta,0,1124.88,3633.62,Sim,4,nada
+R0236,2026-07-04T00:00:00,V04,Escola Fictícia 052 - Belo Horizonte/MG,Anos Finais,Tarde,2026-06-27,2026-06-29,15:00,16:25,não sei,4778.02,3638.17,13959.78,Sim,4,nada
+R0237,2026-09-09T00:00:00,V14,Escola Fictícia 118 - São Paulo/SP,Ensino Médio,Manhã,2026-08-31,2026-09-06,12:15,14:06,alfa ,"R$ 6.098,60","R$ 6.699,33","R$ 9.369,03",Sim,5,Esperou 20 min na portaria.
+R0238,2026-07-02T00:00:00,V13,Escola Fictícia 084 - Campinas/SP,Educação Infantil,Tarde,2026-06-14,2026-06-29,10:00,11:23,,6513.21,"R$ 3.409,89",não informaram,Não,,0
+R0239,2026-06-15T00:00:00,V13,Escola Fictícia 062 - Porto Alegre/RS,Anos Iniciais,Integral,2026-06-11,2026-06-12,12:15,14:15,,6177.17,6177,-,Sim,5,Recepção cordial.
+R0240,2026-07-13T00:00:00,V02,Escola Fictícia 099 - Rio de Janeiro/RJ,Ensino Médio,Tarde,2026-07-17,2026-07-13,12:15,14:12,própria,5717 reais,6500.29,"R$ 11.080,59",Sim,1,não
+R0241,2026-07-03T00:00:00,V06,Escola Fictícia 036 - Rio de Janeiro/RJ,Ensino Médio,Tarde,2026-06-22,2026-07-01,15:15,16:13,alfa ,"R$ 6.796,75",4716.96,22256 reais,Sim,5,Coordenadora apresentou o projeto pedagógico.
+R0242,2026-09-12T00:00:00,V05,Escola Fictícia 116 - Porto Alegre/RS,Educação Infantil,Integral,2026-08-31,2026-09-11,09:15,10:43,sistema alfa,"R$ 5.837,88",6828,16356 reais,Sim,2,
+R0243,2026-07-27T00:00:00,V10,Escola Fictícia 034 - Curitiba/PR,Anos Finais,Integral,2026-07-16,2026-07-24,08:30,09:24,Próprio,"R$ 5.570,77",4811 reais,"R$ 15.739,75",Sim,2,
+R0244,2026-07-13T00:00:00,V03,Escola Fictícia 034 - Curitiba/PR,Anos Iniciais,Integral,2026-07-07,2026-07-10,11:45,13:02,Próprio,6046.08,6046.08,19772,Sim,1,Esperou 20 min na portaria.
+R0245,2026-07-15T00:00:00,V03,Escola Fictícia 061 - Porto Alegre/RS,Anos Finais,Manhã,2026-07-01,2026-07-11,12:30,13:23,-,"R$ 2.585,47","R$ 1.560,49","R$ 4.817,93",Sim,3,-
+R0246,2026-08-06T00:00:00,V12,Escola Fictícia 190 - Porto Alegre/RS,Educação Infantil,Integral,2026-07-29,2026-08-04,12:45,13:52,,5550,5882.16,15971.76,Sim,5,não
+R0247,2026-07-13T00:00:00,V08,Escola Fictícia 115 - Porto Alegre/RS,Anos Finais,Integral,2026-07-11,2026-07-12,11:15,12:20,-,5537,6480.66,10354,Não,,0
+R0248,2026-07-20T00:00:00,V15,Escola Fictícia 004 - Porto Alegre/RS,Ensino Médio,Manhã,2026-07-10,2026-07-15,16:00,16:57,-,4976.04,3493.40,"R$ 19.759,62",Sim,4,
+R0249,2026-06-05T00:00:00,V08,Escola Fictícia 194 - Porto Alegre/RS,Educação Infantil,Tarde,2026-05-25,2026-06-01,12:45,13:37,Próprio,"R$ 2.242,86",não informaram,3514.78,Sim,2,nada
+R0250,2026-09-27T00:00:00,V07,Escola Fictícia 032 - Belo Horizonte/MG,Anos Finais,Integral,2026-09-18,2026-09-23,15:15,15:48,,2886,217393,-,Sim,1,Esperou 20 min na portaria.
+R0251,2026-07-15T00:00:00,V11,Escola Fictícia 149 - Porto Alegre/RS,Educação Infantil,Integral,2026-07-03,2026-07-11,10:30,11:20,metodo proprio,não informaram,não informaram,4170,Sim,3,Coordenadora apresentou o projeto pedagógico.
+R0252,2026-08-28T00:00:00,V04,Escola Fictícia 070 - Campinas/SP,Anos Iniciais,Integral,2026-08-22,2026-08-28,13:15,13:46,Beta,1970,225547,5707 reais,Sim,4,Recepção cordial.
+R0253,2026-06-11T00:00:00,V12,Escola Fictícia 107 - Belo Horizonte/MG,Anos Finais,Manhã,2026-06-08,2026-06-10,08:45,09:59,Método próprio,3472.34,3188,6444.32,Sim,4,não
+R0254,2026-09-06T00:00:00,V02,Escola Fictícia 021 - Niterói/RJ,Anos Finais,Integral,2026-08-24,2026-09-06,08:45,08:48,Método próprio,-,1631,3966,Não,,0
+R0255,2026-09-23T00:00:00,V10,Escola Fictícia 008 - Niterói/RJ,Educação Infantil,Integral,2026-09-05,2026-09-17,13:30,14:20,sistema alfa,0,2394.16,9013.20,Sim,5,Esperou 20 min na portaria.
+R0256,2026-08-03T00:00:00,V02,Escola Fictícia 130 - Belo Horizonte/MG,Anos Finais,Manhã,2026-07-25,2026-07-31,10:45,12:41,BETA,4495.09,3581.98,-,Sim,3,nada
+R0257,2026-08-03T00:00:00,V06,Escola Fictícia 030 - Belo Horizonte/MG,Anos Iniciais,Manhã,2026-07-19,2026-07-29,15:15,16:55,,2833 reais,1554.64,7951 reais,Sim,4,nada
+R0258,2026-06-20T00:00:00,V07,Escola Fictícia 103 - Campinas/SP,Ensino Médio,Tarde,2026-06-02,2026-06-14,10:00,11:16,sist beta,?,4637.21,18754,Sim,5,Coordenadora apresentou o projeto pedagógico.
+R0259,2026-06-15T00:00:00,V07,Escola Fictícia 038 - Porto Alegre/RS,Anos Finais,Manhã,2026-06-12,2026-06-14,15:15,17:05,SIST. ALFA,5478 reais,4649.76,?,Não,,Esperou 20 min na portaria.
+R0260,2026-08-05T00:00:00,V08,Escola Fictícia 076 - Curitiba/PR,Educação Infantil,Manhã,2026-07-24,2026-08-02,13:00,13:34,não sei,"R$ 4.336,16",3122,?,Sim,1,0
+R0261,2026-09-10T00:00:00,V11,Escola Fictícia 184 - Campinas/SP,Anos Finais,Tarde,2026-09-04,2026-09-06,15:45,17:15,N/A,2248.98,"R$ 1.903,27",4094.25,Sim,1,Recepção cordial.
+R0262,2026-07-19T00:00:00,V02,Escola Fictícia 196 - Rio de Janeiro/RJ,Anos Finais,Manhã,2026-07-07,2026-07-14,13:30,14:52,SIST. ALFA,2048.71,"R$ 1.471,94",3264 reais,Sim,2,
+R0263,2026-08-31T00:00:00,V08,Escola Fictícia 108 - São Paulo/SP,Anos Finais,Manhã,2026-08-21,2026-08-29,13:45,15:28,sist beta,4194.62,"R$ 4.194,62",11503,Sim,4,Esperou 20 min na portaria.
+R0264,2026-07-10T00:00:00,V06,Escola Fictícia 074 - Curitiba/PR,Educação Infantil,Integral,2026-06-29,2026-07-09,11:00,12:44,N/A,"R$ 2.573,18",2243.16,8127.77,Sim,1,0
+R0265,2026-08-29T00:00:00,V12,Escola Fictícia 160 - Campinas/SP,Educação Infantil,Integral,2026-08-12,2026-08-25,08:15,09:58,não sei,4714.45,4462.45,8845 reais,Sim,4,nada
+R0266,2026-09-15T00:00:00,V03,Escola Fictícia 106 - Belo Horizonte/MG,Anos Iniciais,Manhã,2026-08-31,2026-09-15,11:45,12:49,Beta,221658,1474.67,6014,Sim,3,-
+R0267,2026-06-20T00:00:00,V10,Escola Fictícia 052 - Belo Horizonte/MG,Anos Finais,Manhã,2026-06-17,2026-06-18,12:15,14:07,Alfa,4566,2459 reais,16960.12,Sim,4,Esperou 20 min na portaria.
+R0268,2026-09-09T00:00:00,V12,Escola Fictícia 061 - Porto Alegre/RS,Anos Iniciais,Tarde,2026-08-25,2026-09-03,16:30,18:03,não sei,2582.68,1857.95,"R$ 10.136,53",Sim,1,
+R0269,2026-07-18T00:00:00,V11,Escola Fictícia 015 - Belo Horizonte/MG,Educação Infantil,Integral,2026-07-06,2026-07-18,13:45,15:15,Método próprio,6587 reais,659366,"R$ 13.827,94",Sim,2,0
+R0270,2026-09-21T00:00:00,V04,Escola Fictícia 176 - Porto Alegre/RS,Anos Iniciais,Tarde,2026-09-15,2026-09-19,14:00,15:20,sist beta,4067,?,14127.30,Sim,3,nada
+R0271,2026-09-30T00:00:00,V12,Escola Fictícia 121 - Belo Horizonte/MG,Educação Infantil,Manhã,2026-09-13,2026-09-27,14:00,14:50,metodo proprio,6074 reais,613841,"R$ 11.179,13",Sim,3,Coordenadora apresentou o projeto pedagógico.
+R0272,2026-06-27T00:00:00,V05,Escola Fictícia 148 - Porto Alegre/RS,Anos Iniciais,Manhã,2026-06-17,2026-06-21,10:45,11:55,própria,5315.39,5215.60,12987,Sim,2,Recepção cordial.
+R0273,2026-08-23T00:00:00,V02,Escola Fictícia 006 - São Paulo/SP,Anos Finais,Manhã,2026-08-12,2026-08-22,09:45,10:40,Método próprio,3145.41,"R$ 2.517,05",10799,Sim,1,Não mostraram o refeitório.
+R0274,2026-07-02T00:00:00,V11,Escola Fictícia 031 - Campinas/SP,Anos Iniciais,Tarde,2026-06-23,2026-06-27,12:30,14:03,metodo proprio,"R$ 3.779,59",4522.82,8411.40,Sim,2,Esperou 20 min na portaria.
+R0275,2026-08-22T00:00:00,V02,Escola Fictícia 095 - Belo Horizonte/MG,Educação Infantil,Manhã,2026-08-14,2026-08-22,15:15,16:26,Próprio,1829,"R$ 1.822,37",4365 reais,Sim,2,Recepção cordial.
+R0276,2026-08-21T00:00:00,V15,Escola Fictícia 002 - Belo Horizonte/MG,Ensino Médio,Manhã,2026-08-12,2026-08-19,14:30,15:16,-,2757.12,"R$ 1.706,40",5113.05,Sim,5,não
+R0277,2026-09-17T00:00:00,V12,Escola Fictícia 128 - São Paulo/SP,Ensino Médio,Manhã,2026-09-10,2026-09-15,14:30,15:33,BETA,2041.24,1643.28,4234.86,Sim,3,nada
+R0278,2026-09-25T00:00:00,V02,Escola Fictícia 112 - São Paulo/SP,Anos Iniciais,Tarde,2026-09-08,2026-09-23,15:30,17:30,sistema alfa,3508,0,10202 reais,Sim,1,-
+R0279,2026-06-26T00:00:00,V10,Escola Fictícia 135 - Porto Alegre/RS,Educação Infantil,Tarde,2026-06-17,2026-06-24,11:45,13:41,não sei,5688.20,"R$ 5.554,22","R$ 18.596,23",Sim,3,Coordenadora apresentou o projeto pedagógico.
+R0280,2026-07-17T00:00:00,V10,Escola Fictícia 153 - Belo Horizonte/MG,Ensino Médio,Manhã,2026-07-12,2026-07-13,15:30,17:12,Alfa,5467.49,2946.29,18738.14,Sim,3,não
+R0281,2026-07-27T00:00:00,V02,Escola Fictícia 042 - Niterói/RJ,Anos Finais,Integral,2026-07-17,2026-07-22,10:00,11:08,metodo proprio,"R$ 5.181,81",4780,"R$ 13.944,77",Sim,3,nada
+R0282,2026-07-28T00:00:00,V08,Escola Fictícia 095 - Belo Horizonte/MG,Ensino Médio,Manhã,2026-07-15,2026-07-26,08:30,09:59,Alfa,1840.99,1599,5911.03,Sim,2,nada
+R0283,2026-08-14T00:00:00,V02,Escola Fictícia 076 - Curitiba/PR,Educação Infantil,Manhã,2026-08-08,2026-08-10,16:00,17:35,própria,4257.57,2883.93,10568.96,Não,,Coordenadora apresentou o projeto pedagógico.
+R0284,2026-08-02T00:00:00,V01,Escola Fictícia 081 - Niterói/RJ,Educação Infantil,Tarde,2026-07-16,2026-07-29,12:30,13:23,-,2340.12,2273 reais,"R$ 6.202,26",Não,,Não mostraram o refeitório.
+R0285,2026-08-19T00:00:00,V08,Escola Fictícia 078 - São Paulo/SP,Anos Iniciais,Integral,2026-08-12,2026-08-18,14:30,15:11,sistema alfa,"R$ 1.842,66",1164 reais,6403.30,Não,3,nada
+R0286,2026-06-03T00:00:00,V06,Escola Fictícia 038 - Porto Alegre/RS,Educação Infantil,Manhã,2026-06-01,2026-06-03,10:45,12:17,,5172,3654,"R$ 17.291,59",Sim,5,Coordenadora apresentou o projeto pedagógico.
+R0287,2026-08-05T00:00:00,V02,Escola Fictícia 010 - São Paulo/SP,Ensino Médio,Integral,2026-07-24,2026-08-02,15:15,15:52,N/A,"R$ 5.885,25","R$ 4.046,07",?,Sim,3,não
+R0288,2026-10-01T00:00:00,V08,Escola Fictícia 130 - Belo Horizonte/MG,Anos Iniciais,Integral,2026-09-14,2026-09-25,15:15,16:22,metodo proprio,3964.55,?,7226.35,Sim,4,Recepção cordial.
+R0289,2026-08-09T00:00:00,V02,Escola Fictícia 107 - Belo Horizonte/MG,Anos Finais,Tarde,2026-07-29,2026-08-03,16:00,16:32,Sistema Alfa,3810 reais,4197.34,7849.80,Sim,2,0
+R0290,2026-09-27T00:00:00,V10,Escola Fictícia 197 - Curitiba/PR,Educação Infantil,Integral,2026-09-12,2026-09-21,10:00,12:00,Sistema Alfa,"R$ 3.273,61",3368.66,5876.61,Sim,4,0
+R0291,2026-08-10T00:00:00,V13,Escola Fictícia 182 - Porto Alegre/RS,Educação Infantil,Manhã,2026-07-27,2026-08-04,09:15,11:07,,1778.95,"R$ 1.436,28",3047.49,Sim,1,Coordenadora apresentou o projeto pedagógico.
+R0292,2026-06-20T00:00:00,V08,Escola Fictícia 162 - Curitiba/PR,Anos Iniciais,Manhã,2026-06-07,2026-06-20,14:15,15:02,Método próprio,5165.00,6023.87,20426.85,Sim,4,-
+R0293,2026-06-22T00:00:00,V01,Escola Fictícia 170 - Niterói/RJ,Anos Finais,Integral,2026-06-05,2026-06-20,16:30,17:53,metodo proprio,?,7085 reais,26215 reais,Sim,5,Não mostraram o refeitório.
+R0294,2026-09-12T00:00:00,V09,Escola Fictícia 179 - Rio de Janeiro/RJ,Anos Finais,Integral,2026-08-30,2026-09-12,11:30,11:35,sist beta,não informaram,4767.63,"R$ 20.218,72",Sim,2,0
+R0295,2026-08-07T00:00:00,V06,Escola Fictícia 186 - Curitiba/PR,Anos Iniciais,Integral,2026-08-02,2026-08-04,13:30,15:20,alfa ,"R$ 6.694,93",5450,"R$ 20.549,17",Não,,Coordenadora apresentou o projeto pedagógico.
+R0296,2026-09-09T00:00:00,V03,Escola Fictícia 077 - Curitiba/PR,Ensino Médio,Tarde,2026-08-26,2026-09-09,10:45,12:21,-,6698.35,"R$ 6.999,67",12225.55,Não,,
+R0297,2026-08-07T00:00:00,V09,Escola Fictícia 104 - Porto Alegre/RS,Anos Iniciais,Tarde,2026-07-24,2026-08-06,12:45,14:36,BETA,3154.71,-,"R$ 10.209,19",Sim,4,não
+R0298,2026-06-19T00:00:00,V01,Escola Fictícia 144 - Belo Horizonte/MG,Anos Iniciais,Manhã,2026-06-06,2026-06-16,09:00,10:17,própria,2824.21,2152,10513.54,Não,4,Não mostraram o refeitório.
+R0299,2026-07-21T00:00:00,V03,Escola Fictícia 001 - São Paulo/SP,Ensino Médio,Tarde,2026-07-13,2026-07-15,14:45,16:28,BETA,5731.69,-,20058 reais,Sim,3,não
+R0300,2026-06-07T00:00:00,V10,Escola Fictícia 102 - Porto Alegre/RS,Educação Infantil,Integral,2026-05-26,2026-06-06,12:00,12:51,alfa ,5226.12,"R$ 3.065,89",19556.97,Sim,3,Esperou 20 min na portaria.
+R0301,2026-06-30T00:00:00,V03,Escola Fictícia 005 - Curitiba/PR,Ensino Médio,Manhã,2026-06-23,2026-06-27,15:00,16:38,Próprio,1527.99,1762.83,"R$ 6.034,74",Sim,1,não
+R0302,2026-06-23T00:00:00,V15,Escola Fictícia 066 - Rio de Janeiro/RJ,Anos Finais,Tarde,2026-06-15,2026-06-20,10:00,11:48,BETA,3793,2158,6181.73,Sim,1,Esperou 20 min na portaria.
+R0303,2026-08-04T00:00:00,V05,Escola Fictícia 127 - Curitiba/PR,Educação Infantil,Manhã,2026-07-28,2026-08-04,12:00,13:10,Beta,5008.62,"R$ 5.008,62",8563 reais,Sim,4,não
+R0304,2026-06-22T00:00:00,V15,Escola Fictícia 096 - Porto Alegre/RS,Ensino Médio,Tarde,2026-06-09,2026-06-22,14:45,14:50,alfa ,4738.01,5593 reais,18943,Sim,5,
+R0305,2026-09-07T00:00:00,V09,Escola Fictícia 073 - Niterói/RJ,Anos Finais,Integral,2026-08-25,2026-09-03,12:00,13:20,sist beta,2727 reais,3040,8916.56,Sim,5,Coordenadora apresentou o projeto pedagógico.
+R0306,2026-08-22T00:00:00,V07,Escola Fictícia 088 - Curitiba/PR,Educação Infantil,Integral,2026-08-18,2026-08-16,08:45,09:15,-,"R$ 2.637,95",2605,"R$ 9.338,71",Sim,4,nada
+R0307,2026-06-28T00:00:00,V15,Escola Fictícia 154 - Porto Alegre/RS,Anos Finais,Manhã,2026-06-09,2026-06-23,08:00,09:29,Método próprio,378921,1947 reais,13341.96,Sim,1,Coordenadora apresentou o projeto pedagógico.
+R0308,2026-09-25T00:00:00,V09,Escola Fictícia 010 - São Paulo/SP,Anos Iniciais,Integral,2026-09-12,2026-09-24,11:00,11:55,não sei,5641.29,5067.98,9379.34,Sim,1,Esperou 20 min na portaria.
+R0309,2026-07-12T00:00:00,V06,Escola Fictícia 134 - Campinas/SP,Ensino Médio,Tarde,2026-07-02,2026-07-06,08:30,10:27,SIST. ALFA,6692.99,"R$ 7.764,89","R$ 18.331,68",Sim,4,não
+R0310,2026-07-24T00:00:00,V15,Escola Fictícia 013 - Belo Horizonte/MG,Anos Iniciais,Manhã,2026-07-15,2026-07-24,08:45,09:39,não sei,1911.17,1257.44,5854.38,Sim,1,-
+R0311,2026-09-28T00:00:00,V13,Escola Fictícia 152 - Campinas/SP,Ensino Médio,Manhã,2026-09-22,2026-09-28,11:00,12:30,BETA,"R$ 3.919,94",3385.94,6474.64,Sim,1,-
+R0312,2026-09-12T00:00:00,V14,Escola Fictícia 033 - Porto Alegre/RS,Educação Infantil,Tarde,2026-09-16,2026-09-11,14:00,14:43,,"R$ 2.554,72","R$ 1.995,69",7793.25,Sim,3,Recepção cordial.
+R0313,2026-08-17T00:00:00,V07,Escola Fictícia 117 - São Paulo/SP,Ensino Médio,Integral,2026-08-11,2026-08-15,08:00,09:45,própria,3110.67,3110.67,5008.73,Sim,5,Coordenadora apresentou o projeto pedagógico.
+R0314,2026-08-09T00:00:00,V04,Escola Fictícia 080 - São Paulo/SP,Educação Infantil,Tarde,2026-07-27,2026-08-09,15:30,17:17,sist beta,2745.18,2636.40,1035276,Sim,1,nada
+R0315,2026-08-04T00:00:00,V04,Escola Fictícia 178 - Curitiba/PR,Anos Iniciais,Tarde,2026-07-20,2026-07-30,13:30,14:53,alfa ,4153.47,"R$ 3.518,62",1420849,Não,,Não mostraram o refeitório.
+R0316,2026-09-14T00:00:00,V01,Escola Fictícia 053 - Porto Alegre/RS,Anos Iniciais,Manhã,2026-09-13,2026-09-14,09:30,10:03,Próprio,5194.33,5915,17126.19,Não,,Esperou 20 min na portaria.
+R0317,2026-09-18T00:00:00,V13,Escola Fictícia 051 - Belo Horizonte/MG,Anos Finais,Integral,2026-09-11,2026-09-16,08:15,09:33,Beta,2170,1548,8668,Sim,3,Recepção cordial.
+R0318,2026-10-03T00:00:00,V09,Escola Fictícia 031 - Campinas/SP,Anos Finais,Manhã,2026-09-24,2026-09-27,11:45,13:43,sist beta,3715.55,3842 reais,8174.88,Sim,2,Não mostraram o refeitório.
+R0319,2026-09-11T00:00:00,V12,Escola Fictícia 054 - Belo Horizonte/MG,Anos Finais,Integral,2026-09-01,2026-09-09,09:15,10:50,BETA,?,"R$ 1.443,95",4939 reais,Sim,5,Recepção cordial.
+R0320,2026-06-27T00:00:00,V13,Escola Fictícia 054 - Belo Horizonte/MG,Educação Infantil,Tarde,2026-06-18,2026-06-26,14:15,15:24,Alfa,"R$ 1.510,25",1150.62,"R$ 2.420,71",Sim,2,nada
+R0321,2026-07-24T00:00:00,V05,Escola Fictícia 120 - Belo Horizonte/MG,Anos Iniciais,Manhã,2026-07-05,2026-07-18,12:45,13:18,Sistema Alfa,5919.01,3300.99,11842.55,Sim,1,0
+R0322,2026-09-02T00:00:00,V10,Escola Fictícia 191 - Niterói/RJ,Educação Infantil,Tarde,2026-08-13,2026-08-27,10:30,11:01,não sei,4571,3577.88,15123.70,Sim,3,
+R0323,2026-09-03T00:00:00,V03,Escola Fictícia 142 - Campinas/SP,Anos Iniciais,Tarde,2026-08-18,2026-09-01,09:30,10:24,Sistema Alfa,"R$ 3.049,42",2485 reais,7277.92,Sim,4,nada
+R0324,2026-08-11T00:00:00,V04,Escola Fictícia 196 - Rio de Janeiro/RJ,Ensino Médio,Manhã,2026-08-03,2026-08-08,08:00,08:47,,2005.88,2125.04,"R$ 5.864,78",Sim,3,Recepção cordial.
+R0325,2026-08-13T00:00:00,V01,Escola Fictícia 044 - Porto Alegre/RS,Anos Finais,Integral,2026-08-15,2026-08-10,15:00,15:53,Sistema Alfa,4420.14,2931,11170.37,Sim,4,
+R0326,2026-06-13T00:00:00,V04,Escola Fictícia 108 - São Paulo/SP,Ensino Médio,Tarde,2026-06-02,2026-06-09,11:15,12:11,metodo proprio,4380.86,3954.01,7271.90,Sim,4,Coordenadora apresentou o projeto pedagógico.
+R0327,2026-08-01T00:00:00,V04,Escola Fictícia 146 - Belo Horizonte/MG,Anos Iniciais,Integral,2026-07-21,2026-07-29,09:30,11:22,BETA,"R$ 7.530,94",8106,"R$ 14.750,17",Sim,3,-
+R0328,2026-06-23T00:00:00,V02,Escola Fictícia 062 - Porto Alegre/RS,Educação Infantil,Integral,2026-06-16,2026-06-21,16:30,18:25,SIST. ALFA,"R$ 6.462,65",5091.89,13044.41,Sim,2,nada
+R0329,2026-07-22T00:00:00,V02,Escola Fictícia 098 - Porto Alegre/RS,Anos Iniciais,Integral,2026-07-08,2026-07-22,08:00,09:02,,6684.25,5514,24089.40,Sim,3,-
+R0330,2026-08-11T00:00:00,V12,Escola Fictícia 046 - Campinas/SP,Educação Infantil,Integral,2026-07-27,2026-08-08,09:00,10:56,Sistema Beta,6136.51,3216.21,10008.87,Sim,2,Esperou 20 min na portaria.
+R0331,2026-07-06T00:00:00,V03,Escola Fictícia 064 - Belo Horizonte/MG,Educação Infantil,Tarde,2026-06-27,2026-07-01,14:00,14:31,Sistema Beta,467966,5229.99,14352 reais,Sim,1,Não mostraram o refeitório.
+R0332,2026-07-03T00:00:00,V10,Escola Fictícia 110 - Porto Alegre/RS,Anos Finais,Manhã,2026-06-26,2026-06-28,10:00,11:21,Método próprio,4343,"R$ 4.343,56","R$ 14.850,02",Não,3,Esperou 20 min na portaria.
+R0333,2026-08-18T00:00:00,V01,Escola Fictícia 065 - Curitiba/PR,Ensino Médio,Tarde,2026-08-10,2026-08-16,14:15,15:27,alfa ,3275 reais,3165.56,9723,Sim,3,
+R0334,2026-07-11T00:00:00,V15,Escola Fictícia 195 - Rio de Janeiro/RJ,Ensino Médio,Integral,2026-07-06,2026-07-10,11:00,11:37,SIST. ALFA,4209.49,2706.99,14596.09,Sim,2,Não mostraram o refeitório.
+R0335,2026-09-09T00:00:00,V14,Escola Fictícia 166 - Porto Alegre/RS,Ensino Médio,Integral,2026-09-04,2026-09-05,13:30,14:31,sist beta,3612.64,3833 reais,"R$ 6.002,56",Não,,Recepção cordial.
+R0336,2026-10-02T00:00:00,V03,Escola Fictícia 163 - Rio de Janeiro/RJ,Anos Iniciais,Tarde,2026-09-25,2026-09-29,10:15,11:15,sist beta,"R$ 4.503,45",4526,9022,Sim,4,0
+R0337,2026-08-04T00:00:00,V12,Escola Fictícia 102 - Porto Alegre/RS,Anos Iniciais,Tarde,2026-07-23,2026-07-31,14:15,14:20,BETA,"R$ 5.267,93","R$ 6.032,17",12842 reais,Sim,1,não
+R0338,2026-06-22T00:00:00,V11,Escola Fictícia 184 - Campinas/SP,Educação Infantil,Tarde,2026-06-05,2026-06-20,08:30,10:02,-,2285,1740.00,8755.58,Sim,4,Coordenadora apresentou o projeto pedagógico.
+R0339,2026-09-07T00:00:00,V06,Escola Fictícia 198 - Porto Alegre/RS,Educação Infantil,Integral,2026-08-26,2026-09-01,15:30,17:29,sistema alfa,4438.73,"R$ 2.972,38",14215.77,Sim,4,Esperou 20 min na portaria.
+R0340,2026-06-18T00:00:00,V07,Escola Fictícia 004 - Porto Alegre/RS,Anos Finais,Integral,2026-06-01,2026-06-12,14:45,16:45,sist beta,"R$ 4.801,40","R$ 5.344,94","R$ 17.845,01",Sim,5,Recepção cordial.
+R0341,2026-09-14T00:00:00,V08,Escola Fictícia 028 - Curitiba/PR,Educação Infantil,Manhã,2026-08-26,2026-09-08,10:30,11:26,Sistema Beta,?,"R$ 3.287,16",não informaram,Sim,3,não
+R0342,2026-08-04T00:00:00,V15,Escola Fictícia 181 - Curitiba/PR,Ensino Médio,Tarde,2026-07-30,2026-08-02,09:45,11:27,Sistema Beta,2409,2569.93,5380.75,Sim,1,0
+R0343,2026-08-05T00:00:00,V13,Escola Fictícia 008 - Niterói/RJ,Educação Infantil,Tarde,2026-07-24,2026-08-01,09:00,09:37,sist beta,2949,"R$ 1.561,27","R$ 6.909,83",Sim,5,0
+R0344,2026-09-29T00:00:00,V10,Escola Fictícia 081 - Niterói/RJ,Educação Infantil,Integral,2026-09-23,2026-09-29,14:00,15:15,sist beta,2445,não informaram,5921 reais,Sim,1,Não mostraram o refeitório.
+R0345,2026-06-28T00:00:00,V12,Escola Fictícia 132 - Belo Horizonte/MG,Educação Infantil,Tarde,2026-06-24,2026-06-25,13:00,14:51,,3635,2948,9781 reais,Não,,Recepção cordial.
+R0346,2026-08-18T00:00:00,V15,Escola Fictícia 188 - Curitiba/PR,Ensino Médio,Manhã,2026-08-13,2026-08-17,16:00,16:46,,3028 reais,3607.24,-,Não,,-
+R0347,2026-07-12T00:00:00,V13,Escola Fictícia 042 - Niterói/RJ,Anos Finais,Manhã,2026-06-27,2026-07-12,12:15,13:17,-,5754 reais,6594.45,?,Sim,1,Não mostraram o refeitório.
+R0348,2026-06-18T00:00:00,V10,Escola Fictícia 060 - Curitiba/PR,Educação Infantil,Tarde,2026-06-10,2026-06-15,09:30,11:15,Método próprio,"R$ 2.928,60",1725.51,"R$ 7.234,71",Sim,1,Esperou 20 min na portaria.
+R0349,2026-08-16T00:00:00,V12,Escola Fictícia 134 - Campinas/SP,Educação Infantil,Integral,2026-08-11,2026-08-15,08:45,09:55,Próprio,6609.59,5413,11954,Sim,2,Não mostraram o refeitório.
+R0350,2026-08-09T00:00:00,V08,Escola Fictícia 162 - Curitiba/PR,Ensino Médio,Tarde,2026-07-29,2026-08-03,14:00,15:12,Beta,5328,"R$ 2.860,42",12487 reais,Sim,2,Não mostraram o refeitório.
+R0351,2026-09-05T00:00:00,V11,Escola Fictícia 101 - São Paulo/SP,Anos Iniciais,Integral,2026-08-28,2026-09-02,11:45,12:27,metodo proprio,"R$ 4.754,70","R$ 2.557,49",17797.04,Sim,5,Esperou 20 min na portaria.
+R0352,2026-07-18T00:00:00,V01,Escola Fictícia 189 - Niterói/RJ,Educação Infantil,Integral,2026-07-05,2026-07-17,09:15,10:33,N/A,"R$ 6.593,58",3740,"R$ 20.225,37",Sim,2,não
+R0353,2026-08-28T00:00:00,V02,Escola Fictícia 102 - Porto Alegre/RS,Educação Infantil,Manhã,2026-08-18,2026-08-28,14:00,15:29,Alfa,5387 reais,4372,"R$ 11.111,29",Sim,3,Não mostraram o refeitório.
+R0354,2026-06-18T00:00:00,V15,Escola Fictícia 071 - Porto Alegre/RS,Anos Iniciais,Tarde,2026-05-31,2026-06-13,14:45,16:37,Sistema Alfa,3323.98,332398,"R$ 11.496,62",Sim,2,
+R0355,2026-09-10T00:00:00,V03,Escola Fictícia 138 - São Paulo/SP,Anos Iniciais,Integral,2026-08-30,2026-09-10,11:00,11:53,sistema alfa,6465.05,6855.27,21869.14,Sim,1,0
+R0356,2026-06-27T00:00:00,V06,Escola Fictícia 094 - São Paulo/SP,Anos Finais,Integral,2026-06-15,2026-06-22,08:15,14:55,não sei,6778 reais,5500 reais,10925.34,Sim,3,não
+R0357,2026-07-03T00:00:00,V07,Escola Fictícia 035 - Curitiba/PR,Anos Iniciais,Integral,2026-06-18,2026-06-28,10:45,11:24,metodo proprio,3163.33,não informaram,"R$ 10.395,06",Sim,2,Esperou 20 min na portaria.
+R0358,2026-07-13T00:00:00,V15,Escola Fictícia 108 - São Paulo/SP,Anos Finais,Tarde,2026-06-28,2026-07-11,08:15,08:54,sistema alfa,4682,3421.15,7139.94,Sim,5,Não mostraram o refeitório.
+R0359,2026-06-17T00:00:00,V06,Escola Fictícia 027 - Rio de Janeiro/RJ,Ensino Médio,Manhã,2026-06-13,2026-06-16,12:45,13:27,SIST. ALFA,264137,2443 reais,"R$ 9.170,48",Sim,3,Não mostraram o refeitório.
+R0360,2026-07-09T00:00:00,V13,Escola Fictícia 123 - São Paulo/SP,Anos Iniciais,Integral,2026-07-03,2026-07-04,10:15,11:03,própria,não informaram,"R$ 5.307,10","R$ 13.359,70",Sim,1,nada
+R0361,2026-09-21T00:00:00,V03,Escola Fictícia 134 - Campinas/SP,Educação Infantil,Manhã,2026-09-06,2026-09-21,12:00,13:09,sist beta,"R$ 6.965,35","R$ 3.856,61",25673,Sim,1,
+R0362,2026-08-04T00:00:00,V12,Escola Fictícia 188 - Curitiba/PR,Educação Infantil,Integral,2026-07-25,2026-08-03,16:00,16:03,própria,2874,2851 reais,"R$ 10.649,84",Sim,1,-
+R0363,2026-08-07T00:00:00,V05,Escola Fictícia 094 - São Paulo/SP,Ensino Médio,Tarde,2026-07-30,2026-08-05,14:45,16:03,SIST. ALFA,6620.87,?,13530.79,Sim,3,Recepção cordial.
+R0364,2026-09-20T00:00:00,V08,Escola Fictícia 119 - Porto Alegre/RS,Anos Iniciais,Manhã,2026-09-18,2026-09-17,15:30,16:38,alfa ,"R$ 3.451,20",2582.09,"R$ 6.245,31",Não,,0
+R0365,2026-07-18T00:00:00,V06,Escola Fictícia 058 - Curitiba/PR,Anos Iniciais,Manhã,2026-07-13,2026-07-18,10:30,11:13,não sei,6263.08,4682.38,15987.39,Sim,4,não
+R0366,2026-07-06T00:00:00,V02,Escola Fictícia 123 - São Paulo/SP,Educação Infantil,Manhã,2026-07-03,2026-07-05,16:45,18:42,não sei,6005.67,"R$ 6.885,46",20530.15,Sim,4,Coordenadora apresentou o projeto pedagógico.
+R0367,2026-09-05T00:00:00,V13,Escola Fictícia 110 - Porto Alegre/RS,Educação Infantil,Tarde,2026-09-02,2026-09-03,12:30,14:02,Beta,5147 reais,"R$ 4.416,18",1382060,Sim,5,
+R0368,2026-09-18T00:00:00,V14,Escola Fictícia 157 - Porto Alegre/RS,Educação Infantil,Tarde,2026-09-08,2026-09-18,10:15,11:00,BETA,"R$ 3.557,70",não informaram,"R$ 7.309,08",Não,,nada
+R0369,2026-06-18T00:00:00,V05,Escola Fictícia 165 - Porto Alegre/RS,Educação Infantil,Tarde,2026-06-10,2026-06-15,13:45,14:46,metodo proprio,3641.32,"R$ 2.640,50",8505.06,Não,3,Esperou 20 min na portaria.
+R0370,2026-09-13T00:00:00,V11,Escola Fictícia 085 - Porto Alegre/RS,Educação Infantil,Manhã,2026-09-06,2026-09-12,16:30,17:30,alfa ,1749,1749,6200.47,Sim,4,-
+R0371,2026-08-21T00:00:00,V08,Escola Fictícia 020 - Rio de Janeiro/RJ,Educação Infantil,Tarde,2026-08-13,2026-08-19,15:15,16:53,Método próprio,"R$ 1.850,22","R$ 2.079,85",718090,Não,5,0
+R0372,2026-07-12T00:00:00,V13,Escola Fictícia 179 - Rio de Janeiro/RJ,Ensino Médio,Tarde,2026-07-07,2026-07-08,08:15,09:35,N/A,6123.59,3771.29,"R$ 17.940,54",Sim,5,
+R0373,2026-09-03T00:00:00,V15,Escola Fictícia 117 - São Paulo/SP,Anos Iniciais,Tarde,2026-08-23,2026-09-01,11:30,13:30,Sistema Beta,3102 reais,1636.08,"R$ 11.039,85",Não,5,0
+R0374,2026-07-24T00:00:00,V06,Escola Fictícia 162 - Curitiba/PR,Anos Iniciais,Integral,2026-07-12,2026-07-18,16:30,17:17,SIST. ALFA,5105.16,4789,14516,Sim,3,Recepção cordial.
+R0375,2026-07-20T00:00:00,V08,Escola Fictícia 185 - Curitiba/PR,Anos Iniciais,Integral,2026-07-08,2026-07-19,16:15,17:41,,6609.67,7275,11462.67,Sim,5,não
+R0376,2026-09-29T00:00:00,V07,Escola Fictícia 049 - Campinas/SP,Anos Iniciais,Tarde,2026-09-17,2026-09-29,12:00,13:09,BETA,4765.48,"R$ 3.009,37",1580667,Sim,4,Não mostraram o refeitório.
+R0377,2026-09-20T00:00:00,V02,Escola Fictícia 099 - Rio de Janeiro/RJ,Anos Finais,Integral,2026-09-13,2026-09-14,08:15,09:16,Sistema Alfa,4791.96,"R$ 4.791,96","R$ 13.930,84",Sim,5,0
+R0378,2026-06-09T00:00:00,V01,Escola Fictícia 123 - São Paulo/SP,Anos Iniciais,Tarde,2026-05-30,2026-06-08,16:00,16:32,Alfa,5119.96,4048 reais,10571,Não,5,-
+R0379,2026-06-16T00:00:00,V07,Escola Fictícia 126 - Niterói/RJ,Anos Finais,Integral,2026-06-11,2026-06-15,12:30,13:09,Beta,2334 reais,2631.09,7397.01,Não,,Coordenadora apresentou o projeto pedagógico.
+R0380,2026-08-09T00:00:00,V02,Escola Fictícia 027 - Rio de Janeiro/RJ,Educação Infantil,Integral,2026-07-23,2026-08-03,12:00,12:30,,2385,1845.03,4117,Sim,2,nada
+R0381,2026-07-29T00:00:00,V09,Escola Fictícia 091 - Belo Horizonte/MG,Anos Iniciais,Tarde,2026-07-17,2026-07-25,14:30,15:17,-,"R$ 3.180,75","R$ 2.813,49",9366 reais,Sim,2,Recepção cordial.
+R0382,2026-06-28T00:00:00,V04,Escola Fictícia 061 - Porto Alegre/RS,Anos Iniciais,Manhã,2026-07-02,2026-06-27,15:15,15:59,não sei,2722.56,1635 reais,?,Sim,2,-
+R0383,2026-08-04T00:00:00,V12,Escola Fictícia 170 - Niterói/RJ,Anos Iniciais,Integral,2026-07-18,2026-08-01,10:00,10:48,sist beta,"R$ 6.606,09",?,22814 reais,Não,5,não
+R0384,2026-06-10T00:00:00,V04,Escola Fictícia 016 - Campinas/SP,Ensino Médio,Manhã,2026-05-26,2026-06-05,16:15,16:46,Próprio,5273,"R$ 5.698,91",20803.12,Sim,4,
+R0385,2026-06-29T00:00:00,V07,Escola Fictícia 015 - Belo Horizonte/MG,Anos Iniciais,Tarde,2026-06-10,2026-06-24,16:00,17:58,Método próprio,6228.96,3833.16,21471.17,Sim,4,não
+R0386,2026-06-28T00:00:00,V01,Escola Fictícia 139 - Belo Horizonte/MG,Anos Finais,Manhã,2026-07-01,2026-06-28,11:15,13:06,N/A,6080.53,5444.25,13413.69,Sim,1,nada
+R0387,2026-06-20T00:00:00,V10,Escola Fictícia 186 - Curitiba/PR,Educação Infantil,Tarde,2026-06-05,2026-06-17,13:45,15:19,não sei,6603.94,"R$ 6.603,94",24520.49,Sim,2,Esperou 20 min na portaria.
+R0388,2026-09-12T00:00:00,V13,Escola Fictícia 175 - São Paulo/SP,Ensino Médio,Manhã,2026-08-26,2026-09-07,16:30,17:57,sistema alfa,4638,5372 reais,"R$ 18.068,30",Sim,3,Recepção cordial.
+R0389,2026-09-22T00:00:00,V02,Escola Fictícia 004 - Porto Alegre/RS,Educação Infantil,Manhã,2026-09-15,2026-09-20,09:45,10:27,própria,4828.33,"R$ 3.360,91",10332,Sim,3,Esperou 20 min na portaria.
+R0390,2026-08-04T00:00:00,V02,Escola Fictícia 032 - Belo Horizonte/MG,Ensino Médio,Integral,2026-08-01,2026-08-02,12:45,14:07,própria,3064.14,2631,9824 reais,Sim,2,Esperou 20 min na portaria.
+R0391,2026-06-04T00:00:00,V08,Escola Fictícia 180 - São Paulo/SP,Ensino Médio,Integral,2026-05-30,2026-06-02,12:45,13:35,alfa ,6811,"R$ 5.609,65",?,Sim,2,Esperou 20 min na portaria.
+R0392,2026-07-16T00:00:00,V04,Escola Fictícia 103 - Campinas/SP,Anos Finais,Integral,2026-07-05,2026-07-11,15:15,17:14,Sistema Beta,5504,-,21144.53,Não,,nada
+R0393,2026-09-26T00:00:00,V07,Escola Fictícia 055 - Campinas/SP,Anos Iniciais,Integral,2026-09-19,2026-09-20,14:30,15:32,N/A,6193.55,6193.55,"R$ 23.147,70",Não,4,Coordenadora apresentou o projeto pedagógico.
+R0394,2026-09-29T00:00:00,V12,Escola Fictícia 043 - Campinas/SP,Anos Iniciais,Tarde,2026-09-22,2026-09-29,16:15,18:14,sist beta,3664.91,1857,"R$ 14.053,28",Sim,5,nada
+R0395,2026-06-05T00:00:00,V07,Escola Fictícia 068 - Rio de Janeiro/RJ,Anos Iniciais,Tarde,2026-05-24,2026-06-01,10:45,12:36,Beta,1907,1683,5613.11,Não,3,Recepção cordial.
+R0396,2026-08-04T00:00:00,V15,Escola Fictícia 078 - São Paulo/SP,Anos Iniciais,Tarde,2026-07-21,2026-08-04,15:45,17:07,própria,1942.80,"R$ 2.296,09","R$ 3.704,22",Sim,5,nada
+R0397,2026-08-24T00:00:00,V08,Escola Fictícia 163 - Rio de Janeiro/RJ,Educação Infantil,Integral,2026-08-04,2026-08-19,09:00,09:43,SIST. ALFA,3922,3922.26,"R$ 13.501,22",Não,,nada
+R0398,2026-09-15T00:00:00,V04,Escola Fictícia 032 - Belo Horizonte/MG,Educação Infantil,Tarde,2026-08-26,2026-09-10,14:00,15:17,-,2716.34,1861.10,661705,Sim,3,Coordenadora apresentou o projeto pedagógico.
+R0399,2026-08-18T00:00:00,V03,Escola Fictícia 086 - Porto Alegre/RS,Ensino Médio,Tarde,2026-08-06,2026-08-13,14:15,16:03,não sei,"R$ 1.868,16",2162.54,"R$ 6.544,05",Sim,5,Não mostraram o refeitório.
+R0400,2026-07-08T00:00:00,V07,Escola Fictícia 196 - Rio de Janeiro/RJ,Educação Infantil,Integral,2026-06-20,2026-07-04,13:15,13:56,sistema alfa,1948,1817 reais,6710.17,Sim,5,Esperou 20 min na portaria.

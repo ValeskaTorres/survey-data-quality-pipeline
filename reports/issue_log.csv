@@ -1,0 +1,348 @@
+response_id,category,description,status
+R0011,contradiction,"Tour rated, but visitor answered there was no tour",open
+R0043,contradiction,"Tour rated, but visitor answered there was no tour",open
+R0079,contradiction,"Tour rated, but visitor answered there was no tour",open
+R0096,contradiction,"Tour rated, but visitor answered there was no tour",open
+R0132,contradiction,"Tour rated, but visitor answered there was no tour",open
+R0157,contradiction,"Tour rated, but visitor answered there was no tour",open
+R0159,contradiction,"Tour rated, but visitor answered there was no tour",open
+R0163,contradiction,"Tour rated, but visitor answered there was no tour",open
+R0285,contradiction,"Tour rated, but visitor answered there was no tour",open
+R0298,contradiction,"Tour rated, but visitor answered there was no tour",open
+R0332,contradiction,"Tour rated, but visitor answered there was no tour",open
+R0369,contradiction,"Tour rated, but visitor answered there was no tour",open
+R0371,contradiction,"Tour rated, but visitor answered there was no tour",open
+R0373,contradiction,"Tour rated, but visitor answered there was no tour",open
+R0378,contradiction,"Tour rated, but visitor answered there was no tour",open
+R0383,contradiction,"Tour rated, but visitor answered there was no tour",open
+R0393,contradiction,"Tour rated, but visitor answered there was no tour",open
+R0395,contradiction,"Tour rated, but visitor answered there was no tour",open
+R0002,chronology,Scheduling date is after the visit date,open
+R0012,chronology,Scheduling date is after the visit date,open
+R0021,chronology,Scheduling date is after the visit date,open
+R0026,chronology,Scheduling date is after the visit date,open
+R0032,chronology,Scheduling date is after the visit date,open
+R0044,chronology,Scheduling date is after the visit date,open
+R0046,chronology,Scheduling date is after the visit date,open
+R0068,chronology,Scheduling date is after the visit date,open
+R0110,chronology,Scheduling date is after the visit date,open
+R0111,chronology,Scheduling date is after the visit date,open
+R0139,chronology,Scheduling date is after the visit date,open
+R0166,chronology,Scheduling date is after the visit date,open
+R0178,chronology,Scheduling date is after the visit date,open
+R0184,chronology,Scheduling date is after the visit date,open
+R0211,chronology,Scheduling date is after the visit date,open
+R0231,chronology,Scheduling date is after the visit date,open
+R0240,chronology,Scheduling date is after the visit date,open
+R0306,chronology,Scheduling date is after the visit date,open
+R0312,chronology,Scheduling date is after the visit date,open
+R0325,chronology,Scheduling date is after the visit date,open
+R0364,chronology,Scheduling date is after the visit date,open
+R0382,chronology,Scheduling date is after the visit date,open
+R0386,chronology,Scheduling date is after the visit date,open
+R0012,visit_duration,Visit shorter than 15 or longer than 240 minutes,open
+R0023,visit_duration,Visit shorter than 15 or longer than 240 minutes,open
+R0041,visit_duration,Visit shorter than 15 or longer than 240 minutes,open
+R0074,visit_duration,Visit shorter than 15 or longer than 240 minutes,open
+R0089,visit_duration,Visit shorter than 15 or longer than 240 minutes,open
+R0101,visit_duration,Visit shorter than 15 or longer than 240 minutes,open
+R0115,visit_duration,Visit shorter than 15 or longer than 240 minutes,open
+R0116,visit_duration,Visit shorter than 15 or longer than 240 minutes,open
+R0129,visit_duration,Visit shorter than 15 or longer than 240 minutes,open
+R0143,visit_duration,Visit shorter than 15 or longer than 240 minutes,open
+R0164,visit_duration,Visit shorter than 15 or longer than 240 minutes,open
+R0229,visit_duration,Visit shorter than 15 or longer than 240 minutes,open
+R0254,visit_duration,Visit shorter than 15 or longer than 240 minutes,open
+R0294,visit_duration,Visit shorter than 15 or longer than 240 minutes,open
+R0304,visit_duration,Visit shorter than 15 or longer than 240 minutes,open
+R0337,visit_duration,Visit shorter than 15 or longer than 240 minutes,open
+R0356,visit_duration,Visit shorter than 15 or longer than 240 minutes,open
+R0362,visit_duration,Visit shorter than 15 or longer than 240 minutes,open
+R0043,values,Monthly fee looks like a typing error (outlier),open
+R0048,values,Monthly fee looks like a typing error (outlier),open
+R0078,values,Monthly fee looks like a typing error (outlier),open
+R0080,values,Monthly fee looks like a typing error (outlier),open
+R0082,values,Monthly fee looks like a typing error (outlier),open
+R0119,values,Monthly fee looks like a typing error (outlier),open
+R0120,values,Monthly fee looks like a typing error (outlier),open
+R0133,values,Monthly fee looks like a typing error (outlier),open
+R0156,values,Monthly fee looks like a typing error (outlier),open
+R0214,values,Monthly fee looks like a typing error (outlier),open
+R0215,values,Monthly fee looks like a typing error (outlier),open
+R0232,values,Monthly fee looks like a typing error (outlier),open
+R0266,values,Monthly fee looks like a typing error (outlier),open
+R0307,values,Monthly fee looks like a typing error (outlier),open
+R0331,values,Monthly fee looks like a typing error (outlier),open
+R0359,values,Monthly fee looks like a typing error (outlier),open
+R0002,values,Monthly fee missing or not numeric,open
+R0003,values,Monthly fee missing or not numeric,open
+R0006,values,Monthly fee missing or not numeric,open
+R0015,values,Monthly fee missing or not numeric,open
+R0028,values,Monthly fee missing or not numeric,open
+R0030,values,Monthly fee missing or not numeric,open
+R0031,values,Monthly fee missing or not numeric,open
+R0058,values,Monthly fee missing or not numeric,open
+R0060,values,Monthly fee missing or not numeric,open
+R0069,values,Monthly fee missing or not numeric,open
+R0086,values,Monthly fee missing or not numeric,open
+R0094,values,Monthly fee missing or not numeric,open
+R0111,values,Monthly fee missing or not numeric,open
+R0112,values,Monthly fee missing or not numeric,open
+R0126,values,Monthly fee missing or not numeric,open
+R0138,values,Monthly fee missing or not numeric,open
+R0159,values,Monthly fee missing or not numeric,open
+R0178,values,Monthly fee missing or not numeric,open
+R0182,values,Monthly fee missing or not numeric,open
+R0185,values,Monthly fee missing or not numeric,open
+R0200,values,Monthly fee missing or not numeric,open
+R0208,values,Monthly fee missing or not numeric,open
+R0209,values,Monthly fee missing or not numeric,open
+R0222,values,Monthly fee missing or not numeric,open
+R0235,values,Monthly fee missing or not numeric,open
+R0251,values,Monthly fee missing or not numeric,open
+R0254,values,Monthly fee missing or not numeric,open
+R0255,values,Monthly fee missing or not numeric,open
+R0258,values,Monthly fee missing or not numeric,open
+R0293,values,Monthly fee missing or not numeric,open
+R0294,values,Monthly fee missing or not numeric,open
+R0319,values,Monthly fee missing or not numeric,open
+R0341,values,Monthly fee missing or not numeric,open
+R0360,values,Monthly fee missing or not numeric,open
+R0004,values,Enrollment fee equals monthly fee: confirm it is not a copy,open
+R0020,values,Enrollment fee equals monthly fee: confirm it is not a copy,open
+R0038,values,Enrollment fee equals monthly fee: confirm it is not a copy,open
+R0055,values,Enrollment fee equals monthly fee: confirm it is not a copy,open
+R0081,values,Enrollment fee equals monthly fee: confirm it is not a copy,open
+R0082,values,Enrollment fee equals monthly fee: confirm it is not a copy,open
+R0095,values,Enrollment fee equals monthly fee: confirm it is not a copy,open
+R0127,values,Enrollment fee equals monthly fee: confirm it is not a copy,open
+R0139,values,Enrollment fee equals monthly fee: confirm it is not a copy,open
+R0153,values,Enrollment fee equals monthly fee: confirm it is not a copy,open
+R0164,values,Enrollment fee equals monthly fee: confirm it is not a copy,open
+R0174,values,Enrollment fee equals monthly fee: confirm it is not a copy,open
+R0183,values,Enrollment fee equals monthly fee: confirm it is not a copy,open
+R0206,values,Enrollment fee equals monthly fee: confirm it is not a copy,open
+R0212,values,Enrollment fee equals monthly fee: confirm it is not a copy,open
+R0221,values,Enrollment fee equals monthly fee: confirm it is not a copy,open
+R0234,values,Enrollment fee equals monthly fee: confirm it is not a copy,open
+R0239,values,Enrollment fee equals monthly fee: confirm it is not a copy,open
+R0244,values,Enrollment fee equals monthly fee: confirm it is not a copy,open
+R0263,values,Enrollment fee equals monthly fee: confirm it is not a copy,open
+R0303,values,Enrollment fee equals monthly fee: confirm it is not a copy,open
+R0313,values,Enrollment fee equals monthly fee: confirm it is not a copy,open
+R0370,values,Enrollment fee equals monthly fee: confirm it is not a copy,open
+R0377,values,Enrollment fee equals monthly fee: confirm it is not a copy,open
+R0387,values,Enrollment fee equals monthly fee: confirm it is not a copy,open
+R0393,values,Enrollment fee equals monthly fee: confirm it is not a copy,open
+R0397,values,Enrollment fee equals monthly fee: confirm it is not a copy,open
+R0004,evasive_text,Observation field empty or placeholder,open
+R0005,evasive_text,Observation field empty or placeholder,open
+R0008,evasive_text,Observation field empty or placeholder,open
+R0009,evasive_text,Observation field empty or placeholder,open
+R0010,evasive_text,Observation field empty or placeholder,open
+R0011,evasive_text,Observation field empty or placeholder,open
+R0012,evasive_text,Observation field empty or placeholder,open
+R0015,evasive_text,Observation field empty or placeholder,open
+R0019,evasive_text,Observation field empty or placeholder,open
+R0025,evasive_text,Observation field empty or placeholder,open
+R0026,evasive_text,Observation field empty or placeholder,open
+R0027,evasive_text,Observation field empty or placeholder,open
+R0030,evasive_text,Observation field empty or placeholder,open
+R0033,evasive_text,Observation field empty or placeholder,open
+R0038,evasive_text,Observation field empty or placeholder,open
+R0040,evasive_text,Observation field empty or placeholder,open
+R0041,evasive_text,Observation field empty or placeholder,open
+R0046,evasive_text,Observation field empty or placeholder,open
+R0047,evasive_text,Observation field empty or placeholder,open
+R0048,evasive_text,Observation field empty or placeholder,open
+R0050,evasive_text,Observation field empty or placeholder,open
+R0051,evasive_text,Observation field empty or placeholder,open
+R0052,evasive_text,Observation field empty or placeholder,open
+R0053,evasive_text,Observation field empty or placeholder,open
+R0056,evasive_text,Observation field empty or placeholder,open
+R0060,evasive_text,Observation field empty or placeholder,open
+R0062,evasive_text,Observation field empty or placeholder,open
+R0065,evasive_text,Observation field empty or placeholder,open
+R0069,evasive_text,Observation field empty or placeholder,open
+R0070,evasive_text,Observation field empty or placeholder,open
+R0073,evasive_text,Observation field empty or placeholder,open
+R0074,evasive_text,Observation field empty or placeholder,open
+R0076,evasive_text,Observation field empty or placeholder,open
+R0079,evasive_text,Observation field empty or placeholder,open
+R0085,evasive_text,Observation field empty or placeholder,open
+R0086,evasive_text,Observation field empty or placeholder,open
+R0087,evasive_text,Observation field empty or placeholder,open
+R0088,evasive_text,Observation field empty or placeholder,open
+R0090,evasive_text,Observation field empty or placeholder,open
+R0091,evasive_text,Observation field empty or placeholder,open
+R0092,evasive_text,Observation field empty or placeholder,open
+R0093,evasive_text,Observation field empty or placeholder,open
+R0095,evasive_text,Observation field empty or placeholder,open
+R0098,evasive_text,Observation field empty or placeholder,open
+R0099,evasive_text,Observation field empty or placeholder,open
+R0100,evasive_text,Observation field empty or placeholder,open
+R0102,evasive_text,Observation field empty or placeholder,open
+R0103,evasive_text,Observation field empty or placeholder,open
+R0105,evasive_text,Observation field empty or placeholder,open
+R0107,evasive_text,Observation field empty or placeholder,open
+R0110,evasive_text,Observation field empty or placeholder,open
+R0111,evasive_text,Observation field empty or placeholder,open
+R0113,evasive_text,Observation field empty or placeholder,open
+R0115,evasive_text,Observation field empty or placeholder,open
+R0116,evasive_text,Observation field empty or placeholder,open
+R0118,evasive_text,Observation field empty or placeholder,open
+R0119,evasive_text,Observation field empty or placeholder,open
+R0122,evasive_text,Observation field empty or placeholder,open
+R0123,evasive_text,Observation field empty or placeholder,open
+R0124,evasive_text,Observation field empty or placeholder,open
+R0125,evasive_text,Observation field empty or placeholder,open
+R0126,evasive_text,Observation field empty or placeholder,open
+R0131,evasive_text,Observation field empty or placeholder,open
+R0135,evasive_text,Observation field empty or placeholder,open
+R0136,evasive_text,Observation field empty or placeholder,open
+R0137,evasive_text,Observation field empty or placeholder,open
+R0138,evasive_text,Observation field empty or placeholder,open
+R0143,evasive_text,Observation field empty or placeholder,open
+R0144,evasive_text,Observation field empty or placeholder,open
+R0145,evasive_text,Observation field empty or placeholder,open
+R0147,evasive_text,Observation field empty or placeholder,open
+R0152,evasive_text,Observation field empty or placeholder,open
+R0153,evasive_text,Observation field empty or placeholder,open
+R0154,evasive_text,Observation field empty or placeholder,open
+R0156,evasive_text,Observation field empty or placeholder,open
+R0160,evasive_text,Observation field empty or placeholder,open
+R0161,evasive_text,Observation field empty or placeholder,open
+R0163,evasive_text,Observation field empty or placeholder,open
+R0166,evasive_text,Observation field empty or placeholder,open
+R0167,evasive_text,Observation field empty or placeholder,open
+R0169,evasive_text,Observation field empty or placeholder,open
+R0170,evasive_text,Observation field empty or placeholder,open
+R0172,evasive_text,Observation field empty or placeholder,open
+R0173,evasive_text,Observation field empty or placeholder,open
+R0174,evasive_text,Observation field empty or placeholder,open
+R0177,evasive_text,Observation field empty or placeholder,open
+R0178,evasive_text,Observation field empty or placeholder,open
+R0179,evasive_text,Observation field empty or placeholder,open
+R0182,evasive_text,Observation field empty or placeholder,open
+R0184,evasive_text,Observation field empty or placeholder,open
+R0185,evasive_text,Observation field empty or placeholder,open
+R0188,evasive_text,Observation field empty or placeholder,open
+R0189,evasive_text,Observation field empty or placeholder,open
+R0190,evasive_text,Observation field empty or placeholder,open
+R0192,evasive_text,Observation field empty or placeholder,open
+R0193,evasive_text,Observation field empty or placeholder,open
+R0194,evasive_text,Observation field empty or placeholder,open
+R0195,evasive_text,Observation field empty or placeholder,open
+R0199,evasive_text,Observation field empty or placeholder,open
+R0200,evasive_text,Observation field empty or placeholder,open
+R0202,evasive_text,Observation field empty or placeholder,open
+R0203,evasive_text,Observation field empty or placeholder,open
+R0205,evasive_text,Observation field empty or placeholder,open
+R0206,evasive_text,Observation field empty or placeholder,open
+R0208,evasive_text,Observation field empty or placeholder,open
+R0209,evasive_text,Observation field empty or placeholder,open
+R0210,evasive_text,Observation field empty or placeholder,open
+R0211,evasive_text,Observation field empty or placeholder,open
+R0212,evasive_text,Observation field empty or placeholder,open
+R0213,evasive_text,Observation field empty or placeholder,open
+R0214,evasive_text,Observation field empty or placeholder,open
+R0215,evasive_text,Observation field empty or placeholder,open
+R0216,evasive_text,Observation field empty or placeholder,open
+R0218,evasive_text,Observation field empty or placeholder,open
+R0221,evasive_text,Observation field empty or placeholder,open
+R0224,evasive_text,Observation field empty or placeholder,open
+R0226,evasive_text,Observation field empty or placeholder,open
+R0229,evasive_text,Observation field empty or placeholder,open
+R0230,evasive_text,Observation field empty or placeholder,open
+R0231,evasive_text,Observation field empty or placeholder,open
+R0233,evasive_text,Observation field empty or placeholder,open
+R0234,evasive_text,Observation field empty or placeholder,open
+R0235,evasive_text,Observation field empty or placeholder,open
+R0236,evasive_text,Observation field empty or placeholder,open
+R0238,evasive_text,Observation field empty or placeholder,open
+R0240,evasive_text,Observation field empty or placeholder,open
+R0242,evasive_text,Observation field empty or placeholder,open
+R0243,evasive_text,Observation field empty or placeholder,open
+R0245,evasive_text,Observation field empty or placeholder,open
+R0246,evasive_text,Observation field empty or placeholder,open
+R0247,evasive_text,Observation field empty or placeholder,open
+R0248,evasive_text,Observation field empty or placeholder,open
+R0249,evasive_text,Observation field empty or placeholder,open
+R0253,evasive_text,Observation field empty or placeholder,open
+R0254,evasive_text,Observation field empty or placeholder,open
+R0256,evasive_text,Observation field empty or placeholder,open
+R0257,evasive_text,Observation field empty or placeholder,open
+R0260,evasive_text,Observation field empty or placeholder,open
+R0262,evasive_text,Observation field empty or placeholder,open
+R0264,evasive_text,Observation field empty or placeholder,open
+R0265,evasive_text,Observation field empty or placeholder,open
+R0266,evasive_text,Observation field empty or placeholder,open
+R0268,evasive_text,Observation field empty or placeholder,open
+R0269,evasive_text,Observation field empty or placeholder,open
+R0270,evasive_text,Observation field empty or placeholder,open
+R0276,evasive_text,Observation field empty or placeholder,open
+R0277,evasive_text,Observation field empty or placeholder,open
+R0278,evasive_text,Observation field empty or placeholder,open
+R0280,evasive_text,Observation field empty or placeholder,open
+R0281,evasive_text,Observation field empty or placeholder,open
+R0282,evasive_text,Observation field empty or placeholder,open
+R0285,evasive_text,Observation field empty or placeholder,open
+R0287,evasive_text,Observation field empty or placeholder,open
+R0289,evasive_text,Observation field empty or placeholder,open
+R0290,evasive_text,Observation field empty or placeholder,open
+R0292,evasive_text,Observation field empty or placeholder,open
+R0294,evasive_text,Observation field empty or placeholder,open
+R0296,evasive_text,Observation field empty or placeholder,open
+R0297,evasive_text,Observation field empty or placeholder,open
+R0299,evasive_text,Observation field empty or placeholder,open
+R0301,evasive_text,Observation field empty or placeholder,open
+R0303,evasive_text,Observation field empty or placeholder,open
+R0304,evasive_text,Observation field empty or placeholder,open
+R0306,evasive_text,Observation field empty or placeholder,open
+R0309,evasive_text,Observation field empty or placeholder,open
+R0310,evasive_text,Observation field empty or placeholder,open
+R0311,evasive_text,Observation field empty or placeholder,open
+R0314,evasive_text,Observation field empty or placeholder,open
+R0320,evasive_text,Observation field empty or placeholder,open
+R0321,evasive_text,Observation field empty or placeholder,open
+R0322,evasive_text,Observation field empty or placeholder,open
+R0323,evasive_text,Observation field empty or placeholder,open
+R0325,evasive_text,Observation field empty or placeholder,open
+R0327,evasive_text,Observation field empty or placeholder,open
+R0328,evasive_text,Observation field empty or placeholder,open
+R0329,evasive_text,Observation field empty or placeholder,open
+R0333,evasive_text,Observation field empty or placeholder,open
+R0336,evasive_text,Observation field empty or placeholder,open
+R0337,evasive_text,Observation field empty or placeholder,open
+R0341,evasive_text,Observation field empty or placeholder,open
+R0342,evasive_text,Observation field empty or placeholder,open
+R0343,evasive_text,Observation field empty or placeholder,open
+R0346,evasive_text,Observation field empty or placeholder,open
+R0352,evasive_text,Observation field empty or placeholder,open
+R0354,evasive_text,Observation field empty or placeholder,open
+R0355,evasive_text,Observation field empty or placeholder,open
+R0356,evasive_text,Observation field empty or placeholder,open
+R0360,evasive_text,Observation field empty or placeholder,open
+R0361,evasive_text,Observation field empty or placeholder,open
+R0362,evasive_text,Observation field empty or placeholder,open
+R0364,evasive_text,Observation field empty or placeholder,open
+R0365,evasive_text,Observation field empty or placeholder,open
+R0367,evasive_text,Observation field empty or placeholder,open
+R0368,evasive_text,Observation field empty or placeholder,open
+R0370,evasive_text,Observation field empty or placeholder,open
+R0371,evasive_text,Observation field empty or placeholder,open
+R0372,evasive_text,Observation field empty or placeholder,open
+R0373,evasive_text,Observation field empty or placeholder,open
+R0375,evasive_text,Observation field empty or placeholder,open
+R0377,evasive_text,Observation field empty or placeholder,open
+R0378,evasive_text,Observation field empty or placeholder,open
+R0380,evasive_text,Observation field empty or placeholder,open
+R0382,evasive_text,Observation field empty or placeholder,open
+R0383,evasive_text,Observation field empty or placeholder,open
+R0384,evasive_text,Observation field empty or placeholder,open
+R0385,evasive_text,Observation field empty or placeholder,open
+R0386,evasive_text,Observation field empty or placeholder,open
+R0392,evasive_text,Observation field empty or placeholder,open
+R0394,evasive_text,Observation field empty or placeholder,open
+R0396,evasive_text,Observation field empty or placeholder,open
+R0397,evasive_text,Observation field empty or placeholder,open
